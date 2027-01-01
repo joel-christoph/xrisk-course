@@ -36,6 +36,7 @@ The site is an atlas of sixteen disciplines. Keep these rules when you change a 
 - Motion only shows what a click has changed. The lines of the map appear once in each visit. `prefers-reduced-motion` switches all motion off.
 - On paper, all pages are dark on white. The rules are at the end of `site.css`: the colours of the drawings (`--c0` to `--c6`) change there too. The syllabus has its own rules in `book.css`.
 - The line at the top has the buttons for dark colours and text size, the header has the languages. The header takes a shorter form when it has too little space. The widths for these steps are in `site.css` (English) and `lang.css` (each other language). Measure them again after a change of the navigation.
+- The most useful thing comes first. The large card on the page Today shows the next date: the last day to apply, then the start of the course, then a session. On a phone, the first screen of the home page shows its three buttons, and the further readings of a unit open theme by theme (`fold` in `assets/js/main.mjs`). The search starts with ten results.
 - Every page must work at a width of 320 pixels, with text at 160 percent, in dark colours, with the keyboard alone and in print.
 
 ## Team area
