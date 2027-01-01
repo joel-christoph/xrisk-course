@@ -17,6 +17,8 @@ let D, more, fix = {}; const miss = k => globalThis.xrMiss?.(k);
 const work = n => {
   if (n.nodeType === 3) { if (!n.data.trim()) return; const p = n.parentElement; if (!p || p.closest('[translate=no],script,style')) { if (MARK.test(n.data)) n.data = clean(n.data); return; } n = p; }
   if (n.nodeType !== 1 || !n.isConnected || n.closest('script,style')) return;
+  /* On a phone, the further readings only move into a closed part. They have their translation already, only the number of texts is new. */
+  if (n.matches('.fur')) return n.querySelectorAll('summary>span:not(.num)').forEach(work);
   if (!n.closest('[translate=no]')) translate(n, D, live, miss);
   for (const e of [n, ...n.querySelectorAll('*')]) { if (e.localName === 'a') own(e); for (const a of e.attributes) if (MARK.test(a.value)) a.value = clean(a.value); }
   for (const h of n.localName === 'h1' ? [n] : n.querySelectorAll('h1')) h.style.setProperty('--w', wide(h.textContent) || 1);

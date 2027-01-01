@@ -347,6 +347,10 @@ main:has(.ppl [data-who]:hover) .arcs path{opacity:.25}main:has([data-who=weitzd
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 /* On a phone, the first screen of the home page shows what the course is and its buttons */
 @media(max-width:480px){.hero{padding-top:.95rem}.hero h1{font-size:clamp(1.9rem,9.1vw,2.45rem);margin-top:.4rem}.hero h1[style*="--w"]{font-size:min(clamp(1.9rem,9.1vw,2.45rem),var(--fit))}.hero-l{padding-top:.7rem}.hero .lead{font-size:1.1rem;line-height:1.46}.hero .acts{margin-top:.95rem;gap:.5rem}.hero .acts .btn{flex:1 1 auto;padding-inline:.45em;font-size:1rem}}
+/* The reading time below a heading */
+.part-h+.small{margin-bottom:.8rem}
+/* Further readings on a phone: one line for each theme */
+.fur{border-top:1px solid var(--rule)}.fur:last-child{border-bottom:1px solid var(--rule)}.fur summary{cursor:pointer;padding:.8rem 0;padding-inline-start:1.25rem;text-indent:-1.25rem;color:var(--link);font:400 1.12rem/1.4 var(--ui)}.fur .theme{display:inline;margin:0;color:inherit}.fur summary>:not(.num){text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}.fur .num{margin-inline-start:.35rem;color:var(--ink)}
 /* Today: the next session stands below a date that comes before it */
 .then{margin-top:1.4rem;padding-top:1.1rem;border-top:1px solid var(--line)}
 /* From page to page: a short change. The header stays, the drawing of a unit grows (see theme.js). */

@@ -111,6 +111,8 @@ function init(el) {
   $$('[data-filter]', el).forEach(f => import('./library.mjs').then(m => m.filter(f, $('[data-list]', el))));
   const shelves = $('.case', el); if (shelves) import('./library.mjs').then(m => m.spines(shelves));
   if ($('.toc', el)) { toc(el); margin(el); }
+  /* On a phone, the further readings fill up to eight screens. There, each theme opens after a touch. */
+  if (matchMedia('(max-width:760px)').matches) fold($$('#further [data-group]', el));
   const c = $('[data-count]', el); if (c) import('../../lib/pages.mjs').then(P => { const f = () => { if (!c.isConnected) return clearInterval(t); c.innerHTML = P.count(new Date(c.dataset.count) - now()); }, t = setInterval(f, 20000); });
   const s = $('[data-semester]', el); if (s) s.addEventListener('change', () => { history.replaceState(null, '', `?semester=${s.value}`); render({ sem: s.value, keep: true }); });
   const z = $('[data-tz]', el); if (z) z.addEventListener('change', async () => { if (z.value === 'more') { z.innerHTML = Intl.supportedValuesOf('timeZone').map(t => `<option>${t}</option>`).join(''); z.value = zone(); z.focus(); return; } write('xr-zone', z.value); render({ keep: true }).then(() => { const now = $('[data-tz]'); if (now) import('../../lib/lang.mjs').then(({ keep }) => toast(`The calendar shows the time of this zone: ${keep(now.selectedOptions[0].textContent)}`)); }); });
@@ -127,6 +129,14 @@ function init(el) {
   const self = $('[data-study]', el); if (self) import('./study.mjs').then(m => m.start(self, context));
   else $$('[data-pick]', el).forEach(b => b.addEventListener('click', () => { const n = +b.dataset.pick; set(s => { const on = (s.chosen ||= []).includes(n); s.chosen = on ? s.chosen.filter(x => x !== n) : [...s.chosen, n]; }); render({ keep: true }); }));
   $$('[data-print]', el).forEach(b => b.addEventListener('click', () => print()));
+}
+
+function fold(lists) {
+  if (lists.reduce((n, l) => n + l.children.length, 0) < 7) return;
+  for (const l of lists) {
+    const h = l.previousElementSibling?.matches('.theme') ? l.previousElementSibling : null, n = l.children.length, d = document.createElement('details'), s = document.createElement('summary'); if (!h && n < 2) continue;
+    d.className = 'fur'; (h || l).before(d); if (h) s.append(h, ' ', Object.assign(document.createElement('span'), { className: 'num', textContent: n })); else s.innerHTML = `<span>${n} texts</span>`; d.append(s, l);
+  }
 }
 
 /* ---------- Links to a part of the page ---------- */
@@ -243,7 +253,7 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape' && $('.pop'))
 /* The next page starts to load when the pointer rests on its link or a finger touches it. Then it is there at once after the click. Whoever saves data gets only what he opens. */
 const early = new Set(), ahead = a => { const u = new URL(a.href); u.hash = u.search = ''; if (u.origin !== location.origin || !u.pathname.endsWith('/') || u.pathname === location.pathname || early.has(u.pathname) || navigator.connection?.saveData) return; early.add(u.pathname); fetch(u, { priority: 'low' }).catch(() => {}); }; let rest;
 document.addEventListener('pointerover', e => { clearTimeout(rest); const a = e.pointerType === 'mouse' && e.target.closest?.('a[href]'); if (a) rest = setTimeout(ahead, 80, a); }); document.addEventListener('touchstart', e => { const a = e.target.closest?.('a[href]'); if (a) ahead(a); }, { passive: true });
-let shut = []; addEventListener('beforeprint', () => { shut = $$('.terms:not([open])'); shut.forEach(d => { d.open = true; }); }); addEventListener('afterprint', () => shut.forEach(d => { d.open = false; }));
+let shut = []; addEventListener('beforeprint', () => { shut = $$('.terms:not([open]),.fur:not([open])'); shut.forEach(d => { d.open = true; }); }); addEventListener('afterprint', () => shut.forEach(d => { d.open = false; }));
 
 /* ---------- Dialogs ---------- */
 document.addEventListener('click', e => { if (e.target.closest('[data-sample-join]')) toast('Here, Zoom would open. The sample has no meeting.'); });
@@ -256,7 +266,7 @@ if ($('meta[name="xr-server"]') && !sample()) { const was = JSON.stringify([read
 if (sample() || read('xr-team')) import('./bar.mjs').then(m => m.start());
 /* The team area loads its parts when they are needed. If somebody leaves the page in this moment, the interrupted load is no error. */
 if (page === 'team' || page === 'edit') { let leaving = 0; addEventListener('beforeunload', () => { leaving = Date.now(); }); addEventListener('unhandledrejection', e => { if (Date.now() - leaving < 5000) e.preventDefault(); }); }
-/* A link to an earlier date opens the closed part in which it stands */
+/* A link to an earlier date or to a further reading opens the closed part in which it stands */
 const reach = () => { let id = ''; try { id = decodeURIComponent(location.hash.slice(1)); } catch {} const t = id && document.getElementById(id), d = t && t.closest('details:not([open])'); if (d) { d.open = true; t.scrollIntoView(); } };
 addEventListener('hashchange', reach);
-if (overlay() && !['team', 'edit', 'missing', 'search'].includes(page) || read('xr-sem') && OWN.has(page)) render().then(reach); else if (LIVE.has(page)) { if (page === 'home') init($('#main')); render().then(reach); } else { init($('#main')); if (page === 'unit') consultation(); }
+if (overlay() && !['team', 'edit', 'missing', 'search'].includes(page) || read('xr-sem') && OWN.has(page)) render().then(reach); else if (LIVE.has(page)) { if (page === 'home') init($('#main')); render().then(reach); } else { init($('#main')); if (page === 'unit') { reach(); consultation(); } }
