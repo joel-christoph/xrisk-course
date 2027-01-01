@@ -1946,7 +1946,7 @@
 "Standard and tests": "استاندارد و آزمون‌ها",
 "The standard for this website is WCAG #, level AA (Web Content Accessibility Guidelines).": "استاندارد این سایت WCAG #،‏ سطح AA است (Web Content Accessibility Guidelines).",
 "A program tests every page in the engines of Chrome, Firefox and Safari, also with the keyboard and with large text.": "برنامه‌ای هر صفحه را در موتورهای Chrome،‏ Firefox و Safari،‏ و نیز با صفحه‌کلید و متن بزرگ،‏ می‌آزماید.",
-"The last test on {a} found no errors.": "آخرین آزمون در {a} هیچ خطایی نیافت.",
+"The last test was on {a}.": "آخرین آزمون در {a} انجام شد.",
 "A program cannot find every barrier, so please tell us about the ones that you meet.": "برنامه نمی‌تواند هر مانعی را بیابد،‏ پس لطفاً موانعی را که با آن‌ها روبه‌رو می‌شوید به ما بگویید.",
 "Known limits": "محدودیت‌های شناخته‌شده",
 "The lectures have no audio description of the slides.": "درس‌ها توصیف صوتی اسلایدها را ندارند.",

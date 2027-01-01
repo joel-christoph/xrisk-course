@@ -1730,7 +1730,7 @@
 "Standard and tests": "Norme et tests",
 "The standard for this website is WCAG #, level AA (Web Content Accessibility Guidelines).": "La norme de ce site est WCAG #, niveau AA (Web Content Accessibility Guidelines).",
 "A program tests every page in the engines of Chrome, Firefox and Safari, also with the keyboard and with large text.": "Un programme teste chaque page dans les moteurs de Chrome, Firefox et Safari, y compris au clavier et avec un texte agrandi.",
-"The last test on {a} found no errors.": "Le dernier test, le {a}, n’a trouvé aucune erreur.",
+"The last test was on {a}.": "Le dernier test a eu lieu le {a}.",
 "A program cannot find every barrier, so please tell us about the ones that you meet.": "Un programme ne trouve pas tous les obstacles ; signalez-nous donc ceux que vous rencontrez.",
 "Known limits": "Limites connues",
 "The lectures have no audio description of the slides.": "Les leçons n’ont pas d’audiodescription des diapositives.",

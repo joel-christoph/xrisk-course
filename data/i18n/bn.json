@@ -1945,7 +1945,7 @@
 "Standard and tests": "মান ও পরীক্ষা",
 "The standard for this website is WCAG #, level AA (Web Content Accessibility Guidelines).": "এই সাইটের মান WCAG #, স্তর AA (Web Content Accessibility Guidelines)।",
 "A program tests every page in the engines of Chrome, Firefox and Safari, also with the keyboard and with large text.": "একটি প্রোগ্রাম প্রতিটি পৃষ্ঠা Chrome, Firefox ও Safari-র ইঞ্জিনে, কিবোর্ড ও বড় লেখা দিয়েও, পরীক্ষা করে।",
-"The last test on {a} found no errors.": "{a} তারিখের শেষ পরীক্ষায় কোনো ত্রুটি পাওয়া যায়নি।",
+"The last test was on {a}.": "শেষ পরীক্ষা হয়েছে {a} তারিখে।",
 "A program cannot find every barrier, so please tell us about the ones that you meet.": "কোনো প্রোগ্রাম সব বাধা খুঁজে পায় না, তাই আপনি যেগুলো পান সেগুলো আমাদের জানান।",
 "Known limits": "জানা সীমাবদ্ধতা",
 "The lectures have no audio description of the slides.": "লেকচারে স্লাইডের শ্রাব্য বর্ণনা নেই।",

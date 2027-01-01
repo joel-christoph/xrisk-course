@@ -1722,7 +1722,7 @@
 "Standard and tests": "Standart ve testler",
 "The standard for this website is WCAG #, level AA (Web Content Accessibility Guidelines).": "Bu sitenin standardı WCAG #, AA düzeyidir (Web Content Accessibility Guidelines).",
 "A program tests every page in the engines of Chrome, Firefox and Safari, also with the keyboard and with large text.": "Bir program her sayfayı Chrome, Firefox ve Safari motorlarında, klavyeyle ve büyük yazıyla da test eder.",
-"The last test on {a} found no errors.": "{a} tarihindeki son test hiçbir hata bulmadı.",
+"The last test was on {a}.": "Son testin tarihi: {a}.",
 "A program cannot find every barrier, so please tell us about the ones that you meet.": "Bir program her engeli bulamaz, bu yüzden karşılaştıklarınızı bize bildirin.",
 "Known limits": "Bilinen sınırlar",
 "The lectures have no audio description of the slides.": "Derslerde slaytların sesli betimlemesi yoktur.",

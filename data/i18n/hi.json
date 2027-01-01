@@ -1946,7 +1946,7 @@
 "Standard and tests": "मानक और परीक्षण",
 "The standard for this website is WCAG #, level AA (Web Content Accessibility Guidelines).": "इस साइट का मानक WCAG #, स्तर AA है (Web Content Accessibility Guidelines)।",
 "A program tests every page in the engines of Chrome, Firefox and Safari, also with the keyboard and with large text.": "एक प्रोग्राम हर पृष्ठ को Chrome, Firefox और Safari के इंजनों में, कीबोर्ड और बड़े पाठ के साथ भी, जाँचता है।",
-"The last test on {a} found no errors.": "{a} के अंतिम परीक्षण में कोई त्रुटि नहीं मिली।",
+"The last test was on {a}.": "अंतिम परीक्षण {a} को हुआ।",
 "A program cannot find every barrier, so please tell us about the ones that you meet.": "कोई प्रोग्राम हर बाधा नहीं खोज सकता, इसलिए जो बाधा मिले वह हमें बताएँ।",
 "Known limits": "ज्ञात सीमाएँ",
 "The lectures have no audio description of the slides.": "व्याख्यानों में स्लाइडों का श्रव्य वर्णन नहीं है।",

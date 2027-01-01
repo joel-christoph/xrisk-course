@@ -1948,7 +1948,7 @@
 "Standard and tests": "Стандарт и проверки",
 "The standard for this website is WCAG #, level AA (Web Content Accessibility Guidelines).": "Стандарт этого сайта: WCAG #, уровень AA (Web Content Accessibility Guidelines).",
 "A program tests every page in the engines of Chrome, Firefox and Safari, also with the keyboard and with large text.": "Программа проверяет каждую страницу в движках Chrome, Firefox и Safari, в том числе с клавиатурой и крупным текстом.",
-"The last test on {a} found no errors.": "Последняя проверка, {a}, не нашла ошибок.",
+"The last test was on {a}.": "Дата последней проверки: {a}.",
 "A program cannot find every barrier, so please tell us about the ones that you meet.": "Программа не может найти каждое препятствие, поэтому сообщите нам о тех, с которыми столкнётесь.",
 "Known limits": "Известные ограничения",
 "The lectures have no audio description of the slides.": "У лекций нет аудиоописания слайдов.",

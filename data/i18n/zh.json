@@ -1946,7 +1946,7 @@
 "Standard and tests": "标准与测试",
 "The standard for this website is WCAG #, level AA (Web Content Accessibility Guidelines).": "本网站的标准是WCAG #，AA级 (Web Content Accessibility Guidelines)。",
 "A program tests every page in the engines of Chrome, Firefox and Safari, also with the keyboard and with large text.": "一个程序在Chrome、Firefox和Safari的引擎中测试每个页面，也用键盘和大号文字测试。",
-"The last test on {a} found no errors.": "{a}的最近一次测试没有发现错误。",
+"The last test was on {a}.": "最近一次测试的日期是{a}。",
 "A program cannot find every barrier, so please tell us about the ones that you meet.": "程序无法找出所有障碍，因此请把你遇到的障碍告诉我们。",
 "Known limits": "已知的不足",
 "The lectures have no audio description of the slides.": "讲座没有为幻灯片提供口述影像。",

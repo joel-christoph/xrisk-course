@@ -1713,7 +1713,7 @@
 "Standard and tests": "Tiêu chuẩn và kiểm tra",
 "The standard for this website is WCAG #, level AA (Web Content Accessibility Guidelines).": "Tiêu chuẩn của trang web này là WCAG #, mức AA (Web Content Accessibility Guidelines).",
 "A program tests every page in the engines of Chrome, Firefox and Safari, also with the keyboard and with large text.": "Một chương trình kiểm tra từng trang trong nhân của Chrome, Firefox và Safari, cả bằng bàn phím và với chữ lớn.",
-"The last test on {a} found no errors.": "Lần kiểm tra gần nhất vào ngày {a} không phát hiện lỗi nào.",
+"The last test was on {a}.": "Lần kiểm tra gần nhất là vào ngày {a}.",
 "A program cannot find every barrier, so please tell us about the ones that you meet.": "Chương trình không thể tìm ra mọi trở ngại, vì vậy hãy cho chúng tôi biết những trở ngại bạn gặp.",
 "Known limits": "Hạn chế đã biết",
 "The lectures have no audio description of the slides.": "Các bài giảng không có phần mô tả bằng lời cho trang chiếu.",

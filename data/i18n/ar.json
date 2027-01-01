@@ -1947,7 +1947,7 @@
 "Standard and tests": "المعيار والاختبارات",
 "The standard for this website is WCAG #, level AA (Web Content Accessibility Guidelines).": "معيار هذا الموقع هو WCAG #،‏ المستوى AA (Web Content Accessibility Guidelines).",
 "A program tests every page in the engines of Chrome, Firefox and Safari, also with the keyboard and with large text.": "يختبر برنامج كل صفحة في محركات Chrome وFirefox وSafari،‏ وكذلك بلوحة المفاتيح وبنص كبير.",
-"The last test on {a} found no errors.": "لم يجد الاختبار الأخير في {a} أي أخطاء.",
+"The last test was on {a}.": "كان الاختبار الأخير في {a}.",
 "A program cannot find every barrier, so please tell us about the ones that you meet.": "لا يستطيع برنامج أن يجد كل عائق،‏ لذا نرجو أن تخبرنا بما تواجهه.",
 "Known limits": "حدود معروفة",
 "The lectures have no audio description of the slides.": "لا تتضمن المحاضرات وصفًا صوتيًا للشرائح.",

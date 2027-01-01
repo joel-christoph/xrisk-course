@@ -1946,7 +1946,7 @@
 "Standard and tests": "基準とテスト",
 "The standard for this website is WCAG #, level AA (Web Content Accessibility Guidelines).": "このサイトの基準は、WCAG（Web Content Accessibility Guidelines）#のレベルAAです。",
 "A program tests every page in the engines of Chrome, Firefox and Safari, also with the keyboard and with large text.": "プログラムが、Chrome、Firefox、Safariのエンジンで全ページをテストしています。キーボード操作と大きな文字でもテストしています。",
-"The last test on {a} found no errors.": "{a}の最新のテストでは、エラーは見つかりませんでした。",
+"The last test was on {a}.": "最新のテストは{a}に行いました。",
 "A program cannot find every barrier, so please tell us about the ones that you meet.": "プログラムではすべての障壁を見つけられないため、お気づきの点をお知らせください。",
 "Known limits": "既知の制約",
 "The lectures have no audio description of the slides.": "講義には、スライドの音声解説がありません。",

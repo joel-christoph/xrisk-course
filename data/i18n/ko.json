@@ -1946,7 +1946,7 @@
 "Standard and tests": "표준과 테스트",
 "The standard for this website is WCAG #, level AA (Web Content Accessibility Guidelines).": "이 사이트의 표준은 WCAG #, AA 수준입니다 (Web Content Accessibility Guidelines).",
 "A program tests every page in the engines of Chrome, Firefox and Safari, also with the keyboard and with large text.": "프로그램이 Chrome, Firefox, Safari의 엔진에서 모든 페이지를 검사하며, 키보드와 큰 글자로도 검사합니다.",
-"The last test on {a} found no errors.": "{a}의 마지막 검사에서는 오류가 발견되지 않았습니다.",
+"The last test was on {a}.": "마지막 검사일은 {a}입니다.",
 "A program cannot find every barrier, so please tell us about the ones that you meet.": "프로그램이 모든 장벽을 찾을 수는 없으니 겪으신 장벽을 알려 주세요.",
 "Known limits": "알려진 한계",
 "The lectures have no audio description of the slides.": "강의에는 슬라이드의 음성 해설이 없습니다.",

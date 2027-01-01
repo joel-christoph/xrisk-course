@@ -1710,7 +1710,7 @@
 "Standard and tests": "Standar dan pengujian",
 "The standard for this website is WCAG #, level AA (Web Content Accessibility Guidelines).": "Standar situs ini adalah WCAG #, tingkat AA (Web Content Accessibility Guidelines).",
 "A program tests every page in the engines of Chrome, Firefox and Safari, also with the keyboard and with large text.": "Sebuah program menguji setiap halaman di mesin Chrome, Firefox, dan Safari, juga dengan papan ketik dan teks besar.",
-"The last test on {a} found no errors.": "Pengujian terakhir pada {a} tidak menemukan kesalahan.",
+"The last test was on {a}.": "Pengujian terakhir dilakukan pada {a}.",
 "A program cannot find every barrier, so please tell us about the ones that you meet.": "Sebuah program tidak dapat menemukan setiap hambatan, jadi beri tahu kami hambatan yang Anda temui.",
 "Known limits": "Batasan yang diketahui",
 "The lectures have no audio description of the slides.": "Kuliah tidak memiliki deskripsi audio untuk salindianya.",

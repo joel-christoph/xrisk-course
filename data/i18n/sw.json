@@ -1694,7 +1694,7 @@
 "Standard and tests": "Kiwango na majaribio",
 "The standard for this website is WCAG #, level AA (Web Content Accessibility Guidelines).": "Kiwango cha tovuti hii ni WCAG #, ngazi ya AA (Web Content Accessibility Guidelines).",
 "A program tests every page in the engines of Chrome, Firefox and Safari, also with the keyboard and with large text.": "Programu hujaribu kila ukurasa katika injini za Chrome, Firefox na Safari, pia kwa kibodi na kwa maandishi makubwa.",
-"The last test on {a} found no errors.": "Jaribio la mwisho la {a} halikupata makosa.",
+"The last test was on {a}.": "Jaribio la mwisho lilifanyika {a}.",
 "A program cannot find every barrier, so please tell us about the ones that you meet.": "Programu haiwezi kupata kila kizuizi, kwa hiyo tafadhali tuambie kuhusu vizuizi unavyokutana navyo.",
 "Known limits": "Mipaka inayojulikana",
 "The lectures have no audio description of the slides.": "Mihadhara haina maelezo ya sauti ya slaidi.",
