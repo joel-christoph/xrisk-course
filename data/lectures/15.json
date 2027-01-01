@@ -1,0 +1,90 @@
+{
+ "unit": 15,
+ "version": 1,
+ "at": "2026-12-31",
+ "seconds": 931.1,
+ "media": "media/unit-15/507aaa0b/",
+ "captions": "ready",
+ "chapters": [
+  {
+   "t": 0,
+   "title": "Welcome"
+  },
+  {
+   "t": 40.7,
+   "title": "What to read for this unit"
+  },
+  {
+   "t": 80.2,
+   "title": "What's in this unit?"
+  },
+  {
+   "t": 94.8,
+   "title": "Discounting the far future"
+  },
+  {
+   "t": 149.3,
+   "title": "Three standard tools"
+  },
+  {
+   "t": 210.3,
+   "title": "Discounting at work"
+  },
+  {
+   "t": 272.8,
+   "title": "Limits of the standard tools"
+  },
+  {
+   "t": 363,
+   "title": "The dismal theorem"
+  },
+  {
+   "t": 408,
+   "title": "The Nordhaus reply"
+  },
+  {
+   "t": 438.2,
+   "title": "Inclusive wealth"
+  },
+  {
+   "t": 507.6,
+   "title": "Systemic risk"
+  },
+  {
+   "t": 576.8,
+   "title": "Finance and insurance"
+  },
+  {
+   "t": 649.6,
+   "title": "Growth vs. risk"
+  },
+  {
+   "t": 720.1,
+   "title": "Back to the far future"
+  },
+  {
+   "t": 757.4,
+   "title": "Reflection questions"
+  },
+  {
+   "t": 797.6,
+   "title": "Flood barrier: the answer"
+  },
+  {
+   "t": 849.3,
+   "title": "Answers and next units"
+  },
+  {
+   "t": 883.2,
+   "title": "So, what did we learn?"
+  },
+  {
+   "t": 917.6,
+   "title": "Contact"
+  },
+  {
+   "t": 926.1,
+   "title": "End"
+  }
+ ]
+}

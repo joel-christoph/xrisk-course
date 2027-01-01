@@ -1,0 +1,86 @@
+{
+ "unit": 4,
+ "version": 1,
+ "at": "2026-12-31",
+ "seconds": 1121.2,
+ "media": "media/unit-04/705a0977/",
+ "captions": "ready",
+ "chapters": [
+  {
+   "t": 0,
+   "title": "Welcome"
+  },
+  {
+   "t": 40.8,
+   "title": "What to read for this unit"
+  },
+  {
+   "t": 66.7,
+   "title": "What's in this unit?"
+  },
+  {
+   "t": 108.7,
+   "title": "Same team, two outcomes"
+  },
+  {
+   "t": 182.7,
+   "title": "Two mental shortcuts"
+  },
+  {
+   "t": 263,
+   "title": "Anchoring"
+  },
+  {
+   "t": 339.2,
+   "title": "Availability and climate"
+  },
+  {
+   "t": 398,
+   "title": "Psychic numbing"
+  },
+  {
+   "t": 459.8,
+   "title": "When numbers grow"
+  },
+  {
+   "t": 544.1,
+   "title": "Groupthink"
+  },
+  {
+   "t": 646.2,
+   "title": "Against groupthink"
+  },
+  {
+   "t": 725.4,
+   "title": "Perception of risk"
+  },
+  {
+   "t": 824.8,
+   "title": "Communicating risk"
+  },
+  {
+   "t": 896.9,
+   "title": "Language that hides harm"
+  },
+  {
+   "t": 982.1,
+   "title": "Reflection questions"
+  },
+  {
+   "t": 1021.4,
+   "title": "Back to the course"
+  },
+  {
+   "t": 1070.4,
+   "title": "So, what did we learn?"
+  },
+  {
+   "t": 1106.8,
+   "title": "Contact"
+  },
+  {
+   "t": 1115.5,
+   "title": "End"
+  }
+ ]
+}

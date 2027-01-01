@@ -1,0 +1,33 @@
+name: Test in three browsers
+# Opens every page in Chromium, Firefox and WebKit, then looks at the public address. Start it under Actions with "Run workflow".
+# The page of the run shows the report.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: node build.mjs && node tools/pdf.mjs
+      - run: mkdir report && (node tests/links.mjs > report/links.txt || true) && (node tests/days.mjs > report/days.txt || true)
+      - run: mkdir /tmp/t && cd /tmp/t && npm init -y > /dev/null && npm install --no-audit --no-fund playwright axe-core > /dev/null && npx playwright install --with-deps chromium firefox webkit > /dev/null
+      - run: MODULES=/tmp/t node tests/browsers.mjs chromium,firefox,webkit report || true
+      - name: The public address
+        run: |
+          SITE=https://joelchristoph.org/xrisk-course/
+          (node tests/public.mjs $SITE 12 > report/public.txt 2>&1 || true)
+          (SITE=$SITE SHOT=no JOBS=3 MODULES=/tmp/t node tests/browsers.mjs chromium,firefox,webkit /tmp/public > /dev/null 2>&1 || true); cp /tmp/public/report.txt report/public-browsers.txt || true
+          for p in "" "" "" today/ units/ units/3/ units/14/ calendar/ path/; do for how in mobile desktop; do
+            npx --yes lighthouse@13 "$SITE$p" --quiet --output=json --output-path=/tmp/lh.json $([ $how = desktop ] && echo --preset=desktop) --chrome-flags="--headless=new --no-sandbox" > /dev/null 2>&1 || true
+            node -e "const c=JSON.parse(require('fs').readFileSync('/tmp/lh.json')).categories;const a=JSON.parse(require('fs').readFileSync('/tmp/lh.json')).audits;console.log('$how'.padEnd(8),('$p'||'home').padEnd(12),Object.values(c).map(x=>x.title+' '+Math.round(x.score*100)).join(', '),'|',['first-contentful-paint','largest-contentful-paint','total-blocking-time','cumulative-layout-shift'].map(k=>a[k].displayValue).join(', '))" >> report/lighthouse.txt || true
+          done; done
+      - name: Report
+        if: always()
+        run: |
+          cd report; for f in *.txt; do printf '### %s\n\n```\n' "$f"; tail -c 60000 "$f"; printf '\n```\n\n'; done | tee -a "$GITHUB_STEP_SUMMARY"

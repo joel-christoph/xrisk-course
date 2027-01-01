@@ -1,0 +1,168 @@
+{
+  "number": 16,
+  "discipline": "Critical and Alternative Perspectives",
+  "question": "What are alternative ways of understanding, evaluating and tackling global risks?",
+  "lecturer": "christoph",
+  "introduction": [
+    "Two major limitations of this course need to be emphasized at this point. The first is disciplinary. Sixteen units cannot cover every relevant field, and several are missing, among them sociology, public health and theology.",
+    "The second limitation concerns those whose thinking the previous units draw on. Joseph Henrich and colleagues showed that findings presented as universal human psychology (see Unit 4) mostly came from WEIRD societies, meaning Western, educated, industrialized, rich and democratic. Adding a normative dimension, postcolonial and decolonial scholarship argues that colonial rule, capitalist and communist ideology, development policy and voluntary adoption have led to European ideas, institutions and technologies being exported worldwide as universal. This unit attempts to look beyond a Euro-centric perspective, asking what such framings marginalize and what other traditions make prominent.",
+    "Kyle Whyte’s work on Indigenous environmental justice reframes what counts as catastrophe by highlighting the historical and ongoing loss of human worlds through colonization. For many peoples, the apocalypse is not a future scenario, and this can complicate the moral urgency that existential risk research often claims for itself. While the whole course meanders between local, regional and global events, both western-centred and Indigenous-centred viewpoints illustrate the need to think and cooperate transculturally in tackling global risks.",
+    "Studying societies outside the “West” is not only a matter of fairness, it also produces highly valuable empirical findings. For example, Daniel Aldrich compared the 1923 Tokyo earthquake, the 1995 Kobe earthquake, the 2004 Indian Ocean tsunami, and the 2005 Hurricane <em>Katrina</em> in New Orleans, finding that <strong>social capital</strong> – in particular, denser ties in and between communities – significantly influences disaster resilience, survival and recovery. While Units 6 and 7 focused on infrastructure resilience, this research suggests that <strong>social resilience</strong>, where people know and trust each other, is just as important a factor in recovery as the level of damage or wealth.",
+    "From a critical postcolonial perspective, Dipesh Chakrabarty questions the validity of historical explanations once humans act on a planetary scale, while Arturo Escobar proposes what he calls pluriversal politics, a system in which many communities design their own futures rather than receiving someone else’s, as an alternative to ongoing Euro-modernity. Set against each other, the former line of thinking holds that a species-level threat necessitates a single framing, while the latter holds that the single frame is itself what needs dismantling.",
+    "Vanessa Watts’ notion of place-thought describes traditions in which rivers, forests and animals are respected as parties with their own standing, not merely property or scenery. This is relevant as human extinction could coincide with, stem from, or cause enormous environmental destruction, but leaves open the question whether humanity’s disappearance could be valued as ethically net-positive for countless other species in the longer term.",
+    "Sociology, particularly <strong>science and technology studies,</strong> offers an additional perspective on technology-related risks. Sheila Jasanoff and Sang-Hyun Kim show how national projects carry collectively imagined futures that shape which technologies get built and how they are governed, using nuclear power in the United States and South Korea as the basis of their argument. Shoshana Zuboff describes an economic order built on the extraction of behavioural data, in which the primary locus of power is in corporations rather than states. Both treat technological risk as something produced by institutions and markets, not as a property of the technology itself.",
+    "Achille Mbembe describes power exercised through deciding who may live and who is abandoned to conditions that kill, raising a question that the final set of required texts makes concrete. Sam Moore and Alex Roberts trace a movement that treats environmental crisis as grounds for excluding populations, and David Benatar argues from the opposite direction that coming into existence is always a harm, so that human extinction would be no loss and a phased end might even be preferable, which is the sharpest challenge available to the premise of this course. The optional reading introduces apocalyptic religious movements and the small number of actors who have wanted to destroy the world and have sometimes tried. Speculative fiction is treated as primary material for the narratives shaping assumptions people do not state."
+  ],
+  "required": [
+    {
+      "id": "u16-r1",
+      "text": "Aldrich, D. P. (2012). <em>Building Resilience: Social Capital in Post-Disaster Recovery</em>. University of Chicago Press. <a href=\"https://doi.org/10.7208/chicago/9780226012896.001.0001\">https://doi.org/10.7208/chicago/9780226012896.001.0001</a> (Access via university library)"
+    },
+    {
+      "id": "u16-r2",
+      "text": "Benatar, D. (2006). <em>Better Never to Have Been: The Harm of Coming into Existence</em>. Oxford University Press. Chapter 6, “Population and Extinction”. <a href=\"https://doi.org/10.1093/acprof:oso/9780199296422.001.0001\">https://doi.org/10.1093/acprof:oso/9780199296422.001.0001</a> (Access via university library)"
+    },
+    {
+      "id": "u16-r3",
+      "text": "Escobar, A. (2018). <em>Designs for the Pluriverse</em>. Duke University Press. Introduction (pp. 1–24). <a href=\"https://fub-hagen.digibib.net/search/katalog/record/(DE-605)HT031433652\">https://fub-hagen.digibib.net/search/katalog/record/(DE-605)HT031433652</a> (Access via university library)",
+      "kind": "books"
+    },
+    {
+      "id": "u16-r4",
+      "text": "Whyte, K. P. (2018). Indigenous Science (Fiction) for the Anthropocene: Ancestral Dystopias and Fantasies of Climate Change Crises. <em>Environment and Planning E</em>, 1(1–2), 224–242. <a href=\"https://doi.org/10.1177/2514848618777621\">https://doi.org/10.1177/2514848618777621</a> (Access via university library)"
+    },
+    {
+      "id": "u16-r5",
+      "text": "Watts, V. (2013). Indigenous Place-Thought and Agency Amongst Humans and Non-Humans. <em>Decolonization: Indigeneity, Education &amp; Society</em>, 2(1), 20–34. <a href=\"https://jps.library.utoronto.ca/index.php/des/article/view/19145\">https://jps.library.utoronto.ca/index.php/des/article/view/19145</a> (Open access)"
+    },
+    {
+      "id": "u16-r6",
+      "text": "Chakrabarty, D. (2009). The Climate of History: Four Theses. <em>Critical Inquiry</em>, 35(2), 197–222. <a href=\"https://doi.org/10.1086/596640\">https://doi.org/10.1086/596640</a> (Access via university library)"
+    },
+    {
+      "id": "u16-r7",
+      "text": "Mbembe, A. (2003). Necropolitics. <em>Public Culture</em>, 15(1), 11–40. <a href=\"https://doi.org/10.1215/08992363-15-1-11\">https://doi.org/10.1215/08992363-15-1-11</a> (Access via university library)"
+    },
+    {
+      "id": "u16-r8",
+      "text": "Jasanoff, S., &amp; Kim, S.-H. (2009). Containing the atom: Sociotechnical imaginaries and nuclear power in the United States and South Korea. <em>Minerva</em>, 47(2), 119–146. <a href=\"https://doi.org/10.1007/s11024-009-9124-4\">https://doi.org/10.1007/s11024-009-9124-4</a> (Access via university library)"
+    },
+    {
+      "id": "u16-r9",
+      "text": "Moore, S., &amp; Roberts, A. (2022). <em>The Rise of Ecofascism: Climate Change and the Far Right</em>. Polity. Chapter 5, “Towards Ecofascism Proper?”. <a href=\"https://fub-hagen.digibib.net/search/katalog/record/(DE-605)HT031567578\">https://fub-hagen.digibib.net/search/katalog/record/(DE-605)HT031567578</a> (Access via university library)",
+      "kind": "books"
+    }
+  ],
+  "further": [
+    {
+      "theme": "Decolonial and pluriversal thought",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u16-r10",
+          "text": "Kimmerer, R. W. (2015). <em>Braiding Sweetgrass</em>. Milkweed Editions. Selected chapters. <a href=\"https://milkweed.org/book/braiding-sweetgrass\">https://milkweed.org/book/braiding-sweetgrass</a> (Access via university library)"
+        },
+        {
+          "id": "u16-r11",
+          "text": "Tsing, A. L. (2021). <em>The Mushroom at the End of the World</em>. Princeton University Press. Prologue and Chapter 1 (pp. 1–26). <a href=\"https://press.princeton.edu/books/paperback/9780691220550/the-mushroom-at-the-end-of-the-world\">https://press.princeton.edu/books/paperback/9780691220550/the-mushroom-at-the-end-of-the-world</a> (Access via university library)"
+        }
+      ]
+    },
+    {
+      "theme": "Inclusion as capability",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u16-r12",
+          "text": "Wells-Jensen, S., &amp; Beard, S. J. (2023). We have to include everyone: Enabling humanity to reduce existential risk. In S. J. Beard, M. Rees, C. Richards, &amp; C. Rios Rojas (Eds.), <em>The Era of Global Risk: An Introduction to Existential Risk Studies</em> (pp. 101–122). Open Book Publishers. https://doi.org/10.11647/obp.0336 (Open access)"
+        }
+      ]
+    },
+    {
+      "theme": "Disaster and recovery in Japan",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u16-r13",
+          "text": "Aldrich, D. P. (2019). <em>Black Wave: How Networks and Governance Shaped Japan's 3/11 Disasters</em>. University of Chicago Press. <a href=\"https://doi.org/10.7208/chicago/9780226638577.001.0001\">https://doi.org/10.7208/chicago/9780226638577.001.0001</a> (Access via university library)"
+        }
+      ]
+    },
+    {
+      "theme": "Science and technology studies",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u16-r14",
+          "text": "Zuboff, S. (2015). Big other: Surveillance capitalism and the prospects of an information civilization. <em>Journal of Information Technology</em>, 30(1), 75–89. <a href=\"https://doi.org/10.1057/jit.2015.5\">https://doi.org/10.1057/jit.2015.5</a> (Access via university library)"
+        }
+      ]
+    },
+    {
+      "theme": "Apocalyptic cultures and omnicidal actors",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u16-r15",
+          "text": "Hughes, J. J. (2008). Millennial tendencies in responses to apocalyptic threats. In N. Bostrom &amp; M. M. Ćirković (Eds.), <em>Global catastrophic risks</em> (pp. 73–90). Oxford University Press. <a href=\"https://doi.org/10.1093/oso/9780198570509.003.0008\">https://doi.org/10.1093/oso/9780198570509.003.0008</a> (Access via university library)"
+        },
+        {
+          "id": "u16-r16",
+          "text": "Torres, É. P. (2018). Who would destroy the world? Omnicidal agents and related phenomena. <em>Aggression and Violent Behavior</em>, 39, 129–138. https://doi.org/10.1016/j.avb.2018.02.002 (Access via university library)"
+        }
+      ]
+    },
+    {
+      "theme": "Antinatalism",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u16-r17",
+          "text": "Benatar, D., &amp; Wasserman, D. (2015). <em>Debating Procreation: Is It Wrong to Reproduce?</em> Oxford University Press. <a href=\"https://doi.org/10.1093/acprof:oso/9780199333547.001.0001\">https://doi.org/10.1093/acprof:oso/9780199333547.001.0001</a> (Access via university library)"
+        }
+      ]
+    },
+    {
+      "theme": "Alternative framings of planetary health",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u16-r18",
+          "text": "Lovelock, J. (1979). <em>Gaia: A new look at life on Earth</em>. Oxford University Press. (Access via university library)"
+        }
+      ]
+    },
+    {
+      "theme": "Recommended fiction",
+      "level": 1,
+      "readings": [
+        {
+          "id": "u16-r19",
+          "text": "Dimaline, C. (2017). <em>The Marrow Thieves</em>. Dancing Cat Books. A work of Indigenous Futurism set in a climate-changed dystopia. (Access via university library)"
+        },
+        {
+          "id": "u16-r20",
+          "text": "Wright, A. (2013). <em>The Swan Book</em>. Giramondo. (Access via university library)"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "u16-q1",
+      "text": "Whyte argues that, for Indigenous peoples, dystopia is not the nightmare of a possible future but a description of the events of their recent past. How does this reframe the moral urgency claimed for existential risk research?"
+    },
+    {
+      "id": "u16-q2",
+      "text": "The earlier units were structured by a particular framing of “risk”. Identify one assumption in that framing that becomes visible only when contrasted with this unit’s perspectives."
+    },
+    {
+      "id": "u16-q3",
+      "text": "Escobar’s “<strong>pluriverse</strong>” claims there are many worlds; Chakrabarty’s “planetary” claims there is now only one. Are these positions compatible?"
+    },
+    {
+      "id": "u16-q4",
+      "text": "Benatar concludes that human extinction would not be a loss. The rest of this course assumes the opposite without much argument. Where does the disagreement actually lie, and what would change your mind?"
+    }
+  ]
+}

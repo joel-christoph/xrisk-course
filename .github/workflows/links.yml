@@ -1,0 +1,32 @@
+name: Check the links
+# Every Monday, a program opens each link of the reading lists. Dead links appear in the readiness list of the team area.
+on:
+  schedule:
+    - cron: '40 3 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['tools/check-links.mjs']
+permissions:
+  contents: write
+  actions: write
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: node tools/check-links.mjs
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "Course website"
+          git config user.email "x-risk@fernuni-hagen.de"
+          git add data/link-check.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Check the links of the reading lists"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+          gh workflow run site.yml

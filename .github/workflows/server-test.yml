@@ -1,0 +1,88 @@
+name: Test the server version
+# Installs the server with one command on Ubuntu and on two systems that are compatible with Red Hat Enterprise Linux 9 and 10. The page of the run shows the report.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  redhat:
+    name: AlmaLinux ${{ matrix.version }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        version: [9, 10]
+    env:
+      VM: ssh -i /vm/key -p 2222 -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o LogLevel=ERROR -o ConnectTimeout=5 -o ServerAliveInterval=20 tester@127.0.0.1
+    steps:
+      - name: Virtual machine with 4 processor cores and 8 GB memory
+        run: |
+          mkdir -p /tmp/report; df -h / /mnt; ls -l /dev/kvm; nproc; free -g
+          sudo apt-get update -qq; sudo apt-get install -y -qq qemu-system-x86 qemu-utils cloud-image-utils > /dev/null
+          sudo chmod 666 /dev/kvm
+          big=$(df --output=avail,target / /mnt | tail -2 | sort -n | tail -1 | awk '{print $2}'); sudo mkdir -p "${big%/}/vmdisk"; sudo ln -s "${big%/}/vmdisk" /vm; sudo chown "$USER" "${big%/}/vmdisk"; cd /vm
+          curl -fsSL --retry 5 -o disk.qcow2 "https://repo.almalinux.org/almalinux/${{ matrix.version }}/cloud/x86_64/images/AlmaLinux-${{ matrix.version }}-GenericCloud-latest.x86_64.qcow2"
+          qemu-img resize -q disk.qcow2 60G
+          ssh-keygen -q -t ed25519 -N '' -f key
+          printf '#cloud-config\nusers:\n  - name: tester\n    sudo: "ALL=(ALL) NOPASSWD:ALL"\n    shell: /bin/bash\n    ssh_authorized_keys:\n      - %s\n' "$(cat key.pub)" > user-data
+          cloud-localds seed.iso user-data
+          qemu-system-x86_64 -enable-kvm -cpu host -smp 4 -m 8192 -drive file=disk.qcow2,if=virtio,cache=unsafe -drive file=seed.iso,if=virtio,format=raw -nic user,model=virtio-net-pci,hostfwd=tcp:127.0.0.1:2222-:22,hostfwd=tcp:127.0.0.1:8080-:80,hostfwd=tcp:127.0.0.1:8443-:443 -display none -serial file:/vm/console.log -daemonize
+          for i in $(seq 60); do $VM true 2>/dev/null && break; sleep 4; done; $VM 'cat /etc/redhat-release; getenforce; uname -r' | tee /tmp/report/system.txt
+      - name: A new machine as an administrator would get it
+        run: |
+          $VM 'sudo dnf install -y -q git firewalld > /dev/null 2>&1; sudo systemctl enable -q --now firewalld; echo "firewalld: $(sudo firewall-cmd --state 2>&1)"; command -v podman || echo "podman is not installed yet"; df -h / | tail -1' | tee -a /tmp/report/system.txt
+          # A mail server for the test. It writes every email into one file.
+          cat > /tmp/mail.py <<'PY'
+          import asyncio
+          async def talk(r, w):
+              w.write(b'220 test\r\n'); data = False
+              while line := await r.readline():
+                  if data:
+                      open('/tmp/mails.txt', 'ab').write(line)
+                      if line == b'.\r\n': data = False; w.write(b'250 ok\r\n')
+                  elif line.upper().startswith(b'DATA'): data = True; w.write(b'354 go\r\n')
+                  elif line.upper().startswith(b'QUIT'): w.write(b'221 bye\r\n'); break
+                  else: w.write(b'250 ok\r\n')
+              w.close()
+          async def main():
+              async with await asyncio.start_server(talk, '0.0.0.0', 2525) as s: await s.serve_forever()
+          asyncio.run(main())
+          PY
+          $VM 'cat > /tmp/mail.py' < /tmp/mail.py; $VM 'sudo systemd-run -q --unit=testmail python3 /tmp/mail.py; sleep 1; systemctl is-active testmail'
+      - name: Installation with the command of the guide
+        run: |
+          start=$(date +%s)
+          $VM "git clone -q https://github.com/${{ github.repository }} && cd xrisk-course && git checkout -q ${{ github.sha }} && sudo SITE_HOST=localhost 'SMTP_URL=smtp://host.containers.internal:2525?ignoreTLS=true' 'MAIL_FROM=Course <course@example.org>' TEAM=nora@example.org=jehn COURSE_KEY=\$(openssl rand -base64 32) ./server/install.sh" > /tmp/report/install.txt 2>&1; echo "exit code $?, $(( $(date +%s) - start )) seconds" | tee -a /tmp/report/install.txt
+        shell: bash {0}
+      - name: Look at the website from outside and from inside
+        shell: bash {0}
+        run: |
+          cat > /tmp/look.sh <<'SH'
+          echo "podman $(podman --version | cut -d' ' -f3)"; sudo podman ps -a --format '{{.Names}} {{.Status}}'; for s in xrisk-app xrisk-caddy; do echo "$s: $(systemctl is-active $s), at start: $(systemctl is-enabled $s 2>&1)"; done
+          curl -ksS -o /tmp/home.html -w 'inside, home page: %{http_code} %{size_download} bytes\n' https://localhost/; echo "server version: $(grep -c xr-server /tmp/home.html)"
+          curl -ksS -o /dev/null -w 'inside, PDF: %{http_code} %{size_download} bytes\n' https://localhost/syllabus/syllabus.pdf
+          curl -ksS -w ' api/me\n' https://localhost/api/me
+          curl -ksS -o /dev/null -w 'sign-in link requested: %{http_code}\n' -H 'Origin: https://localhost' -H 'Content-Type: application/json' -d '{"email":"nora@example.org"}' https://localhost/api/login; sleep 4; echo "emails with a sign-in link: $(grep -c 'login=' /tmp/mails.txt 2>/dev/null)"
+          echo "SELinux: $(getenforce), denials since the start:"; { sudo ausearch -m avc -ts boot 2>/dev/null; sudo journalctl -b -k --no-pager -o cat 2>/dev/null; } | grep 'avc: *denied' | sed 's/.*avc: *//; s/pid=[0-9]* //; s/ino=[0-9]* //' | sort | uniq -c | sort -rn | head -12
+          echo "journal:"; sudo journalctl -b -u xrisk-app --no-pager -o cat 2>/dev/null | grep -v 'container \(create\|init\|start\|died\|remove\|attach\)' | head -${1:-6} | cut -c1-400; systemctl is-enabled netavark-firewalld-reload.service; ls -Zd ~/xrisk-course/server/.env; sudo ls -lZ /var/lib/containers/storage/volumes/xrisk-data/_data | head -8; free -m | sed -n 2p; df -h / | tail -1
+          SH
+          $VM 'cat > /tmp/look.sh' < /tmp/look.sh
+          outside() { curl -ksS --max-time 20 -o /dev/null -w "outside, $1: %{http_code} %{size_download} bytes in %{time_total} s\n" "https://localhost:8443$1"; }
+          { $VM bash /tmp/look.sh; outside /; outside /units/3/; curl -sS --max-time 20 -o /dev/null -w 'outside, http goes to %{redirect_url}\n' http://localhost:8080/
+            $VM 'curl -sSL -o /tmp/jfk.wav https://github.com/ggml-org/whisper.cpp/raw/master/samples/jfk.wav; sudo podman cp /tmp/jfk.wav xrisk-app:/tmp/jfk.wav; sudo podman exec xrisk-app /opt/whisper/whisper-cli -m /opt/whisper/model.bin -f /tmp/jfk.wav -nt 2>/dev/null; sudo podman exec xrisk-app sh -c "echo keep > /data/keep.txt"'
+            echo "== after a restart of the machine =="; $VM 'sudo systemctl reboot' || true; sleep 25; for i in $(seq 60); do $VM true 2>/dev/null && break; sleep 4; done
+            for i in $(seq 30); do curl -ksS --max-time 5 -o /dev/null -f https://localhost:8443/today/ 2>/dev/null && break; sleep 4; done; $VM bash /tmp/look.sh 60; outside /today/
+            $VM 'sudo podman exec xrisk-app sh -c "cd /data/site && touch data/test && rm data/test && echo Files can be changed, \$(git status --short | wc -l) differences"; sudo podman exec xrisk-app sh -c "cd /srv/server && node test.mjs" 2>&1 | grep -v "^ok" | tail -12'
+            echo "== after an administrator has reloaded the firewall =="; $VM 'sudo firewall-cmd --reload'; sleep 5; outside /units/9/
+            echo "== after an update with the same command =="; start=$(date +%s); $VM 'cd xrisk-course && sudo ./server/install.sh > /tmp/update.txt 2>&1; echo "exit code $?"; tail -3 /tmp/update.txt'; echo "$(( $(date +%s) - start )) seconds"; $VM 'sudo podman exec xrisk-app cat /data/keep.txt'; $VM bash /tmp/look.sh; outside /units/16/
+            echo "== the other commands of the guide =="
+            $VM 'cd xrisk-course; sudo ./server/install.sh check; echo "check: exit code $? (1 is right here, because the course key is an invented one)"; sudo ./server/install.sh link nora@example.org | sed "s/login=.*/login=(hidden)/"; sudo ./server/install.sh link nobody@example.org; echo "link for a stranger: exit code $?"; sudo ./server/install.sh restore; echo "list of the backups: exit code $?"'
+            $VM 'cd xrisk-course; echo BACKUP_NOW=1 | sudo tee -a server/.env > /dev/null; sudo systemctl restart xrisk-app xrisk-caddy; sleep 45; sudo ./server/install.sh restore; sudo ./server/install.sh restore "$(date -u +%F)"; echo "restore: exit code $?"; sudo podman exec xrisk-app ls -l /data /data/backup'
+            $VM 'cd xrisk-course; sudo ./server/install.sh settings < /dev/null; echo "settings without a terminal: exit code $?"; sudo podman images | cut -c1-110; df -h / | tail -1'; outside /units/2/
+          } > /tmp/report/website.txt 2>&1
+          tail -60 /tmp/report/install.txt > /tmp/report/install-end.txt; grep -nE -i 'error|denied|warn' /tmp/report/install.txt | head -40 > /tmp/report/install-warnings.txt; rm /tmp/report/install.txt; tail -c 3000 /vm/console.log > /tmp/report/console.txt; cat /tmp/report/website.txt
+      - name: Report
+        if: always()
+        run: |
+          cd /tmp/report; for f in *.txt; do printf '### AlmaLinux ${{ matrix.version }}: %s\n\n```\n' "$f"; tail -c 60000 "$f"; printf '\n```\n\n'; done | tee -a "$GITHUB_STEP_SUMMARY"

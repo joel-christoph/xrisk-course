@@ -1,0 +1,86 @@
+{
+ "unit": 10,
+ "version": 1,
+ "at": "2026-12-31",
+ "seconds": 851.5,
+ "media": "media/unit-10/9c4b2dea/",
+ "captions": "ready",
+ "chapters": [
+  {
+   "t": 0,
+   "title": "Welcome"
+  },
+  {
+   "t": 43.2,
+   "title": "What to read for this unit"
+  },
+  {
+   "t": 78.8,
+   "title": "What's in this unit?"
+  },
+  {
+   "t": 89.3,
+   "title": "The ferret experiments"
+  },
+  {
+   "t": 162.1,
+   "title": "Three terms"
+  },
+  {
+   "t": 201.9,
+   "title": "One Health"
+  },
+  {
+   "t": 248.8,
+   "title": "H5N1 in dairy cattle"
+  },
+  {
+   "t": 306.2,
+   "title": "Two kinds of pandemic"
+  },
+  {
+   "t": 364.4,
+   "title": "A working definition"
+  },
+  {
+   "t": 412.5,
+   "title": "Information hazards"
+  },
+  {
+   "t": 452,
+   "title": "AI and bioweapons"
+  },
+  {
+   "t": 517.8,
+   "title": "Delay, detect, defend"
+  },
+  {
+   "t": 592.2,
+   "title": "Treaties on biological weapons"
+  },
+  {
+   "t": 657.5,
+   "title": "Back to the ferrets"
+  },
+  {
+   "t": 724.9,
+   "title": "Reflection questions"
+  },
+  {
+   "t": 750.7,
+   "title": "Answers and next units"
+  },
+  {
+   "t": 797.8,
+   "title": "So, what did we learn?"
+  },
+  {
+   "t": 833.5,
+   "title": "Contact"
+  },
+  {
+   "t": 846.5,
+   "title": "End"
+  }
+ ]
+}

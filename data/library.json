@@ -1,0 +1,689 @@
+[
+  {
+    "id": "l-existential-crunch",
+    "kind": "blogs",
+    "title": "Existential Crunch",
+    "by": "Florian Ulrich Jehn",
+    "url": "https://existentialcrunch.substack.com/",
+    "access": "free",
+    "text": "Explains research on food, collapse and global risk in plain language. The author teaches in this course.",
+    "units": [
+      2,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-sentinel",
+    "kind": "blogs",
+    "title": "Sentinel Global Risks Watch",
+    "by": "Sentinel",
+    "url": "https://blog.sentinel-team.org/",
+    "access": "free",
+    "text": "A regular report on events that could grow into a global catastrophe, with forecasts.",
+    "units": [
+      2,
+      12
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-ai-safety-newsletter",
+    "kind": "blogs",
+    "title": "AI Safety Newsletter",
+    "by": "Center for AI Safety",
+    "url": "https://newsletter.safe.ai/",
+    "access": "free",
+    "text": "News on the safety of AI. No technical knowledge is necessary.",
+    "units": [
+      11
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-import-ai",
+    "kind": "blogs",
+    "title": "Import AI",
+    "by": "Jack Clark",
+    "url": "https://jack-clark.net/",
+    "access": "free",
+    "text": "Weekly newsletter on new research in AI. The author works for an AI company.",
+    "units": [
+      11
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-restricted-data",
+    "kind": "blogs",
+    "title": "Restricted Data",
+    "by": "Alex Wellerstein",
+    "url": "https://blog.nuclearsecrecy.com/",
+    "access": "free",
+    "text": "A historian of science writes about nuclear weapons and secrecy.",
+    "units": [
+      8,
+      13
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-bulletin",
+    "kind": "blogs",
+    "title": "Bulletin of the Atomic Scientists",
+    "by": "",
+    "url": "https://thebulletin.org/",
+    "access": "free",
+    "text": "Magazine on nuclear risk, climate change, biological threats and AI.",
+    "units": [
+      9,
+      10,
+      11,
+      13
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-polycrisis",
+    "kind": "blogs",
+    "title": "Polycrisis.org",
+    "by": "Cascade Institute",
+    "url": "https://polycrisis.org/",
+    "access": "free",
+    "text": "Texts, researchers and a library on crises that make each other worse.",
+    "units": [
+      5
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-carbon-brief",
+    "kind": "blogs",
+    "title": "Carbon Brief",
+    "by": "",
+    "url": "https://www.carbonbrief.org/",
+    "access": "free",
+    "text": "Clear articles on climate science and climate policy.",
+    "units": [
+      9
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-futures",
+    "kind": "journals",
+    "title": "Futures",
+    "by": "Elsevier",
+    "url": "https://www.sciencedirect.com/journal/futures",
+    "access": "paid",
+    "text": "Futures studies. Several readings of this course come from this journal.",
+    "units": [
+      2,
+      8,
+      12
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-risk-analysis",
+    "kind": "journals",
+    "title": "Risk Analysis",
+    "by": "Society for Risk Analysis",
+    "url": "https://onlinelibrary.wiley.com/journal/15396924",
+    "access": "paid",
+    "text": "Research on the measurement, perception and management of risks.",
+    "units": [
+      2,
+      3,
+      4,
+      7
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-global-sustainability",
+    "kind": "journals",
+    "title": "Global Sustainability",
+    "by": "Cambridge University Press",
+    "url": "https://www.cambridge.org/core/journals/global-sustainability",
+    "access": "free",
+    "text": "Open access. Research on how the Earth system and societies change each other.",
+    "units": [
+      5,
+      9
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-ijdrs",
+    "kind": "journals",
+    "title": "International Journal of Disaster Risk Science",
+    "by": "Springer",
+    "url": "https://link.springer.com/journal/13753",
+    "access": "free",
+    "text": "Open access. Research on disasters and their causes.",
+    "units": [
+      2,
+      7,
+      14
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-health-security",
+    "kind": "journals",
+    "title": "Health Security",
+    "by": "",
+    "url": "https://journals.sagepub.com/home/hsx",
+    "access": "paid",
+    "text": "Epidemics, biological weapons and the preparation of health systems.",
+    "units": [
+      10
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-jpnd",
+    "kind": "journals",
+    "title": "Journal for Peace and Nuclear Disarmament",
+    "by": "Research Center for Nuclear Weapons Abolition, Nagasaki University",
+    "url": "https://www.tandfonline.com/journals/rpnd20",
+    "access": "free",
+    "text": "Open access. Research on nuclear weapons, arms control and peace.",
+    "units": [
+      13,
+      14
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-sgs",
+    "kind": "journals",
+    "title": "Science & Global Security",
+    "by": "",
+    "url": "https://scienceandglobalsecurity.org/",
+    "access": "free",
+    "text": "Technical articles on nuclear weapons and arms control.",
+    "units": [
+      7,
+      13
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-cliodynamics",
+    "kind": "journals",
+    "title": "Cliodynamics",
+    "by": "University of California",
+    "url": "https://escholarship.org/uc/irows_cliodynamics",
+    "access": "free",
+    "text": "Open access. History with mathematical models.",
+    "units": [
+      3,
+      8
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-esd",
+    "kind": "journals",
+    "title": "Earth System Dynamics",
+    "by": "Copernicus",
+    "url": "https://esd.copernicus.org/",
+    "access": "free",
+    "text": "Open access. Research on how the parts of the Earth system interact.",
+    "units": [
+      5,
+      9
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-terra",
+    "kind": "tools",
+    "title": "TERRA",
+    "by": "Centre for the Study of Existential Risk",
+    "url": "https://www.x-risk.net/",
+    "access": "free",
+    "text": "A growing list of publications on existential risk. Volunteers judge each new text.",
+    "units": [
+      2,
+      12
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-owid",
+    "kind": "tools",
+    "title": "Our World in Data",
+    "by": "",
+    "url": "https://ourworldindata.org/",
+    "access": "free",
+    "text": "Charts and texts on nuclear weapons, pandemics, climate, food and many other subjects.",
+    "units": [
+      2,
+      6,
+      9,
+      10,
+      13
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-nukemap",
+    "kind": "tools",
+    "title": "NUKEMAP",
+    "by": "Alex Wellerstein",
+    "url": "https://nuclearsecrecy.com/nukemap/",
+    "access": "free",
+    "text": "Shows the effects of a nuclear explosion on a map.",
+    "units": [
+      7,
+      13
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-metaculus",
+    "kind": "tools",
+    "title": "Metaculus",
+    "by": "",
+    "url": "https://www.metaculus.com/",
+    "access": "free",
+    "text": "Platform for forecasts, with many questions on global risks.",
+    "units": [
+      3,
+      12
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-seshat",
+    "kind": "tools",
+    "title": "Seshat, Global History Databank",
+    "by": "",
+    "url": "https://seshat-db.com/",
+    "access": "free",
+    "text": "Data on past societies. Historians use it to study crises.",
+    "units": [
+      8
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-em-dat",
+    "kind": "tools",
+    "title": "EM-DAT",
+    "by": "UCLouvain",
+    "url": "https://www.emdat.be/",
+    "access": "free",
+    "text": "Database of disasters since 1900. Free for research after registration.",
+    "units": [
+      3,
+      7,
+      8
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-sentry",
+    "kind": "tools",
+    "title": "Sentry",
+    "by": "NASA",
+    "url": "https://cneos.jpl.nasa.gov/sentry/",
+    "access": "free",
+    "text": "List of known asteroids that could hit the Earth in the next 100 years, with the probability of each.",
+    "units": [
+      2,
+      3
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-tipping-points",
+    "kind": "tools",
+    "title": "Global Tipping Points",
+    "by": "University of Exeter",
+    "url": "https://global-tipping-points.org/",
+    "access": "free",
+    "text": "Reports on tipping points in climate and society.",
+    "units": [
+      5,
+      9
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-ipcc-atlas",
+    "kind": "tools",
+    "title": "IPCC Interactive Atlas",
+    "by": "IPCC",
+    "url": "https://interactive-atlas.ipcc.ch/",
+    "access": "free",
+    "text": "Maps of the climate for different levels of warming.",
+    "units": [
+      9
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-ghs-index",
+    "kind": "tools",
+    "title": "Global Health Security Index",
+    "by": "Nuclear Threat Initiative and Johns Hopkins Center for Health Security",
+    "url": "https://ghsindex.org/",
+    "access": "free",
+    "text": "Compares how well 195 countries are prepared for epidemics.",
+    "units": [
+      10
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-epoch",
+    "kind": "tools",
+    "title": "Data on AI",
+    "by": "Epoch AI",
+    "url": "https://epoch.ai/data",
+    "access": "free",
+    "text": "Data on AI models, computing power and data centres.",
+    "units": [
+      11
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-bluedot",
+    "kind": "courses",
+    "title": "Courses on AI and biosecurity",
+    "by": "BlueDot Impact",
+    "url": "https://bluedot.org/courses",
+    "access": "free",
+    "text": "Short online courses with small discussion groups and a certificate.",
+    "units": [
+      10,
+      11
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-disarmament",
+    "kind": "courses",
+    "title": "Disarmament Education Dashboard",
+    "by": "United Nations Office for Disarmament Affairs",
+    "url": "https://www.disarmamenteducation.org/",
+    "access": "free",
+    "text": "Online courses on weapons of mass destruction and arms control.",
+    "units": [
+      13,
+      14
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-aises",
+    "kind": "courses",
+    "title": "AI Safety, Ethics, and Society",
+    "by": "Dan Hendrycks",
+    "url": "https://www.aisafetybook.com/",
+    "access": "free",
+    "text": "Textbook and course for readers from all disciplines.",
+    "units": [
+      1,
+      11
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-complexity",
+    "kind": "courses",
+    "title": "Complexity Explorer",
+    "by": "Santa Fe Institute",
+    "url": "https://www.complexityexplorer.org/",
+    "access": "free",
+    "text": "Online courses on complex systems, from an introduction to individual methods.",
+    "units": [
+      3,
+      5
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-rethinking",
+    "kind": "courses",
+    "title": "Statistical Rethinking",
+    "by": "Richard McElreath",
+    "url": "https://github.com/rmcelreath/stat_rethinking_2024",
+    "access": "free",
+    "text": "Complete video course on Bayesian statistics.",
+    "units": [
+      3
+    ],
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "l-hkcrc",
+    "kind": "courses",
+    "title": "Ethics and Global Catastrophic Risks",
+    "by": "Hong Kong Catastrophic Risk Centre, Lingnan University",
+    "url": "https://www.ln.edu.hk/philoso/hkcrc/risk",
+    "access": "free",
+    "text": "Eight modules on the ethics of catastrophic risks.",
+    "units": [
+      1,
+      2
+    ],
+    "checked": "2027-01-01",
+    "approved": false
+  },
+  {
+    "id": "l-precipice-group",
+    "kind": "courses",
+    "title": "The Precipice Reading Group",
+    "by": "Centre for Effective Altruism",
+    "url": "https://www.effectivealtruism.org/virtual-programs/the-precipice-reading-group/",
+    "access": "free",
+    "text": "Groups of four to eight people read “The Precipice” by Toby Ord in eight weeks. New groups start every three months.",
+    "units": [
+      1,
+      2
+    ],
+    "checked": "2027-01-01",
+    "approved": false
+  },
+  {
+    "id": "l-eric",
+    "kind": "courses",
+    "title": "Existential Risks Introductory Course",
+    "by": "Cambridge Existential Risks Initiative",
+    "url": "https://www.lesswrong.com/posts/oaYfCjJXtHGxXckwg/introducing-the-existential-risks-introductory-course-eric",
+    "access": "free",
+    "text": "Syllabus of an introductory course for groups from 2022.",
+    "units": [
+      2
+    ],
+    "checked": "2027-01-01",
+    "approved": false
+  },
+  {
+    "id": "l-reed",
+    "kind": "courses",
+    "title": "Global Catastrophic Risks",
+    "by": "Alexander Montgomery, Reed College",
+    "url": "https://people.reed.edu/~ahm/Courses/Reed-POL-444-2023-S3_GCR/Syllabus/Reed-POL-444-2023-S3_GCR_Syllabus.pdf",
+    "access": "free",
+    "text": "Syllabus of a university course from 2023 with its reading list.",
+    "units": [
+      2,
+      13
+    ],
+    "checked": "2027-01-01",
+    "approved": false
+  },
+  {
+    "id": "l-eunpdc",
+    "kind": "courses",
+    "title": "EU Non-Proliferation and Disarmament eLearning Course",
+    "by": "EU Non-Proliferation and Disarmament Consortium",
+    "url": "https://nonproliferation-elearning.eu/",
+    "access": "free",
+    "text": "Twenty learning units on nuclear, chemical and biological weapons and on arms control. You can earn a certificate.",
+    "units": [
+      10,
+      13,
+      14
+    ],
+    "checked": "2027-01-01",
+    "approved": false
+  },
+  {
+    "id": "l-planetary",
+    "kind": "courses",
+    "title": "Planetary Boundaries and Human Opportunities",
+    "by": "SDG Academy",
+    "url": "https://sdgacademy.org/course/planetary-boundaries-human-opportunities/",
+    "access": "free",
+    "text": "Recorded lectures by Johan Rockström and other researchers on the limits of the Earth system.",
+    "units": [
+      5,
+      9
+    ],
+    "checked": "2027-01-01",
+    "approved": false
+  },
+  {
+    "id": "l-uncclearn",
+    "kind": "courses",
+    "title": "UN CC:Learn",
+    "by": "One UN Climate Change Learning Partnership",
+    "url": "https://www.uncclearn.org/",
+    "access": "free",
+    "text": "More than 120 courses on climate change, many of them in several languages.",
+    "units": [
+      9
+    ],
+    "checked": "2027-01-01",
+    "approved": false
+  },
+  {
+    "id": "l-elements-of-ai",
+    "kind": "courses",
+    "title": "Elements of AI",
+    "by": "University of Helsinki and MinnaLearn",
+    "url": "https://www.elementsofai.com/",
+    "access": "free",
+    "text": "Explains without programming what AI is and how it works. In more than 20 languages.",
+    "units": [
+      11
+    ],
+    "checked": "2027-01-01",
+    "approved": false
+  },
+  {
+    "id": "l-fao",
+    "kind": "courses",
+    "title": "FAO elearning Academy",
+    "by": "Food and Agriculture Organization of the United Nations",
+    "url": "https://elearning.fao.org/",
+    "access": "free",
+    "text": "Courses on food security, farming and natural resources in several languages.",
+    "units": [
+      6
+    ],
+    "checked": "2027-01-01",
+    "approved": false
+  },
+  {
+    "id": "l-infrastructure",
+    "kind": "courses",
+    "title": "Resilience, Sustainability & Digitalisation in Critical Infrastructure",
+    "by": "Stergios-Aristoteles Mitoulis and Sotirios Argyroudis",
+    "url": "https://zenodo.org/records/13999583",
+    "access": "free",
+    "text": "Notes for the seven lectures of an open online course from 2024.",
+    "units": [
+      7
+    ],
+    "checked": "2027-01-01",
+    "approved": false
+  },
+  {
+    "id": "l-core-econ",
+    "kind": "courses",
+    "title": "The Economy 2.0",
+    "by": "CORE Econ",
+    "url": "https://books.core-econ.org/",
+    "access": "free",
+    "text": "Open textbook for a first course in economics, also on climate change and financial crises.",
+    "units": [
+      15
+    ],
+    "checked": "2027-01-01",
+    "approved": false
+  },
+  {
+    "id": "l-un-law",
+    "kind": "courses",
+    "title": "Audiovisual Library of International Law",
+    "by": "United Nations",
+    "url": "https://legal.un.org/avl/",
+    "access": "free",
+    "text": "Lectures by scholars and practitioners from many countries. The Mini-Series is for beginners.",
+    "units": [
+      14
+    ],
+    "checked": "2027-01-01",
+    "approved": false
+  },
+  {
+    "id": "l-mit-war",
+    "kind": "courses",
+    "title": "Causes and Prevention of War",
+    "by": "Stephen Van Evera, MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/17-42-causes-and-prevention-of-war-spring-2018/",
+    "access": "free",
+    "text": "Lecture notes, readings and exams of a university course from 2018.",
+    "units": [
+      13
+    ],
+    "checked": "2027-01-01",
+    "approved": false
+  }
+]

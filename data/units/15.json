@@ -1,0 +1,112 @@
+{
+  "number": 15,
+  "discipline": "Economics",
+  "question": "How can societies allocate scarce resources across present needs, future welfare, and the reduction of global catastrophic and existential risk?",
+  "lecturer": "christoph",
+  "introduction": [
+    "Economics enters this course at three levels. There is the discipline and what it can measure, the tools it applies to reach decisions, and the economic system that produces, transmits or reduces risk.",
+    "As a discipline, economics studies how scarce resources are allocated among competing uses. Its strength lies in making trade-offs explicit enough to compare. That depends on measurement. Anything that has a price can be weighed against everything else that has a price. Anything that has no price must be assigned one, or it is likely to be omitted from the analysis. Two things resist this. Events without precedent do not yet have any record which can be used to estimate how often they are likely to happen or how much damage they will do, so the calculation needs numbers nobody can observe. Normative questions ask how things <em>should</em> or <em>ought</em> to be, rather than how they actually are – for example, about what is owed to people who do not yet exist. In other words, they are moral as much as empirical. Economists have no agreed method for settling them.",
+    "The tools economists apply to catastrophic risk were built for standard decisions. <strong>Cost-benefit analysis</strong> is designed to treat damage as a cost within the economy, so even a very large loss can be incorporated into the calculation without questioning the framework itself. <strong>Externality pricing</strong> assumes that harm occurring outside a transaction can be measured and charged back to whoever caused it, though in practice it is discussed more often than applied. <strong>Discounting</strong> converts future costs and benefits into present-day values and makes explicit how much less weight is given to benefits that occur further in the future. A high rate reduces the incentive to do anything about that future. Discounting also rests on two assumptions: (a) someone will still exist to receive the benefit, and (b) the economy will keep growing (which is what makes market rates defensible in the first place). A catastrophe defeats all three tools at once, because it removes the entire economic basis for the calculation.",
+    "Unit 2 set out three ways the human future can be foreclosed, and the above tools fail differently in each. Extinction leaves nobody to receive any benefit, so everything after that point is worth nothing whatever discount rate is chosen. Unrecoverable collapse leaves survivors in an economy that cannot rebuild, so the growth assumption behind market discount rates no longer applies. Unrecoverable dystopia is the hardest case, because output may keep rising while the things that make life worth living are permanently lost. A prosperous and permanently disenfranchised world registers as a success in the national accounts. Exploitation presents the same problem at smaller scale. An economy can grow while the gains go to a narrow group and the costs fall on people with no way to refuse them. No standard measure of output records the difference.",
+    "<strong>Biodiversity loss</strong> belongs to the second and third of these. A species that goes extinct does not come back. The relationships between species in an ecosystem may take millions of years to establish. Cost-benefit analysis treats such damage as a loss to be weighed against benefits, when what has happened is that an option has been closed for good.",
+    "How steeply to discount is the question underlying most disputes about sustainability, since, at conventional rates, a catastrophe two centuries away has an almost negligible present value. The Martin Weitzman and William Nordhaus exchange over discounting climate damages anchors that debate. Weitzman’s dismal theorem, that expected damages can be unbounded under fat-tailed uncertainty, is the most forceful statement of where cost-benefit analysis fails. Which catastrophes to avert when budgets are finite is taken up in the further readings.",
+    "Global and national economic systems can produce or exacerbate the risks described in the earlier units, notably <strong>market failures</strong>, where individually reasonable decisions produce an outcome nobody would choose: corporations invest in areas where they can harvest returns and rarely fund prevention that benefits everyone else. Insurers cannot cover large-scale catastrophic scenarios, whose scale is too large to spread across other policyholders and whose probability cannot be estimated from past events. Where cover does exist, the compensation paid afterwards is of no use to those who did not survive. Investors and governments discount the future at rates set in markets, which excludes the people who gain most from prevention.",
+    "<strong>Sustainability</strong> asks whether such a system can continue. Partha Dasgupta posits that a development path counts as sustainable only if inclusive wealth, the respective stocks of produced, human and natural capital, does not decline. The trend gives reason for concern: natural capital per person fell by nearly 40 percent between 1992 and 2014, while produced capital per person doubled.",
+    "The systemic risks illustrated by Units 5, 6 and 7 are also often underappreciated in their most extreme scenarios, both in theory and in practice. Daron Acemoglu et al. show why the relationships between economic actors matter in this regard. For example, concentration and just-in-time production raise output without providing any safeguards against systemic failure.",
+    "Most fundamentally, Chad Jones asks whether growth itself raises existential risk. He treats faster technological progress as both a source of wealth and a source of hazard, then examines scenarios in which slowing down can be welfare-improving. This relates to the downsides of <strong>competitive dynamics</strong> in driving economic growth in contemporary capitalist economic systems."
+  ],
+  "required": [
+    {
+      "id": "u15-r1",
+      "text": "Dasgupta, P. (2021). <em>The Economics of Biodiversity: The Dasgupta Review. Headline Messages</em> (pp. 1–5). HM Treasury. <a href=\"https://assets.publishing.service.gov.uk/media/60182857d3bf7f70c2afe5bb/Dasgupta_Review_-_Headline_Messages.pdf\">https://assets.publishing.service.gov.uk/media/60182857d3bf7f70c2afe5bb/Dasgupta_Review_-_Headline_Messages.pdf</a> (Open access)",
+      "kind": "documents"
+    },
+    {
+      "id": "u15-r2",
+      "text": "Acemoglu, D., Ozdaglar, A., &amp; Tahbaz-Salehi, A. (2015). Systemic Risk and Stability in Financial Networks. <em>American Economic Review</em>, 105(2), 564–608. <a href=\"https://doi.org/10.1257/aer.20130456\">https://doi.org/10.1257/aer.20130456</a> (Access via university library)"
+    },
+    {
+      "id": "u15-r3",
+      "text": "Weitzman, M. L. (2009). On Modeling and Interpreting the Economics of Catastrophic Climate Change. <em>Review of Economics and Statistics</em>, 91(1), 1–19. <a href=\"https://doi.org/10.1162/rest.91.1.1\">https://doi.org/10.1162/rest.91.1.1</a> (Access via university library)"
+    },
+    {
+      "id": "u15-r4",
+      "text": "Nordhaus, W. D. (2011). The Economics of Tail Events with an Application to Climate Change. <em>Review of Environmental Economics and Policy</em>, 5(2), 240–257. <a href=\"https://doi.org/10.1093/reep/rer004\">https://doi.org/10.1093/reep/rer004</a> (Access via university library)"
+    },
+    {
+      "id": "u15-r5",
+      "text": "Kemp, L., Belfield, H., Quigley, E., Weitzdörfer, J., &amp; Beard, S. J. (2024). Financing our final hour. In S. J. Beard &amp; T. Hobson (Eds.), <em>An Anthology of Global Risk</em> (pp. 641–694). Open Book Publishers. https://doi.org/10.11647/obp.0360.23 (Open access)"
+    },
+    {
+      "id": "u15-r6",
+      "text": "Jones, C. I. (2024). The AI Dilemma: Growth versus Existential Risk. <em>American Economic Review: Insights</em>, 6(4), 575–590. <a href=\"https://doi.org/10.1257/aeri.20230570\">https://doi.org/10.1257/aeri.20230570</a> (Access via university library)"
+    }
+  ],
+  "further": [
+    {
+      "theme": "Systemic and catastrophic risk",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u15-r7",
+          "text": "Martin, I. W. R., &amp; Pindyck, R. S. (2015). Averting Catastrophes: The Strange Economics of Scylla and Charybdis. <em>American Economic Review</em>, 105(10), 2947–2985. <a href=\"https://doi.org/10.1257/aer.20140806\">https://doi.org/10.1257/aer.20140806</a> PDF: <a href=\"https://pubs.aeaweb.org/doi/pdfplus/10.1257/aer.20140806\">https://pubs.aeaweb.org/doi/pdfplus/10.1257/aer.20140806</a> (Open access)"
+        },
+        {
+          "id": "u15-r8",
+          "text": "Posner, R. A. (2004). <em>Catastrophe: Risk and Response</em>. Oxford University Press. Chapter 3 (pp. 139–198). Also listed in Unit 14. <a href=\"https://doi.org/10.1093/oso/9780195178135.001.0001\">https://doi.org/10.1093/oso/9780195178135.001.0001</a> (Access via university library)"
+        },
+        {
+          "id": "u15-r9",
+          "text": "Taylor, P. (2008). Catastrophes and insurance. In N. Bostrom &amp; M. M. Ćirković (Eds.), <em>Global catastrophic risks</em> (pp. 164–183). Oxford University Press. <a href=\"https://doi.org/10.1093/oso/9780198570509.003.0012\">https://doi.org/10.1093/oso/9780198570509.003.0012</a> (Access via university library)"
+        }
+      ]
+    },
+    {
+      "theme": "Financial crises",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u15-r10",
+          "text": "Daníelsson, J. (2022). <em>The Illusion of Control: Why Financial Crises Happen, and What We Can (and Can’t) Do About It</em>. Yale University Press. <a href=\"https://yalebooks.yale.edu/book/9780300234817/the-illusion-of-control/\">https://yalebooks.yale.edu/book/9780300234817/the-illusion-of-control/</a> (Access via university library)"
+        },
+        {
+          "id": "u15-r11",
+          "text": "Tooze, A. (2018). <em>Crashed: How a Decade of Financial Crises Changed the World</em>. Penguin. <a href=\"https://www.penguinrandomhouse.com/books/301357/crashed-by-adam-tooze/\">https://www.penguinrandomhouse.com/books/301357/crashed-by-adam-tooze/</a> (Access via university library)"
+        }
+      ]
+    },
+    {
+      "theme": "Recommended fiction",
+      "level": 1,
+      "readings": [
+        {
+          "id": "u15-r12",
+          "text": "“Margin Call” (Chandor, 2011, film). Available on streaming services. https://www.ardplus.de/details/a0S010000049yQp-der-grosse-crash-margin-call (Commercial access)",
+          "media": "video"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "u15-q1",
+      "text": "The Nordhaus and Weitzman exchange hinges on whether catastrophe is a long-tail probability or a structural feature of damage functions. Which framing is more defensible for AI risk specifically?"
+    },
+    {
+      "id": "u15-q2",
+      "text": "Weitzman’s dismal theorem implies the social discount rate is undefined for fat-tailed climate risk. If you accept it, what does that imply for the cost-benefit analysis underlying much regulation?"
+    },
+    {
+      "id": "u15-q3",
+      "text": "Jones’s model suggests that slowing down the development of AI can raise welfare even if it reduces growth. What is the most fragile assumption, and how would you test it?"
+    },
+    {
+      "id": "u15-q4",
+      "text": "Acemoglu et al. show that systemic risk depends on network structure. Apply this to food supply chains, frontier-AI cloud infrastructure, or the global pharmaceutical base: where would marginal investment most effectively reduce systemic risk?"
+    },
+    {
+      "id": "u15-q5",
+      "text": "Kemp et al. show how finance flows into activities that raise catastrophic risk. Which instrument could redirect those flows, such as insurance requirements, disclosure rules or public investment? What would stop it from working in practice?"
+    }
+  ]
+}

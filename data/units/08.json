@@ -1,0 +1,194 @@
+{
+  "number": 8,
+  "discipline": "History",
+  "question": "What are the historical cases and theories of collapse?",
+  "lecturer": "jehn",
+  "introduction": [
+    "Global catastrophe is not a future abstraction. The Black Death, the Second World War and totalitarian political systems are all cases where civilizational harm occurred on a massive scale. On the other hand, history has plenty of instructive tales of resilience, <strong>crisis management</strong> or sheer luck, as illustrated by the nuclear arms race and the <strong>near misses</strong> it has produced. In both groups of cases, we can use history as a real-world laboratory for understanding how societies survive, adapt or disintegrate.",
+    "<strong>Collapse theories</strong>, based on case studies as well as meta-analyses of global history spanning across the Holocene and drawing on archaeological as well as paleoclimatic records, offer the most systematic body of scholarship on these questions. Joseph Tainter’s <strong>complexity thesis</strong>, Peter Turchin’s <strong>structural-demographic theory</strong>, <strong>limits to growth</strong>, and Luke Kemp’s <strong>Goliath’s curse</strong> each illuminate different causal pathways but converge on a common finding: societal collapse is rarely caused by external forces alone. The Late Bronze Age system collapse and the demographic and political ruptures following the Black Death show that external shocks act through <strong>vulnerabilities</strong> that societies have produced themselves, through inequality, institutional brittleness, or resource overextension. <strong>Resilience</strong> is not passive adaptation, but something societies construct or disrupt through their own choices. Social inequality, institutional design, and democratic capacity are active determinants of whether catastrophe leads to collapse or recovery.",
+    "In the historical record, climate is the most frequent background stressor, which raises the question the next unit takes up directly: what happens when the narrow climatic band in which agriculture and complex societies emerged is disrupted."
+  ],
+  "required": [
+    {
+      "id": "u8-r1",
+      "text": "Caplan, B. (2008). The totalitarian threat. In N. Bostrom &amp; M. M. Ćirković (Eds.), <em>Global Catastrophic Risks</em> (pp. 504–530). Oxford University Press. <a href=\"https://doi.org/10.1093/oso/9780198570509.003.0029\">https://doi.org/10.1093/oso/9780198570509.003.0029</a> (Access via university library)"
+    },
+    {
+      "id": "u8-r2",
+      "text": "Cirincione, J. (2008). The continuing threat of nuclear war. In N. Bostrom &amp; M. M. Ćirković (Eds.), <em>Global Catastrophic Risks</em> (pp. 381–401). Oxford University Press. <a href=\"https://doi.org/10.1093/oso/9780198570509.003.0025\">https://doi.org/10.1093/oso/9780198570509.003.0025</a> (Access via university library)"
+    },
+    {
+      "id": "u8-r3",
+      "text": "Brozović, D. (2023). Societal collapse: A literature review. <em>Futures</em>, 145, 103075. <a href=\"https://doi.org/10.1016/j.futures.2022.103075\">https://doi.org/10.1016/j.futures.2022.103075</a> (Open access)"
+    },
+    {
+      "id": "u8-r4",
+      "text": "Hoyer, D., Holder, S., Bennett, J. S., Francois, P., Whitehouse, H., Covey, R. A., Feinman, G., Korotayev, A., Ustyuzhanin, V., Preiser-Kapeller, J., Bard, K., Levine, J., Reddish, J., Orlandi, G., Ainsworth, R., &amp; Turchin, P. (2025). All Crises are Unhappy in Their Own Way: The Role of Societal Instability in Shaping the Past. <em>Social Science History</em>, 1–33. <a href=\"https://doi.org/10.1017/ssh.2025.10113\">https://doi.org/10.1017/ssh.2025.10113</a> (Open access)"
+    },
+    {
+      "id": "u8-r5",
+      "text": "Scheffer, M., van Nes, E. H., Kemp, L., Kohler, T. A., Lenton, T. M., &amp; Xu, C. (2023). The vulnerability of aging states: A survival analysis across premodern societies. <em>Proceedings of the National Academy of Sciences</em>, 120(48), e2218834120. <a href=\"https://doi.org/10.1073/pnas.2218834120\">https://doi.org/10.1073/pnas.2218834120</a> (Open access)"
+    }
+  ],
+  "further": [
+    {
+      "theme": "Inequality",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u8-r6",
+          "text": "Alfani, G., Bolla, M., &amp; Scheidel, W. (2025). A comparison of income inequality in the Roman and Chinese Han empires. <em>Nature Communications</em>, 16(1), 3248. <a href=\"https://doi.org/10.1038/s41467-025-58581-0\">https://doi.org/10.1038/s41467-025-58581-0</a> (Open access)"
+        },
+        {
+          "id": "u8-r7",
+          "text": "Jehn, F. U., &amp; Hoyer, D. (2026). <em>Inequality’s contribution to global catastrophic risk</em>. EarthArXiv. <a href=\"https://eartharxiv.org/repository/view/12164/\">https://eartharxiv.org/repository/view/12164/</a> (Open access)",
+          "kind": "papers"
+        },
+        {
+          "id": "u8-r8",
+          "text": "Kemp, L. (Guest Expert), Berkeley Economy &amp; Society Initiative (Host). (2025). <em>Goliath’s curse: Climate, inequality, and societal collapse</em> [Broadcast]. <a href=\"https://besi.berkeley.edu/goliaths-curse-climate-inequality-and-societal-collapse/\">https://besi.berkeley.edu/goliaths-curse-climate-inequality-and-societal-collapse/</a> (Free access)",
+          "media": "video"
+        }
+      ]
+    },
+    {
+      "theme": "Collapse theories",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u8-r9",
+          "text": "Herrington, G. (2021). Update to limits to growth: Comparing the World3 model with empirical data. <em>Journal of Industrial Ecology</em>, 25(3), 614–626. <a href=\"https://doi.org/10.1111/jiec.13084\">https://doi.org/10.1111/jiec.13084</a> (Access via university library)"
+        },
+        {
+          "id": "u8-r10",
+          "text": "Roman, S. (2023). Theories and Models: Understanding and Predicting Societal Collapse. In S. J. Beard, M. Rees, C. Richards, &amp; C. Rios Rojas (Eds.), <em>The Era of Global Risk: An Introduction to Existential Risk Studies</em> (pp. 27–54). Open Book Publishers. https://doi.org/10.11647/OBP.0336.02 (Open access)"
+        },
+        {
+          "id": "u8-r11",
+          "text": "Tainter, J. A. (2006). Social complexity and sustainability. <em>Ecological Complexity</em>, 3(2), 91–103. <a href=\"https://doi.org/10.1016/j.ecocom.2005.07.004\">https://doi.org/10.1016/j.ecocom.2005.07.004</a> (Access via university library)"
+        },
+        {
+          "id": "u8-r12",
+          "text": "Turchin, P., &amp; Korotayev, A. (2020). The 2010 structural-demographic forecast for the 2010–2020 decade: A retrospective assessment. <em>PLOS ONE</em>, 15(8), e0237458. <a href=\"https://doi.org/10.1371/journal.pone.0237458\">https://doi.org/10.1371/journal.pone.0237458</a> (Open access)"
+        },
+        {
+          "id": "u8-r13",
+          "text": "Kemp, L. (2023). Diminishing Returns on Extraction: How Inequality and Extractive Hierarchy Create Fragility. In <em>How Worlds Collapse</em>. Routledge. <a href=\"https://www.taylorfrancis.com/chapters/edit/10.4324/9781003331384-5/diminishing-returns-extraction-luke-kemp\">https://www.taylorfrancis.com/chapters/edit/10.4324/9781003331384-5/diminishing-returns-extraction-luke-kemp</a> (Access via university library)"
+        }
+      ]
+    },
+    {
+      "theme": "Reasons for collapse",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u8-r14",
+          "text": "Allen, K., Reide, F., Gouramanis, C., Keenan, B., Stoffel, M., Hu, A., &amp; Ionita, M. (2022). Coupled insights from palaeoenvironmental, historical and archaeological archives to support social-ecological resilience and the Sustainable Development Goals. <em>Environmental Research Letters</em>, 17(5), 055011. <a href=\"https://doi.org/10.1088/1748-9326/ac6967\">https://doi.org/10.1088/1748-9326/ac6967</a> (Open access)"
+        },
+        {
+          "id": "u8-r15",
+          "text": "Blanton, R. E., Feinman, G. M., Kowalewski, S. A., &amp; Fargher, L. F. (2020). Moral Collapse and State Failure: A View From the Past. <em>Frontiers in Political Science</em>, 2. <a href=\"https://doi.org/10.3389/fpos.2020.568704\">https://doi.org/10.3389/fpos.2020.568704</a> (Open access)"
+        },
+        {
+          "id": "u8-r16",
+          "text": "Hanson, R. (2008). Catastrophe, social collapse, and human extinction. In N. Bostrom &amp; M. M. Ćirković (Eds.), <em>Global catastrophic risks</em> (pp. 363–377). Oxford University Press. https://doi.org/10.1093/oso/9780198570509.003.0023 (Access via university library)"
+        },
+        {
+          "id": "u8-r17",
+          "text": "Jehn, F. U. (2023b, June 7). Mapping out collapse research. <em>Existential Crunch</em>. <a href=\"https://doi.org/10.59350/1r2zm-j9h84\">https://doi.org/10.59350/1r2zm-j9h84</a> (Free access)"
+        },
+        {
+          "id": "u8-r18",
+          "text": "Zhang, D. D., Lee, H. F., Wang, C., Li, B., Pei, Q., Zhang, J., &amp; An, Y. (2011). The causality analysis of climate change and large-scale human crisis. <em>Proceedings of the National Academy of Sciences</em>, 108(42), 17296–17301. <a href=\"https://doi.org/10.1073/pnas.1104268108\">https://doi.org/10.1073/pnas.1104268108</a> (Open access)"
+        }
+      ]
+    },
+    {
+      "theme": "Bad historical outcomes",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u8-r19",
+          "text": "Braumoeller, B. (Guest Expert), Wiblin, R., &amp; Harris, K. (Hosts). (2022). <em>Bear Braumoeller on the case that war isn’t in decline</em> (No. 140) [Broadcast]. 80,000 Hours. <a href=\"https://80000hours.org/podcast/episodes/bear-braumoeller-decline-of-war/\">https://80000hours.org/podcast/episodes/bear-braumoeller-decline-of-war/</a> (Free access)",
+          "media": "audio"
+        },
+        {
+          "id": "u8-r20",
+          "text": "Büntgen, U., Arseneault, D., Boucher, É., Churakova (Sidorova), O. V., Gennaretti, F., Crivellaro, A., Hughes, M. K., Kirdyanov, A. V., Klippel, L., Krusic, P. J., Linderholm, H. W., Ljungqvist, F. C., Ludescher, J., McCormick, M., Myglan, V. S., Nicolussi, K., Piermattei, A., Oppenheimer, C., Reinig, F., … Esper, J. (2020). Prominent role of volcanism in Common Era climate variability and human history. <em>Dendrochronologia</em>, 64, 125757. <a href=\"https://doi.org/10.1016/j.dendro.2020.125757\">https://doi.org/10.1016/j.dendro.2020.125757</a> (Open access)"
+        },
+        {
+          "id": "u8-r21",
+          "text": "Fall of Civilizations Podcast (Host). (2019). <em>The Bronze Age Collapse—Mediterranean Apocalypse</em> (No. 2) [Broadcast]. <a href=\"https://open.spotify.com/episode/2fp6O8oAYbegrMqVnbjZju\">https://open.spotify.com/episode/2fp6O8oAYbegrMqVnbjZju</a> (Free access)",
+          "media": "audio"
+        }
+      ]
+    },
+    {
+      "theme": "Resilience",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u8-r22",
+          "text": "Peregrine, P. N. (2021). Social resilience to nuclear winter: Lessons from the Late Antique Little Ice Age. <em>Global Security: Health, Science and Policy</em>, 6(1), 57–67. <a href=\"https://doi.org/10.1080/23779497.2021.1963808\">https://doi.org/10.1080/23779497.2021.1963808</a> (Open access)"
+        },
+        {
+          "id": "u8-r23",
+          "text": "Tainter, J. (Guest Expert), Hagens, N. (Host). (2022). <em>Surplus, Complexity, and Simplification</em> (No. 27) [Broadcast]. <a href=\"https://www.thegreatsimplification.com/episode/27-joe-tainter\">https://www.thegreatsimplification.com/episode/27-joe-tainter</a> (Free access)",
+          "media": "audio"
+        },
+        {
+          "id": "u8-r24",
+          "text": "Jehn, F. U. (Guest Expert), Arbesman, S. (Host). (2026, January 28). <em>Are We Already in a Slow Collapse?</em> [Broadcast]. <a href=\"https://www.youtube.com/watch?v=ayPkVL7wj4s\">https://www.youtube.com/watch?v=ayPkVL7wj4s</a> (Free access)",
+          "media": "video"
+        }
+      ]
+    },
+    {
+      "theme": "In-depth reading",
+      "level": 1,
+      "readings": [
+        {
+          "id": "u8-r25",
+          "text": "Tainter, J. A. (1988). <em>The Collapse of Complex Societies</em>. Cambridge University Press. https://fub-hagen.digibib.net/search/katalog/record/(DE-605)HT003911871 (Access via university library)"
+        },
+        {
+          "id": "u8-r26",
+          "text": "Kemp, L. (2025). <em>Goliath's Curse: The History and Future of Societal Collapse</em>. Viking. https://fub-hagen.digibib.net/search/katalog/record/(DE-605)HT031269439 (Access via university library)"
+        }
+      ]
+    },
+    {
+      "theme": "Recommended fiction",
+      "level": 1,
+      "readings": [
+        {
+          "id": "u8-r27",
+          "text": "Tchaikovsky, A. (2023). <em>Children of memory</em>. Orbit. (Commercial access)"
+        },
+        {
+          "id": "u8-r28",
+          "text": "Kae Tempest. (2017). <em>Europe Is Lost</em> [Video recording]. <a href=\"https://www.youtube.com/watch?v=QSVyyykaEOo\">https://www.youtube.com/watch?v=QSVyyykaEOo</a> (Free access)",
+          "media": "video"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "u8-q1",
+      "text": "In CrisisDB, how severe a crisis was does not predict reform, but whether a revolution happened does. Is revolution the cause, or a sign of something else, such as organized counter-elites or split elites? What does that imply for a period with intense crises but no organized force pushing for reform?"
+    },
+    {
+      "id": "u8-q2",
+      "text": "Tainter, Turchin, Meadows/Herrington and Kemp start from different drivers, but they may share more than they seem to, for example rising costs, overextension and elite capture. Pick a society that survived a severe shock without collapsing. What did it do that all four theories would recognize as building resilience?"
+    },
+    {
+      "id": "u8-q3",
+      "text": "Scheffer et al. and Hoyer et al. draw on premodern agrarian states. Today we have one tightly coupled, fossil-fuelled, nuclear-armed global system. Name one historical finding you would trust to carry over to the present and one you would not, and explain why."
+    },
+    {
+      "id": "u8-q4",
+      "text": "Tainter treats collapse as a society economizing on complexity, and Kemp argues it was often survivable, or even beneficial, for most people. Under what circumstances has collapse been good for most people? Would those circumstances still hold in a globally connected, nuclear-armed world of eight billion people?"
+    }
+  ]
+}

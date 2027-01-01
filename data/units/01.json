@@ -1,0 +1,147 @@
+{
+  "number": 1,
+  "discipline": "Philosophy and History of Thought and Ethics",
+  "question": "Why do global catastrophes matter, and why might human extinction matter infinitely more?",
+  "lecturer": "jehn",
+  "introduction": [
+    "Before the contemporary era, views on the past, present and future were very different. For example, cyclical views of history or divine control over humanity’s fate made avoiding extinction seem hardly relevant. If everything repeats, what gets lost? In post-enlightenment Europe, this assumption started to change as the study of biology showed that species could become permanently extinct, while astronomy suggested the universe itself could come to an end. Our own genus is a case in point: Homo sapiens is the sole surviving member of several hominin species that co-existed for tens of thousands of years. Timmermann and colleagues show how shifts in climate changed the regions in which hominin species could live. Extinction is not something that only happens to other kinds of animals. The issue remained largely theoretical until nuclear weapons finally gave humanity the capability to destroy itself, as highlighted inter alia by the Manifesto co-signed by Bertrand Russell and Albert Einstein.",
+    "Once the possibility of <strong>human extinction</strong> was established, scholars began asking whether it should be avoided and, if so, why. Among many others, Peter Singer argued that physical distance carries no moral weight, so obligations do not stop at a border. Later writers extended the same reasoning across time. Derek Parfit set out the non-identity problem. Present choices determine which people come to exist, which makes it hard to say that those people were harmed by the choices that brought them into being.",
+    "Nick Bostrom, Hilary Greaves and many others have since focused on the implications of the notion that future generations are likely to outweigh all past and present human life, by far. Such lines of thinking converge in the <strong>longtermist</strong> argument that, considering the billions of billions of potential future lives, even small reductions in existential risk would matter more in expected value than any other current interests or policies: catastrophes killing billions would be quantitatively terrible; catastrophes putting an end to the entire human race would be categorically worse.",
+    "Giving the prevention of extinction priority over all other goals is mostly a utilitarian argument. It faces criticism, for example by Émile Torres. Nonetheless, avoiding extinction also carries weight across deontological and virtue-based ethics. How extinction-level threats to <strong>humanity</strong> can unfold and how they can be avoided is the subject of the subsequent 15 units."
+  ],
+  "required": [
+    {
+      "id": "u1-r1",
+      "text": "Moynihan, T. (2020). A very rational end of the world. In <em>X-risk: How humanity discovered its own extinction</em> (pp. 8–14). Urbanomic. <a href=\"https://fub-hagen.digibib.net/search/katalog/record/(DE-605)99377027635506441\">https://fub-hagen.digibib.net/search/katalog/record/(DE-605)99377027635506441</a> (Access via university library)"
+    },
+    {
+      "id": "u1-r2",
+      "text": "Russell, B., &amp; Einstein, A. (1955). <em>The Russell-Einstein Manifesto</em> [Statement]. Pugwash Community. https://pugwash.org/1955/07/09/statement-manifesto/ (Open access)",
+      "kind": "documents"
+    },
+    {
+      "id": "u1-r3",
+      "text": "Beard, S. J., &amp; Bronson, R. (2023). A Brief History of Existential Risk and the People Who Worked to Mitigate It. In S. J. Beard, M. Rees, C. Richards, &amp; C. Rios Rojas (Eds.), <em>The Era of Global Risk: An Introduction to Existential Risk Studies</em> (pp. 1–26). Open Book Publishers. <a href=\"https://www.openbookpublishers.com/books/10.11647/obp.0336\">https://www.openbookpublishers.com/books/10.11647/obp.0336</a> (Open access)"
+    },
+    {
+      "id": "u1-r4",
+      "text": "Ord, T. (2020a). Our potential. In <em>The Precipice: Existential Risk and the Future of Humanity</em> (pp. 217–242). Hachette Books, 480 pp. https://fub-hagen.digibib.net/search/katalog/record/(DE-605)99377026476806441 (Access via university library)"
+    },
+    {
+      "id": "u1-r5",
+      "text": "MacAskill, W. (2022). The case for longtermism. In <em>What we owe the future</em> (pp. 17–42). Hachette Book Group, Inc. https://fub-hagen.digibib.net/search/katalog/record/(DE-605)99377027628606441 (Access via university library)"
+    },
+    {
+      "id": "u1-r6",
+      "text": "Bostrom, N. (2013). Existential Risk Prevention as Global Priority. <em>Global Policy</em>, 4(1), 15–31. <a href=\"https://doi.org/10.1111/1758-5899.12002\">https://doi.org/10.1111/1758-5899.12002</a> (Open access)"
+    },
+    {
+      "id": "u1-r7",
+      "text": "Torres, É. P. (2021). Against longtermism. <em>Aeon</em>. <a href=\"https://aeon.co/essays/why-longtermism-is-the-worlds-most-dangerous-secular-credo\">https://aeon.co/essays/why-longtermism-is-the-worlds-most-dangerous-secular-credo</a> (Free access)"
+    }
+  ],
+  "further": [
+    {
+      "theme": "Philosophy/Ethics",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u1-r8",
+          "text": "Bostrom, N. (2003). Astronomical Waste: The Opportunity Cost of Delayed Technological Development. <em>Utilitas</em>, 15(3), 308–314. <a href=\"https://doi.org/10.1017/S0953820800004076\">https://doi.org/10.1017/S0953820800004076</a> (Open access)"
+        },
+        {
+          "id": "u1-r9",
+          "text": "Greaves, H. (Guest Expert), Wiblin, R., &amp; Harris, K. (Hosts). (2018). <em>Philosopher Hilary Greaves on moral cluelessness, population ethics, probability within a multiverse, &amp; harnessing the brainpower of academia to tackle the most important research questions</em> (No. 46) [Broadcast]. 80,000 Hours. <a href=\"https://80000hours.org/podcast/episodes/hilary-greaves-global-priorities-institute/\">https://80000hours.org/podcast/episodes/hilary-greaves-global-priorities-institute/</a> (Free access)",
+          "media": "audio"
+        },
+        {
+          "id": "u1-r10",
+          "text": "Kurzgesagt – In a Nutshell. (2022). <em>The last human—A glimpse into the far future</em> [Video recording]. <a href=\"https://www.youtube.com/watch?v=LEENEFaVUzU\">https://www.youtube.com/watch?v=LEENEFaVUzU</a> (Free access)",
+          "media": "video"
+        },
+        {
+          "id": "u1-r11",
+          "text": "Sandberg, A. (2025). Civilizational Virtue, Civilizational Autonomy, and Existential Risks. <em>Journal of Ethics and Emerging Technologies</em>, 35(2), 1–19. <a href=\"https://doi.org/10.55613/jeet.v35i2.170\">https://doi.org/10.55613/jeet.v35i2.170</a> (Open access)"
+        },
+        {
+          "id": "u1-r12",
+          "text": "Singer, P. (1972). Famine, Affluence, and Morality. <em>Philosophy &amp; Public Affairs</em>, 1(3), 229–243. <a href=\"https://www.jstor.org/stable/2265052\">https://www.jstor.org/stable/2265052</a> (Open access)"
+        }
+      ]
+    },
+    {
+      "theme": "History",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u1-r13",
+          "text": "Moynihan, T. (Guest Expert), Moorhouse, F., &amp; Righetti, L. (Hosts). (2021). <em>Thomas Moynihan on the History of Existential Risk</em> (No. 26) [Broadcast]. <a href=\"https://hearthisidea.com/episodes/thomas/\">https://hearthisidea.com/episodes/thomas/</a> (Free access)",
+          "media": "audio"
+        },
+        {
+          "id": "u1-r14",
+          "text": "Timmermann, A., Yun, K.-S., Raia, P., Ruan, J., Mondanaro, A., Zeller, E., Zollikofer, C., Ponce de León, M., Lemmon, D., Willeit, M., &amp; Ganopolski, A. (2022). Climate effects on archaic human habitats and species successions. <em>Nature</em>, 604(7906), 495–501. https://doi.org/10.1038/s41586-022-04600-9 (Open access)"
+        }
+      ]
+    },
+    {
+      "theme": "In-depth reading",
+      "level": 1,
+      "readings": [
+        {
+          "id": "u1-r15",
+          "text": "Parfit, D. (1984). <em>Reasons and persons</em>. Oxford University Press. https://fub-hagen.digibib.net/search/katalog/record/(DE-605)99370752737206441 (Access via university library)"
+        },
+        {
+          "id": "u1-r16",
+          "text": "Torres, É. P. (2024). <em>Human extinction: A history of the science and ethics of annihilation</em>. Routledge Taylor &amp; Francis Group. <a href=\"https://fub-hagen.digibib.net/search/katalog/record/(DE-605)HT031049009\">https://fub-hagen.digibib.net/search/katalog/record/(DE-605)HT031049009</a> (Access via university library)"
+        },
+        {
+          "id": "u1-r17",
+          "text": "Lynskey, D. (2025). <em>Everything Must Go: Why We Are Obsessed With the End of the World</em>. Picador. (Commercial access)"
+        }
+      ]
+    },
+    {
+      "theme": "Relevant fiction",
+      "level": 1,
+      "readings": [
+        {
+          "id": "u1-r18",
+          "text": "Shelley, M. (1818). <em>Frankenstein</em>. <a href=\"https://archive.org/details/shelley-1888-frankenstein\">https://archive.org/details/shelley-1888-frankenstein</a> (Public domain)"
+        },
+        {
+          "id": "u1-r19",
+          "text": "Stapledon, O. (1930). <em>Last and first men</em>. Methuen. <a href=\"https://archive.org/details/lastfirstmen0000olaf\">https://archive.org/details/lastfirstmen0000olaf</a> (Public domain)"
+        },
+        {
+          "id": "u1-r20",
+          "text": "Zager And Evans. (1969). <em>In The Year 2525</em> [Video recording]. <a href=\"https://www.youtube.com/watch?v=izQB2-Kmiic\">https://www.youtube.com/watch?v=izQB2-Kmiic</a> (Free access)",
+          "media": "video"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "u1-q1",
+      "text": "The cyclical-to-linear shift is presented here as a precondition for taking extinction seriously. Is linear, progressive time a clearer view of reality, or just a different culturally specific frame that happens to make extinction legible?"
+    },
+    {
+      "id": "u1-q2",
+      "text": "Many of the scholars who helped establish this field (like Russell, Bostrom or Greaves) had backgrounds in physics and analytic philosophy, rather than ecology, theology, or history. How does this disciplinary background shape the way existential risk is framed, and what might a field founded by ecologists or historians have emphasized instead?"
+    },
+    {
+      "id": "u1-q3",
+      "text": "Longtermism starts from the idea that the lives of people in the future deserve the same moral consideration as the lives of people alive today. What is your intuition on this, and where does that intuition come from? Is it philosophical, cultural or something else?"
+    },
+    {
+      "id": "u1-q4",
+      "text": "How many humans in total do you think could exist in all of the future? Does this alone tell us how much worse a catastrophe that kills 100% of the world’s population would be than one that kills 99%? Or are other factors (also) important?"
+    },
+    {
+      "id": "u1-q5",
+      "text": "How would you define “existential risk” after having read all the material?"
+    }
+  ]
+}

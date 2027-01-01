@@ -1,0 +1,104 @@
+{
+  "number": 13,
+  "discipline": "Political Science",
+  "question": "How can we achieve meaningful change politically?",
+  "lecturer": "christoph",
+  "introduction": [
+    "This unit examines why the political institutions responsible for addressing catastrophic risk – from national parliaments to great power diplomacy – are poorly suited to dealing with low-probability or distant events.",
+    "Those who would bear the brunt of the harm are rarely party to the decision. Future generations are disenfranchised: they cannot vote, lobby, or fund campaigns, so no politician answers to them. The <strong>preparedness paradox</strong> removes the reward for acting early, since a catastrophe averted leaves no evidence that it was coming. <strong>Regulatory capture</strong> can arise as a consequence of concentrated costs and diffuse benefits, as companies faced with restraints are frequently the source of the expertise that legislators depend on and exchange staff with the agencies meant to oversee them. Global risks pose <strong>collective action problems</strong> across borders, and where great powers compete, unilateral restraint can be interpreted as unilateral disadvantage. Climate change and geoengineering present this collective action problem in the form of a commons problem: emissions and stratospheric interventions affect everyone, yet the decisions producing them are initiated by individual states and corporations, and no one bears the full cost of what they do. <strong>Securitization</strong> takes technology out of ordinary politics by framing it as a matter of national security, for example when governments describe the development of AI as a race with a rival power. Secrecy then compounds this: classification (on the state side) and commercial confidentiality (on the corporate side) withhold the information needed by oversight, so even bodies that formally retain their powers cannot use them. Parliaments respond to focusing events, so anticipatory measures lack a trigger. <strong>Democratic backsliding</strong> weakens the state capacity all of this would require. None of this is new. Writing in 1955, von Neumann described the same mismatch: technology had grown to operate at the scale of the whole Earth, while the political units meant to govern it had not. He doubted that restricting any single technology could resolve this problem.",
+    "How and whether these failures can be overcome is contested. Catherine Rhodes and Luke Kemp survey the institutional landscape first, setting out which bodies govern global catastrophic risk, what each can do, and where the gaps are. Simon Caney maintains that the failures are correctable and proposes five institutions to correct them, while Simon Niemeyer and the John Dryzek group supply evidence that the deliberation such designs rely on can work. Elinor Ostrom answers the commons problem from a different direction, arguing that climate action does not need to wait on a global treaty, since overlapping efforts by cities, regions and companies at many scales can accumulate into something effective.",
+    "Seán Ó hÉigeartaigh and Dan Hendrycks, Eric Schmidt and Alexandr Wang are divided over the AI race between great powers. Ó hÉigeartaigh argues that the race is largely rhetorical, and that framing AI development as a race creates pressure to cut corners on safety – the very behaviour that the framing claims to explain. Hendrycks, Schmidt and Wang take the competition as given and propose <strong>Mutual Assured AI Malfunction</strong>, a deterrence regime in which any state’s bid for unilateral AI dominance meets preventive sabotage by its rivals. Yascha Mounk adds a third aspect: these remedies work by insulating decisions from voters, and that insulation has a democratic cost of its own."
+  ],
+  "required": [
+    {
+      "id": "u13-r1",
+      "text": "Rhodes, C., &amp; Kemp, L. (2024). The cartography of global catastrophic governance. In S. J. Beard &amp; T. Hobson (Eds.), <em>An Anthology of Global Risk</em> (pp. 531–586). Open Book Publishers. <a href=\"https://doi.org/10.11647/obp.0360.19\">https://doi.org/10.11647/obp.0360.19</a> (Open access)"
+    },
+    {
+      "id": "u13-r2",
+      "text": "Caney, S. (2016). Political Institutions for the Future: A Five-fold Package. In I. González-Ricoy &amp; A. Gosseries (Eds.), <em>Institutions for Future Generations</em> (pp. 135–155). Oxford University Press. <a href=\"https://academic.oup.com/book/9618/chapter-abstract/156674263?redirectedFrom=fulltext\">https://academic.oup.com/book/9618/chapter-abstract/156674263?redirectedFrom=fulltext</a> <a href=\"https://fub-hagen.digibib.net/search/katalog/record/(DE-605)HT019307157\">https://fub-hagen.digibib.net/search/katalog/record/(DE-605)HT019307157</a> (Access via university library)"
+    },
+    {
+      "id": "u13-r3",
+      "text": "Niemeyer, S., Veri, F., Dryzek, J. S., &amp; Bächtiger, A. (2024). How Deliberation Happens: Enabling Deliberative Reason. <em>American Political Science Review</em>, 118(1), 345–362. <a href=\"https://doi.org/10.1017/S0003055423000023\">https://doi.org/10.1017/S0003055423000023</a> (Open access)"
+    },
+    {
+      "id": "u13-r4",
+      "text": "Dryzek, J. S., Bächtiger, A., Chambers, S., et al. (2019). The Crisis of Democracy and the Science of Deliberation. <em>Science</em>, 363(6432), 1144–1146. <a href=\"https://doi.org/10.1126/science.aaw2694\">https://doi.org/10.1126/science.aaw2694</a> (Access via university library)"
+    },
+    {
+      "id": "u13-r5",
+      "text": "Ostrom, E. (2010). Polycentric systems for coping with collective action and global environmental change. <em>Global Environmental Change</em>, 20(4), 550–557. <a href=\"https://doi.org/10.1016/j.gloenvcha.2010.07.004\">https://doi.org/10.1016/j.gloenvcha.2010.07.004</a> (Access via university library)"
+    },
+    {
+      "id": "u13-r6",
+      "text": "Ó hÉigeartaigh, S. (2025). <em>The Most Dangerous Fiction: The Rhetoric and Reality of the AI Race</em>. SSRN. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5278644 (Free access) [Published version: In M. Rangeley &amp; N. Fairfax (Eds.), <em>The Artificial Intelligence Revolution</em> (pp. 45–78). Springer, 2026.]"
+    },
+    {
+      "id": "u13-r7",
+      "text": "Hendrycks, D., Schmidt, E., &amp; Wang, A. (2025). <em>Superintelligence Strategy</em> (Standard Version, 10 pp.). <a href=\"https://www.nationalsecurity.ai/\">https://www.nationalsecurity.ai/</a> (Open access)",
+      "kind": "documents"
+    }
+  ],
+  "further": [
+    {
+      "theme": "",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u13-r8",
+          "text": "von Neumann, J. (1955). Can we survive technology? <em>Fortune</em>, June 1955. Reprinted in A. H. Taub (Ed.), <em>John von Neumann: Collected Works, Vol. VI</em> (pp. 504–519). <a href=\"https://sseh.uchicago.edu/doc/von_Neumann_1955.pdf\">https://sseh.uchicago.edu/doc/von_Neumann_1955.pdf</a> (Free access)",
+          "kind": "essays"
+        },
+        {
+          "id": "u13-r9",
+          "text": "Levitsky, S., &amp; Ziblatt, D. (2018). <em>How Democracies Die</em>. Crown. Introduction and Chapter 1 (pp. 1–33). <a href=\"https://www.penguinrandomhouse.com/books/562246/how-democracies-die-by-steven-levitsky-and-daniel-ziblatt/\">https://www.penguinrandomhouse.com/books/562246/how-democracies-die-by-steven-levitsky-and-daniel-ziblatt/</a> (Access via university library)"
+        },
+        {
+          "id": "u13-r10",
+          "text": "Jones, N., O'Brien, M., &amp; Ryan, T. (2018). Representation of future generations in United Kingdom policy-making. <em>Futures</em>, 102, 153–163. <a href=\"https://doi.org/10.1016/j.futures.2018.01.007\">https://doi.org/10.1016/j.futures.2018.01.007</a> (Access via university library)"
+        },
+        {
+          "id": "u13-r11",
+          "text": "Mounk, Y. (2018). The Undemocratic Dilemma. <em>Journal of Democracy</em>, 29(2), 98–112. <a href=\"https://doi.org/10.1353/jod.2018.0030\">https://doi.org/10.1353/jod.2018.0030</a> (Access via university library)"
+        },
+        {
+          "id": "u13-r12",
+          "text": "Sundaram, L. S. (2023). Existential risk and science governance. In S. J. Beard, M. Rees, C. Richards, &amp; C. Rios Rojas (Eds.), <em>The era of global risk: An introduction to existential risk studies</em> (pp. 55–78). Open Book Publishers. https://doi.org/10.11647/obp.0336.03 (Open access)"
+        },
+        {
+          "id": "u13-r13",
+          "text": "Turchetti, S. (2021). Trading Global Catastrophes: NATO's Science Diplomacy and Nuclear Winter. <em>Journal of Contemporary History</em>, 56(3), 543–562. https://doi.org/10.1177/0022009421993915 (Open access)"
+        },
+        {
+          "id": "u13-r14",
+          "text": "Ord, T. (2020). Safeguarding humanity. In <em>The precipice: Existential risk and the future of humanity</em> (Ch. 7). Bloomsbury. <a href=\"https://fub-hagen.digibib.net/search/katalog/record/(DE-605)99377026476806441\">https://fub-hagen.digibib.net/search/katalog/record/(DE-605)99377026476806441</a> (Access via university library)"
+        }
+      ]
+    },
+    {
+      "theme": "Recommended fiction",
+      "level": 1,
+      "readings": [
+        {
+          "id": "u13-r15",
+          "text": "Le Guin, U. K. (1973). The Ones Who Walk Away from Omelas. Short story, reprinted in <em>The Wind’s Twelve Quarters</em> (1975). Harper &amp; Row. (Access via university library)"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "u13-q1",
+      "text": "Drawing on Niemeyer et al., what design features would a citizens’ assembly on AI governance or biosecurity need to be both legitimate and competent?"
+    },
+    {
+      "id": "u13-q2",
+      "text": "Democracies are often said to die through the slow erosion of norms rather than through sudden seizures of power. Identify one norm whose erosion would specifically degrade a society’s capacity to respond to catastrophic risk."
+    },
+    {
+      "id": "u13-q3",
+      "text": "Take a current flashpoint that matters for global catastrophic risk and write 200 words on it from Ó hÉigeartaigh’s perspective and 200 from that of Hendrycks, Schmidt and Wang. Which framing yields more tractable policy?"
+    }
+  ]
+}

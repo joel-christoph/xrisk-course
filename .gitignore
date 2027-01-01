@@ -1,0 +1,8 @@
+dist/
+node_modules/
+.DS_Store
+server/node_modules/
+server/.env
+server/caddy.env
+server/certs/*
+!server/certs/.gitkeep

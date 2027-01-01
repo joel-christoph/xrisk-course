@@ -1,0 +1,26 @@
+# For Podman on Red Hat Enterprise Linux 9 and 10 (systemd starts the containers). install.sh fills in @DIR@.
+[Unit]
+Description=Course website
+Wants=network-online.target
+After=network-online.target
+
+[Container]
+Image=localhost/xrisk-course:latest
+ContainerName=xrisk-app
+Network=xrisk.network
+
+EnvironmentFile=@DIR@/.env
+Volume=xrisk-data:/data
+NoNewPrivileges=true
+DropCapability=ALL
+HealthCmd=node -e "fetch('http://127.0.0.1:8080/healthz').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))"
+HealthInterval=60s
+HealthTimeout=5s
+HealthStartPeriod=60s
+
+[Service]
+Restart=always
+TimeoutStartSec=300
+
+[Install]
+WantedBy=multi-user.target

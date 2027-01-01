@@ -1,0 +1,129 @@
+{
+  "number": 5,
+  "discipline": "Complex Systems Science",
+  "question": "How can we understand systemic risk and the polycrisis?",
+  "lecturer": "jehn",
+  "introduction": [
+    "Understanding global catastrophic and existential risk needs to move beyond hazard-focused analysis towards examining how multiple hazards and systems interact and combine to produce risk. <strong>Systemic risk</strong> is the potential for a disruption in a single element of a system to trigger a cascade effect through feedback loops and interdependencies, ultimately affecting the system as a whole rather than remaining confined to the element where it originated.",
+    "<strong>Crises</strong>, in this sense, arise when vulnerability, hazard and exposure combine to produce demonstrable harm, and – in today’s world – multiple crises have the potential to interact and amplify each other. A <strong>polycrisis</strong> can emerge when multiple systemic risks materialize on a global scale at the same time, so that their combined effect is worse than the sum of the individual crises and response capacity can get overwhelmed trying to address them simultaneously. The planetary boundaries framework provides the physical basis for this, identifying nine Earth-system processes and the limits beyond which the risk of abrupt or irreversible change rises. Abrupt changes are clearest for climate <strong>tipping points</strong>, where warming may trigger cascading instabilities that become self-reinforcing and continue independently of further emissions.",
+    "Climate, biodiversity, and food all cross domains and jurisdictions, cannot easily be broken down into discrete problems, and efforts to address the associated challenges often displace rather than resolve harm. Self-reinforcing or mutually reinforcing processes, such as coordination failures and overconsumption, often referred to as <strong>Anthropocene traps</strong>, lead to path dependencies or even lock-ins.",
+    "<strong>Planetary boundaries</strong>, cascading tipping points, and Anthropocene traps are different entry points into the same problem – entanglement – meaning you cannot stabilize one element or subsystem without accounting for the others. While much of the literature on the concepts introduced in this unit focuses on climate change, this unit intends to illustrate how similar interdependencies are highly relevant for other risk domains."
+  ],
+  "required": [
+    {
+      "id": "u5-r1",
+      "text": "Lawrence, M., Homer-Dixon, T., Janzwood, S., Rockström, J., Renn, O., &amp; Donges, J. F. (2024). Global polycrisis: The causal mechanisms of crisis entanglement. <em>Global Sustainability</em>, 7, e6. <a href=\"https://doi.org/10.1017/sus.2024.1\">https://doi.org/10.1017/sus.2024.1</a> (Open access)"
+    },
+    {
+      "id": "u5-r2",
+      "text": "Holder, S. L., Ainsworth, R., Aldrich, D., Bennett, J. S., Feinman, G., Mark, S., Orlandi, G., Preiser-Kapeller, J., Reddish, J., Schoonover, R., Turchin, P., &amp; Hoyer, D. (2024). <em>The Spectrum of (Poly)Crisis: Exploring polycrises of the past to better understand our current and future risks</em>. OSF. <a href=\"https://doi.org/10.31235/osf.io/3bspg\">https://doi.org/10.31235/osf.io/3bspg</a> (Open access)",
+      "kind": "papers"
+    },
+    {
+      "id": "u5-r3",
+      "text": "Søgaard Jørgensen, P., Jansen, R. E. V., Avila Ortega, D. I., Wang-Erlandsson, L., Donges, J. F., Österblom, H., Olsson, P., Nyström, M., Lade, S. J., Hahn, T., Folke, C., Peterson, G. D., &amp; Crépin, A.-S. (2023). Evolution of the polycrisis: Anthropocene traps that challenge global sustainability. <em>Philosophical Transactions of the Royal Society B: Biological Sciences</em>, 379(1893), 20220261. <a href=\"https://doi.org/10.1098/rstb.2022.0261\">https://doi.org/10.1098/rstb.2022.0261</a> (Open access)"
+    },
+    {
+      "id": "u5-r4",
+      "text": "Arnscheidt, C. W., Beard, S. J., Hobson, T., Ingram, P., Kemp, L., Mani, L., Marcoci, A., Mbeva, K., Ó hÉigeartaigh, S. S., Sandberg, A., Sundaram, L. S., &amp; Wunderling, N. (2025). Systemic contributions to global catastrophic risk. <em>Global Sustainability</em>, 8, e19. <a href=\"https://doi.org/10.1017/sus.2025.20\">https://doi.org/10.1017/sus.2025.20</a> (Open access)"
+    },
+    {
+      "id": "u5-r5",
+      "text": "Manheim, D. (2020). The Fragile World Hypothesis: Complexity, Fragility, and Systemic Existential Risk. <em>Futures</em>, 122, 102570. <a href=\"https://doi.org/10.1016/j.futures.2020.102570\">https://doi.org/10.1016/j.futures.2020.102570</a> (Open access)"
+    }
+  ],
+  "further": [
+    {
+      "theme": "Systemic risk and polycrisis",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u5-r6",
+          "text": "Jehn, F. U. (2025). Systemic risk and the polycrisis. <em>Existential Crunch</em>. <a href=\"https://doi.org/10.59350/bhpka-t7g93\">https://doi.org/10.59350/bhpka-t7g93</a> (Free access)"
+        },
+        {
+          "id": "u5-r7",
+          "text": "Schweizer, P.-J., &amp; Juhola, S. (2024). Navigating systemic risks: Governance of and for systemic risks. <em>Global Sustainability</em>, 7, e38. <a href=\"https://doi.org/10.1017/sus.2024.30\">https://doi.org/10.1017/sus.2024.30</a> (Open access)"
+        },
+        {
+          "id": "u5-r8",
+          "text": "Haimes, Y. Y. (2008). Systems-based risk analysis. In N. Bostrom &amp; M. M. Ćirković (Eds.), <em>Global Catastrophic Risks</em> (pp. 146–163). Oxford University Press. <a href=\"https://doi.org/10.1093/oso/9780198570509.003.0011\">https://doi.org/10.1093/oso/9780198570509.003.0011</a> (Access via university library)"
+        },
+        {
+          "id": "u5-r9",
+          "text": "Homer-Dixon, T. (2025). <em>Mapping the Hope Attractor</em> [Video recording]. <a href=\"https://www.youtube.com/watch?v=FKaFmv0sMzI\">https://www.youtube.com/watch?v=FKaFmv0sMzI</a> (Free access)",
+          "media": "video"
+        }
+      ]
+    },
+    {
+      "theme": "Climate and the Earth System",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u5-r10",
+          "text": "Engler, J.-O., Jehn, F. U., Kause, A., von Wehrden, H., Zscheischler, J., &amp; Majer, J. (2026). The false certainties of climate policy: Rethinking risk and cooperation in an uncertain future. <em>Ecological Economics</em>, 250, 109144. <a href=\"https://doi.org/10.1016/j.ecolecon.2026.109144\">https://doi.org/10.1016/j.ecolecon.2026.109144</a> (Access via university library)"
+        },
+        {
+          "id": "u5-r11",
+          "text": "Richardson, K., Steffen, W., Lucht, W., Bendtsen, J., Cornell, S. E., Donges, J. F., Drüke, M., Fetzer, I., Bala, G., von Bloh, W., Feulner, G., Fiedler, S., Gerten, D., Gleeson, T., Hofmann, M., Huiskamp, W., Kummu, M., Mohan, C., Nogués-Bravo, D., … Rockström, J. (2023). Earth beyond six of nine planetary boundaries. <em>Science Advances</em>, 9(37), eadh2458. <a href=\"https://doi.org/10.1126/sciadv.adh2458\">https://doi.org/10.1126/sciadv.adh2458</a> (Open access)"
+        },
+        {
+          "id": "u5-r12",
+          "text": "Wunderling, N., von der Heydt, A. S., Aksenov, Y., Barker, S., Bastiaansen, R., Brovkin, V., Brunetti, M., Couplet, V., Kleinen, T., Lear, C. H., Lohmann, J., Roman-Cuesta, R. M., Sinet, S., Swingedouw, D., Winkelmann, R., Anand, P., Barichivich, J., Bathiany, S., Baudena, M., … Willeit, M. (2024). Climate tipping point interactions and cascades: A review. <em>Earth System Dynamics</em>, 15(1), 41–74. <a href=\"https://doi.org/10.5194/esd-15-41-2024\">https://doi.org/10.5194/esd-15-41-2024</a> (Open access)"
+        }
+      ]
+    },
+    {
+      "theme": "In-depth reading",
+      "level": 1,
+      "readings": [
+        {
+          "id": "u5-r13",
+          "text": "Lenton, T. M., Willcock, S., Abrams, J. F., Mc Kay, D. L. A., Buxton, J. E., Donges, J., Loriani, S., Wunderling, N., Alkemade, F., Barrett, M., Constantino, S., Powell, T., Smith, S. R., Boulton, C. A., Dennis, D., Dijkstra, H., Pearce-Kelly, P., Pinho, P., &amp; Roman-Cuesta, R. M. (2025). <em>Global Tipping Points Report 2025</em>. University of Exeter. <a href=\"https://global-tipping-points.org/\">https://global-tipping-points.org</a> (Open access)",
+          "kind": "documents"
+        }
+      ]
+    },
+    {
+      "theme": "Recommended fiction",
+      "level": 1,
+      "readings": [
+        {
+          "id": "u5-r14",
+          "text": "Robinson, K. S. (2020). <em>The Ministry for the Future</em>. Orbit. (Commercial access)"
+        },
+        {
+          "id": "u5-r15",
+          "text": "Markley, S. (2023). <em>The Deluge</em>. Simon &amp; Schuster. (Commercial access)"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "u5-q1",
+      "text": "The historical polycrisis cases in Holder et al. span societies with radically different scales, connectivity, and institutional complexity. What are the limits of applying historical analogies to the anticipation of contemporary systemic risk, and which features of the current global system are genuinely unprecedented?"
+    },
+    {
+      "id": "u5-q2",
+      "text": "Lawrence et al. separate the ways crises become entangled: common causes, domino effects and feedbacks between systems. Take one recent crisis you know well, such as the 2022 food and fertilizer price spike. Map its links using their categories. Which links could have been seen in advance, and which only in hindsight? What does your answer imply about whether systemic risk can be anticipated or only reconstructed afterwards?"
+    },
+    {
+      "id": "u5-q3",
+      "text": "Søgaard Jørgensen et al. describe traps as responses that made sense locally and become harmful globally. Choose one trap, such as simplification in food systems, where monocultures are efficient but fragile. Who benefits from staying in it? What would exit cost, and who would pay? Can you escape this trap without deepening another?"
+    },
+    {
+      "id": "u5-q4",
+      "text": "Manheim argues that complexity and efficiency increase fragility. Trade, however, also lets regions with good harvests cover regions with bad ones. Under what conditions does interconnection spread a shock, and under what conditions does it absorb one? What property of the system decides which happens?"
+    },
+    {
+      "id": "u5-q5",
+      "text": "The unit presents planetary boundaries, tipping cascades and Anthropocene traps as entry points to the same problem. Test that claim. Where do they not fit? Boundaries and tipping points describe physical limits, while traps describe social dynamics. What do you miss if you use only one of them?"
+    },
+    {
+      "id": "u5-q6",
+      "text": "It is easy to fall back to disciplinary thinking, as this is where most people learn how to conduct science. How can you avoid falling into the same trap in your own future work?"
+    }
+  ]
+}

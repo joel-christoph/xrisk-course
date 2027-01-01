@@ -1,0 +1,157 @@
+{
+  "number": 10,
+  "discipline": "Biology",
+  "question": "What is the importance of biosecurity, biosafety and ecology?",
+  "lecturer": "christoph",
+  "introduction": [
+    "Unit 9 closed by looking at deliberate intervention in the Earth system. This unit turns to deliberate intervention in living systems, where the same knowledge that produces vaccines also produces weapons.",
+    "Biosecurity concerns preventing the deliberate or accidental misuse of biological agents and technologies. Biosafety concerns preventing accidental exposure or release during legitimate biological work. Ecology studies the relationships between organisms and their environments.",
+    "In the consensus definition agreed in 2021 by the One Health High-Level Expert Panel, which advises FAO, UNEP, WHO and WOAH, the <strong>One Health framework</strong> holds that human, animal and ecosystem health are interdependent: biodiversity loss, land-use change, and the intensification of animal agriculture are themselves drivers of pandemic emergence. Biological risk therefore also encompasses the living systems humanity depends on. The biosphere itself is degrading fast enough to act as a global catastrophic risk driver, as the further reading on biodiversity loss makes clear.",
+    "Against that backdrop, biological risk also falls into two categories with very different probability distributions and governance needs: <strong>natural pandemics</strong>, which are recurring and partly predictable, and <strong>engineered pathogens</strong>, which are rarer but potentially far more severe. Biological risks extend beyond humans to other species or ecosystems. Monica Schoch-Spana and colleagues provide a working definition of a <strong>global catastrophic biological risk</strong>. The discussion then turns to the <strong>dual-use dilemma</strong> and the problem that information itself can be hazardous in biotechnology.",
+    "Particular attention is paid to how the threat landscape is changing. Two RAND studies, eighteen months apart, by Christopher Mouton and colleagues and by Roger Brent and Greg McKelvey reach opposite conclusions about whether advanced AI meaningfully raises the risks associated with biological weapons as models increase in complexity. Kevin Esvelt’s “Delay, Detect, Defend” sets out a defensive agenda built on synthesis screening and environmental detection. The further reading material weighs the cost-effectiveness of such measures against other forms of risk reduction. Together, the articles frame biosecurity as a governance problem as much as a scientific one.",
+    "If biology shows how a single hazard can be engineered to catastrophic scale, the next unit turns to the technology increasingly entangled with every hazard at once: advanced artificial intelligence."
+  ],
+  "required": [
+    {
+      "id": "u10-r1",
+      "text": "Adisasmito, W. B., Almuhairi, S., Behravesh, C. B., et al. (2022). One Health: A new definition for a sustainable and healthy future. <em>PLOS Pathogens</em>, 18(6), e1010537. https://doi.org/10.1371/journal.ppat.1010537 (Open access)"
+    },
+    {
+      "id": "u10-r2",
+      "text": "Schoch-Spana, M., Cicero, A., Adalja, A., et al. (2017). Global Catastrophic Biological Risks: Toward a Working Definition. <em>Health Security</em>, 15(4), 323–328. <a href=\"https://doi.org/10.1089/hs.2017.0038\">https://doi.org/10.1089/hs.2017.0038</a> (Open access)"
+    },
+    {
+      "id": "u10-r3",
+      "text": "Esvelt, K. M. (2022). <em>Delay, Detect, Defend: Preparing for a Future in Which Thousands Can Release New Pandemics</em>. Geneva Paper 29/22, GCSP. <a href=\"https://www.gcsp.ch/publications/delay-detect-defend-preparing-future-which-thousands-can-release-new-pandemics\">https://www.gcsp.ch/publications/delay-detect-defend-preparing-future-which-thousands-can-release-new-pandemics</a> (Open access)",
+      "kind": "documents"
+    },
+    {
+      "id": "u10-r4",
+      "text": "Mouton, C. A., Lucas, C., &amp; Guest, E. (2024). <em>The Operational Risks of AI in Large-Scale Biological Attacks: Results of a Red-Team Study</em>. RAND RR-A2977-2. https://www.rand.org/pubs/research_reports/RRA2977-2.html (Open access)",
+      "kind": "documents"
+    },
+    {
+      "id": "u10-r5",
+      "text": "Brent, R., &amp; McKelvey, G. (2025). <em>Contemporary Foundation AI Models Increase Biological Weapons Risk</em>. RAND PE-A3853-1. https://www.rand.org/pubs/perspectives/PEA3853-1.html (Open access) (These last two RAND studies, eighteen months apart, reach opposite conclusions on AI “uplift” as models improved)",
+      "kind": "documents"
+    }
+  ],
+  "further": [
+    {
+      "theme": "",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u10-r6",
+          "text": "Millett, P., &amp; Snyder-Beattie, A. (2017). Existential Risk and Cost-Effective Biosecurity. <em>Health Security</em>, 15(4), 373–383. <a href=\"https://doi.org/10.1089/hs.2017.0028\">https://doi.org/10.1089/hs.2017.0028</a> (Open access)"
+        },
+        {
+          "id": "u10-r7",
+          "text": "Lewis, G., Millett, P., Sandberg, A., Snyder-Beattie, A., &amp; Gronvall, G. (2019). Information Hazards in Biotechnology. <em>Risk Analysis</em>, 39(5), 975–981. <a href=\"https://doi.org/10.1111/risa.13235\">https://doi.org/10.1111/risa.13235</a> (Open access)"
+        },
+        {
+          "id": "u10-r8",
+          "text": "Kolbert, E. (2014). <em>The sixth extinction: An unnatural history</em>. Henry Holt. Chapters I and XIII (pp. 4–22, 259–272). (Access via university library)"
+        },
+        {
+          "id": "u10-r9",
+          "text": "Hannah, M. (2021). <em>Extinctions: Living and dying in the margin of error</em>. Cambridge University Press. Chapters 1 and 9 (pp. 11–28, 193–210). <a href=\"https://doi.org/10.1017/9781108919012\">https://doi.org/10.1017/9781108919012</a> (Access via university library)"
+        },
+        {
+          "id": "u10-r10",
+          "text": "IPBES. (2019). <em>Summary for policymakers of the global assessment report on biodiversity and ecosystem services</em> (S. Díaz, J. Settele, E. S. Brondízio, et al., Eds.). Key messages (Sections A and B). IPBES Secretariat. https://doi.org/10.5281/zenodo.3553579 (Open access)",
+          "kind": "documents"
+        },
+        {
+          "id": "u10-r11",
+          "text": "Carlson, R. H. (2010). <em>Biology Is Technology: The Promise, Peril, and New Business of Engineering Life</em>. Harvard University Press. <a href=\"https://www.hup.harvard.edu/catalog.php?isbn=9780674060159\">https://www.hup.harvard.edu/catalog.php?isbn=9780674060159</a> (Access via university library)"
+        },
+        {
+          "id": "u10-r12",
+          "text": "Hear This Idea (2022). <em>Kevin Esvelt and Jonas Sandbrink on Risks from Biological Research</em> (podcast). 1 hour 59 minutes. https://hearthisidea.com/episodes/esvelt-sandbrink/ (Open access)",
+          "media": "audio"
+        },
+        {
+          "id": "u10-r13",
+          "text": "MacIntyre, C. R. (2022). <em>Dark Winter: An Insider’s Guide to Pandemics and Biosecurity</em>. NewSouth. <a href=\"https://unsw.press/books/dark-winter/\">https://unsw.press/books/dark-winter/</a> (Access via university library)"
+        },
+        {
+          "id": "u10-r14",
+          "text": "Manheim, D., &amp; Lewis, G. (2022). High-risk human-caused pathogen exposure events from 1975–2016. <em>F1000Research</em>, 10, 752. <a href=\"https://doi.org/10.12688/f1000research.55114.2\">https://doi.org/10.12688/f1000research.55114.2</a> (Open access)"
+        },
+        {
+          "id": "u10-r15",
+          "text": "Sandbrink, J. B. (2023). <em>Artificial Intelligence and Biological Misuse: Differentiating Risks of Language Models and Biological Design Tools</em>. arXiv:2306.13952. <a href=\"https://arxiv.org/abs/2306.13952\">https://arxiv.org/abs/2306.13952</a> (Open access)"
+        },
+        {
+          "id": "u10-r16",
+          "text": "Kilbourne, E. D. (2008). Plagues and pandemics: Past, present, and future. In N. Bostrom &amp; M. M. Ćirković (Eds.), <em>Global catastrophic risks</em> (pp. 287–307). Oxford University Press. <a href=\"https://doi.org/10.1093/oso/9780198570509.003.0020\">https://doi.org/10.1093/oso/9780198570509.003.0020</a> (Access via university library)"
+        },
+        {
+          "id": "u10-r17",
+          "text": "Nouri, A., &amp; Chyba, C. F. (2008). Biotechnology and biosecurity. In N. Bostrom &amp; M. M. Ćirković (Eds.), <em>Global catastrophic risks</em> (pp. 450–480). Oxford University Press. <a href=\"https://doi.org/10.1093/oso/9780198570509.003.0027\">https://doi.org/10.1093/oso/9780198570509.003.0027</a> (Access via university library)"
+        },
+        {
+          "id": "u10-r18",
+          "text": "Ord, T. (2020). Pandemics. In <em>The precipice: Existential risk and the future of humanity</em> (Ch. 5). Bloomsbury. <a href=\"https://fub-hagen.digibib.net/search/katalog/record/(DE-605)99377026476806441\">https://fub-hagen.digibib.net/search/katalog/record/(DE-605)99377026476806441</a> (Access via university library)"
+        },
+        {
+          "id": "u10-r19",
+          "text": "World Health Organization (2025). <em>WHO Pandemic Agreement</em> (adopted 20 May 2025, 78th World Health Assembly). <a href=\"https://www.who.int/health-topics/who-pandemic-agreement\">https://www.who.int/health-topics/who-pandemic-agreement</a> (Open access)",
+          "kind": "documents"
+        },
+        {
+          "id": "u10-r25",
+          "text": "Parums, D. V. (2025). Editorial: The 2025 World Health Assembly Pandemic Agreement and the 2024 amendments to the International Health Regulations combine for pandemic preparedness and response. <em>Medical Science Monitor</em>, 31, e950411. <a href=\"https://doi.org/10.12659/MSM.950411\">https://doi.org/10.12659/MSM.950411</a> (Open access)"
+        },
+        {
+          "id": "u10-r20",
+          "text": "Nguyen, T.-Q., Hutter, C. R., Markin, A., et al. (2025). Emergence and interstate spread of highly pathogenic avian influenza A(H5N1) in dairy cattle in the United States. <em>Science</em>, 388(6745), eadq0900. https://doi.org/10.1126/science.adq0900 (Access via university library)"
+        }
+      ]
+    },
+    {
+      "theme": "Ecology and One Health",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u10-r21",
+          "text": "Whitmee, S., Haines, A., Beyrer, C., et al. (2015). Safeguarding human health in the Anthropocene epoch: Report of the Rockefeller Foundation–Lancet Commission on planetary health. <em>The Lancet</em>, 386(10007), 1973–2028. https://doi.org/10.1016/S0140-6736(15)60901-1 (Open access)"
+        },
+        {
+          "id": "u10-r22",
+          "text": "Kemp, L. (2023). Ecological breakdown and human extinction. In S. J. Beard, M. Rees, C. Richards, &amp; C. Rios Rojas (Eds.), <em>The era of global risk: An introduction to existential risk studies</em> (pp. 147–172). Open Book Publishers. https://doi.org/10.11647/obp.0336.07 (Open access)"
+        }
+      ]
+    },
+    {
+      "theme": "Recommended fiction",
+      "level": 1,
+      "readings": [
+        {
+          "id": "u10-r23",
+          "text": "“Contagion” (Soderbergh, 2011, film). Available on streaming services. https://www.warnerbros.com/movies/contagion (Commercial access)",
+          "media": "video"
+        },
+        {
+          "id": "u10-r24",
+          "text": "Mandel, E. St. J. (2014). <em>Station Eleven</em>. Alfred A. Knopf. (Commercial access)"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "u10-q1",
+      "text": "Identify one current research area where the dual-use trade-off feels most acute, and propose one governance lever."
+    },
+    {
+      "id": "u10-q2",
+      "text": "Esvelt argues that delay is the most “tractable mitigation”. What would the analogous strategy look like in another domain of global catastrophic risk (AI? geoengineering?), and how would it differ?"
+    },
+    {
+      "id": "u10-q3",
+      "text": "The Biological Weapons Convention has no verification mechanism. Drawing on the Chemical Weapons Convention for contrast, why have attempts to add one failed politically for more than 50 years?"
+    }
+  ]
+}

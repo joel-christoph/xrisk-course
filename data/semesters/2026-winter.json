@@ -1,0 +1,306 @@
+{
+  "id": "2026-winter",
+  "name": "Winter semester 2026/27",
+  "start": "2026-10-12",
+  "end": "2027-02-05",
+  "complete": true,
+  "rules": {
+    "minimum": 10,
+    "fixed": [
+      {
+        "units": [
+          1,
+          2
+        ],
+        "before": "welcome"
+      },
+      {
+        "units": [
+          6,
+          7,
+          9
+        ],
+        "before": "parevo-briefing"
+      },
+      {
+        "units": [
+          11,
+          13
+        ],
+        "before": "ir-briefing"
+      },
+      {
+        "units": [
+          12
+        ],
+        "before": "end"
+      }
+    ],
+    "faculties": {
+      "mi": [
+        3
+      ],
+      "law": [
+        14
+      ],
+      "ww": [
+        15
+      ],
+      "ksw": [
+        16
+      ],
+      "other": []
+    },
+    "others": "end"
+  },
+  "sessions": [
+    {
+      "id": "welcome",
+      "type": "welcome",
+      "title": "Welcome session",
+      "start": "2026-10-17T20:00",
+      "end": "2026-10-17T21:30",
+      "who": [
+        "weitzdoerfer",
+        "jehn",
+        "christoph",
+        "jawinski"
+      ],
+      "mandatory": true
+    },
+    {
+      "id": "consultation-1-2",
+      "type": "consultation",
+      "title": "Consultation",
+      "start": "2026-10-22T19:00",
+      "end": "2026-10-22T20:00",
+      "units": [
+        1,
+        2
+      ],
+      "who": [
+        "jehn"
+      ]
+    },
+    {
+      "id": "consultation-3-4",
+      "type": "consultation",
+      "title": "Consultation",
+      "start": "2026-10-28T19:00",
+      "end": "2026-10-28T20:00",
+      "units": [
+        3,
+        4
+      ],
+      "who": [
+        "christoph"
+      ]
+    },
+    {
+      "id": "consultation-5",
+      "type": "consultation",
+      "title": "Consultation",
+      "start": "2026-11-05T19:00",
+      "end": "2026-11-05T20:00",
+      "units": [
+        5
+      ],
+      "who": [
+        "jehn"
+      ]
+    },
+    {
+      "id": "consultation-6-7",
+      "type": "consultation",
+      "title": "Consultation",
+      "start": "2026-11-12T19:00",
+      "end": "2026-11-12T20:00",
+      "units": [
+        6,
+        7
+      ],
+      "who": [
+        "jehn"
+      ]
+    },
+    {
+      "id": "consultation-8-9",
+      "type": "consultation",
+      "title": "Consultation",
+      "start": "2026-11-19T19:00",
+      "end": "2026-11-19T20:00",
+      "units": [
+        8,
+        9
+      ],
+      "who": [
+        "jehn"
+      ]
+    },
+    {
+      "id": "parevo-briefing",
+      "type": "briefing",
+      "title": "ParEvo briefing",
+      "start": "2026-11-23T20:00",
+      "end": "2026-11-23T21:00",
+      "who": [
+        "jehn"
+      ],
+      "mandatory": true,
+      "simulation": "parevo"
+    },
+    {
+      "id": "parevo",
+      "type": "simulation",
+      "title": "ParEvo",
+      "start": "2026-11-28",
+      "end": "2026-12-06",
+      "mandatory": true,
+      "simulation": "parevo",
+      "note": "30 minutes a day, at a time that you choose"
+    },
+    {
+      "id": "parevo-halftime",
+      "type": "meeting",
+      "title": "ParEvo halftime meeting",
+      "start": "2026-12-02",
+      "end": null,
+      "who": [
+        "jehn"
+      ],
+      "mandatory": true,
+      "simulation": "parevo",
+      "time": "vote"
+    },
+    {
+      "id": "parevo-final",
+      "type": "meeting",
+      "title": "ParEvo final meeting",
+      "start": "2026-12-06",
+      "end": null,
+      "who": [
+        "jehn"
+      ],
+      "mandatory": true,
+      "simulation": "parevo",
+      "time": "vote"
+    },
+    {
+      "id": "consultation-10-11",
+      "type": "consultation",
+      "title": "Consultation",
+      "start": "2026-12-09T19:00",
+      "end": "2026-12-09T20:00",
+      "units": [
+        10,
+        11
+      ],
+      "who": [
+        "christoph"
+      ]
+    },
+    {
+      "id": "consultation-12",
+      "type": "consultation",
+      "title": "Consultation",
+      "start": "2026-12-17T19:00",
+      "end": "2026-12-17T20:00",
+      "units": [
+        12
+      ],
+      "who": [
+        "jehn"
+      ]
+    },
+    {
+      "id": "ir-briefing",
+      "type": "briefing",
+      "title": "Intelligence Rising briefing",
+      "start": "2027-01-04T20:00",
+      "end": "2027-01-04T21:00",
+      "who": [
+        "christoph"
+      ],
+      "mandatory": true,
+      "simulation": "intelligence-rising"
+    },
+    {
+      "id": "consultation-13",
+      "type": "consultation",
+      "title": "Consultation",
+      "start": "2027-01-06T19:00",
+      "end": "2027-01-06T20:00",
+      "units": [
+        13
+      ],
+      "who": [
+        "christoph"
+      ]
+    },
+    {
+      "id": "ir",
+      "type": "simulation",
+      "title": "Intelligence Rising",
+      "start": "2027-01-10T15:00",
+      "end": "2027-01-10T20:00",
+      "who": [
+        "christoph"
+      ],
+      "mandatory": true,
+      "simulation": "intelligence-rising",
+      "note": "Two parallel games"
+    },
+    {
+      "id": "consultation-14",
+      "type": "consultation",
+      "title": "Consultation",
+      "start": "2027-01-13T19:00",
+      "end": "2027-01-13T20:00",
+      "units": [
+        14
+      ],
+      "who": [
+        "christoph"
+      ]
+    },
+    {
+      "id": "consultation-15",
+      "type": "consultation",
+      "title": "Consultation",
+      "start": "2027-01-20T19:00",
+      "end": "2027-01-20T20:00",
+      "units": [
+        15
+      ],
+      "who": [
+        "christoph"
+      ]
+    },
+    {
+      "id": "consultation-16",
+      "type": "consultation",
+      "title": "Consultation",
+      "start": "2027-01-27T19:00",
+      "end": "2027-01-27T20:00",
+      "units": [
+        16
+      ],
+      "who": [
+        "christoph"
+      ]
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "title": "Closing session",
+      "start": "2027-02-04T19:00",
+      "end": "2027-02-04T20:00",
+      "who": [
+        "weitzdoerfer",
+        "jehn",
+        "christoph",
+        "jawinski"
+      ]
+    }
+  ]
+}

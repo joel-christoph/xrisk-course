@@ -1,0 +1,23 @@
+[Unit]
+Description=Web server in front of the course website
+Requires=xrisk-app.service
+After=xrisk-app.service
+
+[Container]
+Image=docker.io/library/caddy:2
+ContainerName=xrisk-caddy
+Network=xrisk.network
+Environment=APP_HOST=xrisk-app
+PublishPort=80:80
+PublishPort=443:443
+PublishPort=443:443/udp
+EnvironmentFile=@DIR@/caddy.env
+Volume=@DIR@/Caddyfile:/etc/caddy/Caddyfile:ro,Z
+Volume=@DIR@/certs:/certs:ro,Z
+Volume=xrisk-caddy:/data
+
+[Service]
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,47 @@
+name: Publish the site
+# Builds the site after every change and publishes it. Every night it runs once more, so that pages with dates stay current.
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '20 2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url || steps.again.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      # The address of the site as set in the settings of GitHub Pages
+      - id: pages
+        uses: actions/configure-pages@v6
+      - name: Build the pages, the calendar feed and the Word file
+        run: node build.mjs
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+      - name: Make the PDF files
+        run: node tools/pdf.mjs
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+      - id: deploy
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      # Sometimes GitHub does not find the uploaded files at once. Without a second attempt, a change of the team would stay offline until the next one.
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 45
+      - id: again
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v5

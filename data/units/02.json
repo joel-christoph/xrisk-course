@@ -1,0 +1,137 @@
+{
+  "number": 2,
+  "discipline": "Existential Risk Studies",
+  "question": "What is global catastrophic risk and existential risk?",
+  "lecturer": "jehn",
+  "introduction": [
+    "This unit examines the foundations of global catastrophic risk and existential risk as an immensely <strong>multidisciplinary academic field</strong>, including its major lines of inquiry and points of contention. The most fundamental of these are how to understand both elements of the term “existential risk”.",
+    "Nick Bostrom defines existential risk as a threat of human extinction or of a permanent and drastic loss of <strong>humanity’s long-term potential</strong>, a definition that carries ethical weight. Toby Ord’s typology in <em>The Precipice</em> distinguishes human extinction, unrecoverable collapse and unrecoverable dystopia. Global catastrophic risk, in turn, is often defined as encompassing scenarios leading to the death of “merely” around 10% of the current global population but is understood to have the potential to escalate into extinction-level threats.",
+    "The understanding of the term “risk” also continues to evolve in the community. A framing of risk as <strong>probability × impact</strong>, as is often used in the realms of engineering or finance, contrasts with the risk-derived framing extended to global catastrophic risk by Shahar Avin et al. and Hin-Yan Liu et al., which defines risk as <strong>hazard × exposure × vulnerability</strong>. A hazard is a potential source of harm. Exposure is the presence of people, systems or assets that could be affected. Vulnerability is how susceptible they are to harm. Resilience is their ability to withstand disruption and recover. This latter framing shifts the emphasis to resilience as an important factor in risk reduction.",
+    "A further cut runs across all of these. Some catastrophes require an active decision-making process by one or more individuals or organizations: for example, through the release of certain types of weapons, the deployment of particular systems, or the abandonment of a treaty. Others may occur regardless of human involvement, such as an asteroid impact or a supervolcanic eruption. The distinction does not necessarily change the severity of the outcome, but it fundamentally influences what can be done to prevent or mitigate it. Where a risk has an author, prevention means influencing that author, and the questions become political and legal ones. Where it has none, prevention is a matter of detection and preparation. Units 13 and 14 focus on the first case, which is worth noting, since most of what the field calls governance addresses risks that arise through human choices.",
+    "As a whole, the field can be defined in a broad sense as any scholarship that can help understand or mitigate the above scenarios. In a narrower sense, the field encompasses the totality of worst-case studies relating to hazards such as <strong>AI, pandemics, biotechnology, nuclear weapons, climate change, ecological collapse, supervolcanic eruptions, near-Earth objects</strong>, and compound and <strong>systemic risks</strong>, as well as the governance of these problems. Most narrowly, as Florian Jehn et al. show, there is a self-identifying community of scholars transcending and stressing the interconnections between all those fields.",
+    "Both within and across these areas, there are ongoing debates as to which scenarios deserve the most careful or the most immediate attention, as explored repeatedly, for example, by Toby Ord. There is also debate on whether the focus should be on maximizing future welfare or on avoiding global catastrophes for the people living today, as exemplified by the work of Carla Zoe Cremer and Luke Kemp.",
+    "The next two units look at how catastrophic events can be assessed quantitatively and how human subjectivity distorts that assessment."
+  ],
+  "required": [
+    {
+      "id": "u2-r1",
+      "text": "Beard, S. J., &amp; Torres, É. (2024). Ripples on the Great Sea of Life: A Brief History of Existential Risk Studies. In S. J. Beard &amp; T. Hobson (Eds.), <em>An Anthology of Global Risk</em> (pp. 23–74). Open Book Publishers. <a href=\"https://www.openbookpublishers.com/books/10.11647/obp.0360\">https://www.openbookpublishers.com/books/10.11647/obp.0360</a> (Open access)"
+    },
+    {
+      "id": "u2-r2",
+      "text": "Liu, H.-Y., Lauta, K. C., &amp; Maas, M. (2024). Governing Boring Apocalypses: A New Typology of Existential Vulnerabilities and Exposures for Existential Risk Research. In S. J. Beard &amp; T. Hobson (Eds.), <em>An Anthology of Global Risk</em> (pp. 141–176). Open Book Publishers. <a href=\"https://www.openbookpublishers.com/books/10.11647/obp.0360\">https://www.openbookpublishers.com/books/10.11647/obp.0360</a> (Open access)"
+    },
+    {
+      "id": "u2-r3",
+      "text": "Jehn, F. U., Engler, J.-O., Arnscheidt, C. W., Wache, M., Ilin, E., Cook, L., Sundaram, L. S., Hanusch, F., &amp; Kemp, L. (2025). The state of global catastrophic risk research: A bibliometric review. <em>Earth System Dynamics</em>, 16(4), 1053–1084. <a href=\"https://doi.org/10.5194/esd-16-1053-2025\">https://doi.org/10.5194/esd-16-1053-2025</a> (Open access)"
+    },
+    {
+      "id": "u2-r4",
+      "text": "Cremer, Z., &amp; Kemp, L. (2024). Democratising Risk: In Search of a Methodology to Study Existential Risk. In S. J. Beard &amp; T. Hobson (Eds.), <em>An Anthology of Global Risk</em> (pp. 75–124). Open Book Publishers. <a href=\"https://www.openbookpublishers.com/books/10.11647/obp.0360\">https://www.openbookpublishers.com/books/10.11647/obp.0360</a> (Open access)"
+    }
+  ],
+  "further": [
+    {
+      "theme": "The field",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u2-r5",
+          "text": "Avin, S., Wintle, B. C., Weitzdörfer, J., Ó hÉigeartaigh, S. S., Sutherland, W. J., &amp; Rees, M. J. (2018). Classifying global catastrophic risks. <em>Futures</em>, 102, 20–26. <a href=\"https://doi.org/10.1016/j.futures.2018.02.001\">https://doi.org/10.1016/j.futures.2018.02.001</a> (Open access)"
+        },
+        {
+          "id": "u2-r6",
+          "text": "Bostrom, N., &amp; Ćirković, M. M. (2008). Introduction. In N. Bostrom &amp; M. M. Ćirković (Eds.), <em>Global Catastrophic Risks</em> (pp. 1–27). Oxford University Press. <a href=\"https://doi.org/10.1093/oso/9780198570509.003.0004\">https://doi.org/10.1093/oso/9780198570509.003.0004</a> (Access via university library)"
+        },
+        {
+          "id": "u2-r7",
+          "text": "Rees, M. (2005). <em>Is this our final century?</em> [Video recording]. <a href=\"https://www.ted.com/talks/martin_rees_is_this_our_final_century\">https://www.ted.com/talks/martin_rees_is_this_our_final_century</a> (Free access)",
+          "media": "video"
+        },
+        {
+          "id": "u2-r8",
+          "text": "Ord, T. (2020). Part Two: The Risks. In <em>The Precipice: Existential Risk and the Future of Humanity</em> (pp. 43–72). Hachette Books, 480 pp. https://fub-hagen.digibib.net/search/katalog/record/(DE-605)99377026476806441 (Access via university library)"
+        },
+        {
+          "id": "u2-r9",
+          "text": "Ord, T. (2024). <em>The Precipice Revisited</em> [Video recording]. <a href=\"https://www.youtube.com/watch?v=vQ3ml6wcsn4\">https://www.youtube.com/watch?v=vQ3ml6wcsn4</a> (Free access)",
+          "media": "video"
+        },
+        {
+          "id": "u2-r10",
+          "text": "Ord, T. (2020). Part One: The Stakes. In <em>The Precipice: Existential Risk and the Future of Humanity</em> (pp. 11–28). Hachette Books, 480 pp. https://fub-hagen.digibib.net/search/katalog/record/(DE-605)99377026476806441 (Access via university library)"
+        },
+        {
+          "id": "u2-r11",
+          "text": "Ó hÉigeartaigh, S. (2025). Extinction of the human species: What could cause it and how likely is it to occur? <em>Cambridge Prisms: Extinction</em>, 3, e4. <a href=\"https://doi.org/10.1017/ext.2025.4\">https://doi.org/10.1017/ext.2025.4</a> (Open access)"
+        },
+        {
+          "id": "u2-r12",
+          "text": "Torres, É. P. (2023). Maniacs, Misanthropes, and Omnicidal Terrorists: Reassessing the Agential Risk Framework. <em>Intersections, Reinforcements, Cascades: Proceedings of the 2023 Stanford Existential Risks Conference</em>. 2023 Stanford Existential Risks Conference. <a href=\"https://doi.org/10.25740/gv769bs1452\">https://doi.org/10.25740/gv769bs1452</a> (Open access)"
+        }
+      ]
+    },
+    {
+      "theme": "Critiques",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u2-r13",
+          "text": "Critiques of EA. (2023). <em>Democratizing Risk and EA with Carla Zoe Cremer and Luke Kemp</em>. <a href=\"https://critiquesofea.podbean.com/e/democratizing-risk-and-ea-with-carla-zoe-cremer-and-luke-kemp/\">https://critiquesofea.podbean.com/e/democratizing-risk-and-ea-with-carla-zoe-cremer-and-luke-kemp/</a> (Free access)",
+          "media": "audio"
+        },
+        {
+          "id": "u2-r14",
+          "text": "Sundaram, L., Maas, M. M., &amp; Beard, S. J. (2022). <em>Seven Questions for Existential Risk Studies</em> (SSRN Scholarly Paper No. 4118618). <a href=\"https://doi.org/10.2139/ssrn.4118618\">https://doi.org/10.2139/ssrn.4118618</a> (Open access)",
+          "kind": "papers"
+        }
+      ]
+    },
+    {
+      "theme": "In-depth reading",
+      "level": 1,
+      "readings": [
+        {
+          "id": "u2-r15",
+          "text": "Ord, T. (2020). <em>The Precipice: Existential Risk and the Future of Humanity</em>. Hachette Books, 480 pp. https://fub-hagen.digibib.net/search/katalog/record/(DE-605)99377026476806441 (Access via university library)"
+        }
+      ]
+    },
+    {
+      "theme": "Recommended fiction",
+      "level": 1,
+      "readings": [
+        {
+          "id": "u2-r16",
+          "text": "Liu, C. (2008). <em>The Dark Forest</em>. (Commercial access)"
+        },
+        {
+          "id": "u2-r17",
+          "text": "Miller, W. (1959). <em>A Canticle for Leibowitz</em>. (Commercial access)"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "u2-q1",
+      "text": "How have different scholars defined and framed existential risk?"
+    },
+    {
+      "id": "u2-q2",
+      "text": "Are criticisms that existential risk studies rely too heavily on techno-utopian ideas justified?"
+    },
+    {
+      "id": "u2-q3",
+      "text": "The 10% mortality threshold for global catastrophic risk is explicitly arbitrary, but does it even matter if the threshold is arbitrary as long as it’s consistently applied?"
+    },
+    {
+      "id": "u2-q4",
+      "text": "The field has converged on a somewhat canonical list of risk categories. What is missing from that list, and why might it be missing?"
+    },
+    {
+      "id": "u2-q5",
+      "text": "Pick a risk domain you already care about. How does the language of “hazard/exposure/vulnerability” change how you describe it?"
+    }
+  ]
+}

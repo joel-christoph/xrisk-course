@@ -1,0 +1,204 @@
+[
+  {
+    "id": "weitzdoerfer",
+    "name": "Prof. Julius Weitzdörfer",
+    "short": "Julius",
+    "role": "Course convener",
+    "orcid": "0000-0002-8383-0055",
+    "profile": {
+      "title": "Junior Professor of East Asian Law, particularly Japanese Law",
+      "text": "He directs the Department of East Asian Law and the graduate programme on existential risks. His research covers the law of disasters, the environment and nuclear energy, above all in Japan.",
+      "links": [
+        [
+          "Profile at the university",
+          "https://www.fernuni-hagen.de/eastasianlaw/weitzdoerfer.shtml"
+        ]
+      ],
+      "places": [
+        {
+          "org": "cser",
+          "note": "Research Affiliate, former Research Associate"
+        },
+        {
+          "name": "Belfer Center for Science and International Affairs, Harvard Kennedy School",
+          "url": "https://www.belfercenter.org/person/julius-weitzdorfer",
+          "city": "Cambridge",
+          "country": "US",
+          "lat": 42.38,
+          "lon": -71.11,
+          "note": "Fellowship in nuclear security"
+        },
+        {
+          "name": "Darwin College, University of Cambridge",
+          "url": "https://www.darwin.cam.ac.uk/",
+          "city": "Cambridge",
+          "country": "GB",
+          "lat": 52.2,
+          "lon": 0.12,
+          "note": "Former Fellow and Director of Studies in Law"
+        }
+      ],
+      "checked": "2027-01-01",
+      "approved": false
+    }
+  },
+  {
+    "id": "jehn",
+    "name": "Dr Florian Ulrich Jehn",
+    "short": "Florian",
+    "role": "Lecturer, contact for ParEvo",
+    "orcid": "0000-0002-7296-8008",
+    "profile": {
+      "title": "Postdoctoral researcher",
+      "text": "An environmental scientist who studies how food systems and whole societies react to very large shocks. He also writes the blog Existential Crunch.",
+      "links": [
+        [
+          "Website",
+          "https://florianjehn.github.io/"
+        ],
+        [
+          "Existential Crunch",
+          "https://existentialcrunch.substack.com/"
+        ]
+      ],
+      "places": [
+        {
+          "name": "Societal Dynamics (SoDy)",
+          "url": "https://www.so-dy.org/",
+          "city": "Toronto",
+          "country": "CA",
+          "lat": 43.65,
+          "lon": -79.38,
+          "note": "Global Risk Lead"
+        },
+        {
+          "org": "allfed",
+          "note": "Former researcher and data science lead"
+        },
+        {
+          "name": "Center for Critical Computational Studies, Goethe University Frankfurt",
+          "url": "https://www.c3s-frankfurt.de/",
+          "city": "Frankfurt am Main",
+          "country": "DE",
+          "lat": 50.12,
+          "lon": 8.68,
+          "note": "Affiliation in recent publications"
+        },
+        {
+          "name": "Senckenberg Research Institute and Natural History Museum",
+          "url": "https://www.senckenberg.de/",
+          "city": "Frankfurt am Main",
+          "country": "DE",
+          "lat": 50.12,
+          "lon": 8.68,
+          "note": "Affiliation in recent publications"
+        },
+        {
+          "name": "Geopolitical Insight and Education Foundation",
+          "url": "https://www.giefoundation.net/",
+          "city": "Washington, DC",
+          "country": "US",
+          "lat": 38.9,
+          "lon": -77.04,
+          "note": "Affiliation in recent publications"
+        },
+        {
+          "name": "Accelerator for Systemic Risk Assessment (ASRA)",
+          "url": "https://www.asranetwork.org/",
+          "note": "Member of the network"
+        }
+      ],
+      "checked": "2027-01-01",
+      "approved": false
+    }
+  },
+  {
+    "id": "christoph",
+    "name": "Joel Naoki Christoph",
+    "short": "Joel",
+    "role": "Lecturer, contact for Intelligence Rising",
+    "orcid": "0000-0003-2704-3222",
+    "profile": {
+      "title": "Research Associate",
+      "text": "He works on the governance of AI, geoeconomics and international institutions. In international expert dialogues, he helps draft proposals to reduce the risks of AI and nuclear weapons. He has held fellowships at Harvard Kennedy School, the Centre for the Governance of AI and the Future of Humanity Institute in Oxford.",
+      "links": [
+        [
+          "Website",
+          "https://joelchristoph.org/"
+        ],
+        [
+          "LinkedIn",
+          "https://www.linkedin.com/in/joelchristoph"
+        ]
+      ],
+      "places": [
+        {
+          "org": "pugwash",
+          "note": "Pugwash-Carnegie Fellow for European Security"
+        },
+        {
+          "name": "Carr-Ryan Center for Human Rights, Harvard Kennedy School",
+          "url": "https://www.hks.harvard.edu/centers/carr-ryan",
+          "city": "Cambridge",
+          "country": "US",
+          "lat": 42.38,
+          "lon": -71.11,
+          "note": "Fellowship"
+        },
+        {
+          "org": "govai",
+          "note": "Fellowship"
+        },
+        {
+          "name": "10Billion",
+          "url": "https://10billion.org/",
+          "note": "Founder of this initiative for agreements on global risks"
+        },
+        {
+          "org": "equiano",
+          "note": "Co-founder"
+        }
+      ],
+      "checked": "2027-01-01",
+      "approved": false
+    }
+  },
+  {
+    "id": "jawinski",
+    "name": "Dr Felix Jawinski",
+    "short": "Felix",
+    "role": "Coordinator",
+    "orcid": "0000-0003-2225-0310",
+    "profile": {
+      "title": "Postdoctoral researcher",
+      "text": "A scholar of Japanese studies. His research covers nuclear energy in Japan after 1945, from educational films to the people who work in nuclear power plants. He coordinates the project and is the first contact for organizational questions.",
+      "links": [],
+      "places": [
+        {
+          "name": "Japanese Studies, Leipzig University",
+          "url": "https://www.gkr.uni-leipzig.de/ostasiatisches-institut/japanologie",
+          "city": "Leipzig",
+          "country": "DE",
+          "lat": 51.34,
+          "lon": 12.37,
+          "note": "Former research associate"
+        },
+        {
+          "name": "Textinitiative Fukushima",
+          "note": "Research project of Japanese Studies in Leipzig and Frankfurt"
+        },
+        {
+          "name": "Ohara Institute for Social Research, Hosei University",
+          "url": "https://oisr-org.ws.hosei.ac.jp/english/",
+          "city": "Tokyo",
+          "country": "JP",
+          "lat": 35.69,
+          "lon": 139.69,
+          "note": "Visiting researcher"
+        }
+      ],
+      "checked": "2027-01-01",
+      "approved": false
+    }
+  }
+]

@@ -1,0 +1,173 @@
+{
+  "number": 9,
+  "discipline": "Climate Science",
+  "question": "What are the potential effects of extreme warming or extreme cooling?",
+  "lecturer": "jehn",
+  "introduction": [
+    "Throughout recorded history humans have occupied a narrow climate niche. The <strong>Holocene</strong> has been marked by relatively stable conditions – a narrow band of temperature, precipitation, and seasonality which has allowed agriculture and complex societies to emerge. This stability is crucial for food systems, hydrological cycles, ecosystem services, and everything built on top of them.",
+    "The most imminent threat comes from <strong>global warming.</strong> It is already pushing conditions beyond the range of human institutional memory. It raises the probability of tail risks through the kind of tipping cascades or runaway feedback loops already introduced in Unit 5, such as <strong>multi-breadbasket failures</strong>, extreme wildfires, and lethal humid heat events, all of which have the potential to raise the risk of conflict. Should temperatures increase by three, six or more degrees above preindustrial levels, these consequences would be even more extreme, as Luke Kemp et al. have argued, and could lead to an irreversible “hothouse Earth” scenario.",
+    "However, events that lead to global-scale cooling would be no less catastrophic. As Carl Sagan, Alan Robock, Brian Toon and others have shown, <strong>nuclear war, large or supervolcanic eruptions, and near-Earth object impacts</strong> can all inject massive amounts of soot, sulphates, or dust into the stratosphere. This would block out sunlight, cause drops in temperature and seriously affect precipitation, massively disrupting the biosphere and, in turn, leading to the collapses of food production we looked at in Unit 6.",
+    "If emissions reductions fail to arrest climate change and adaptation is not enough, additional risks arise from attempts to intervene in the climate system. Large-scale <strong>stratospheric aerosol injection,</strong> a form of solar geoengineering designed to deliberately cool Earth’s climate, could cause a <strong>termination shock</strong>: if discontinued suddenly, temperatures could rise extremely rapidly to pre-intervention levels (or even higher) as its cooling effect disappeared."
+  ],
+  "required": [
+    {
+      "id": "u9-r1",
+      "text": "Kemp, L., Xu, C., Depledge, J., Ebi, K. L., Gibbins, G., Kohler, T. A., Rockström, J., Scheffer, M., Schellnhuber, H. J., Steffen, W., &amp; Lenton, T. M. (2022). Climate Endgame: Exploring catastrophic climate change scenarios. <em>Proceedings of the National Academy of Sciences</em>, 119(34), e2108146119. <a href=\"https://doi.org/10.1073/pnas.2108146119\">https://doi.org/10.1073/pnas.2108146119</a> (Open access)"
+    },
+    {
+      "id": "u9-r2",
+      "text": "Robock, A., Xia, L., Harrison, C. S., Coupe, J., Toon, O. B., &amp; Bardeen, C. G. (2023). Opinion: How fear of nuclear winter has helped save the world, so far. <em>Atmospheric Chemistry and Physics</em>, 23(12), 6691–6701. <a href=\"https://doi.org/10.5194/acp-23-6691-2023\">https://doi.org/10.5194/acp-23-6691-2023</a> (Open access)"
+    },
+    {
+      "id": "u9-r3",
+      "text": "Sigl, M., Winstrup, M., McConnell, J. R., Welten, K. C., Plunkett, G., Ludlow, F., Büntgen, U., Caffee, M., Chellman, N., Dahl-Jensen, D., Fischer, H., Kipfstuhl, S., Kostick, C., Maselli, O. J., Mekhaldi, F., Mulvaney, R., Muscheler, R., Pasteris, D. R., Pilcher, J. R., … Woodruff, T. E. (2015). Timing and climate forcing of volcanic eruptions for the past 2,500 years. <em>Nature</em>, 523(7562), 543–549. <a href=\"https://doi.org/10.1038/nature14565\">https://doi.org/10.1038/nature14565</a> (Access via university library)"
+    },
+    {
+      "id": "u9-r4",
+      "text": "Toon, O. B., Zahnle, K., Morrison, D., Turco, R. P., &amp; Covey, C. (1997). Environmental perturbations caused by the impacts of asteroids and comets. <em>Reviews of Geophysics</em>, 35(1), 41–78. <a href=\"https://doi.org/10.1029/96RG03038\">https://doi.org/10.1029/96RG03038</a> (Access via university library)"
+    },
+    {
+      "id": "u9-r5",
+      "text": "Tang, A., &amp; Kemp, L. (2021). A Fate Worse Than Warming? Stratospheric Aerosol Injection and Global Catastrophic Risk. <em>Frontiers in Climate</em>, 3. <a href=\"https://www.frontiersin.org/article/10.3389/fclim.2021.720312\">https://www.frontiersin.org/article/10.3389/fclim.2021.720312</a> (Open access)"
+    }
+  ],
+  "further": [
+    {
+      "theme": "Volcanoes",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u9-r6",
+          "text": "Rampino, M. R. (2008). Super-volcanism and other geophysical processes of catastrophic import. In N. Bostrom &amp; M. M. Ćirković (Eds.), <em>Global Catastrophic Risks</em> (pp. 205–221). Oxford University Press. <a href=\"https://doi.org/10.1093/oso/9780198570509.003.0015\">https://doi.org/10.1093/oso/9780198570509.003.0015</a> (Access via university library)"
+        },
+        {
+          "id": "u9-r7",
+          "text": "Wilson, N., Valler, V., Cassidy, M., Boyd, M., Mani, L., &amp; Brönnimann, S. (2023). Impact of the Tambora volcanic eruption of 1815 on islands and relevance to future sunlight-blocking catastrophes. <em>Scientific Reports</em>, 13(1), Article 1. <a href=\"https://doi.org/10.1038/s41598-023-30729-2\">https://doi.org/10.1038/s41598-023-30729-2</a> (Open access)"
+        }
+      ]
+    },
+    {
+      "theme": "Nuclear winter",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u9-r8",
+          "text": "Coupe, J., Bardeen, C. G., Robock, A., &amp; Toon, O. B. (2019). Nuclear Winter Responses to Nuclear War Between the United States and Russia in the Whole Atmosphere Community Climate Model Version 4 and the Goddard Institute for Space Studies Model E. <em>Journal of Geophysical Research: Atmospheres</em>, 124(15), 8522–8543. <a href=\"https://doi.org/10.1029/2019JD030509\">https://doi.org/10.1029/2019JD030509</a> (Access via university library)"
+        },
+        {
+          "id": "u9-r9",
+          "text": "Jägermeyr, J., Robock, A., Elliott, J., Müller, C., Xia, L., Khabarov, N., Folberth, C., Schmid, E., Liu, W., Zabel, F., Rabin, S. S., Puma, M. J., Heslin, A., Franke, J., Foster, I., Asseng, S., Bardeen, C. G., Toon, O. B., &amp; Rosenzweig, C. (2020). A regional nuclear conflict would compromise global food security. <em>Proceedings of the National Academy of Sciences</em>, 117(13), 7071–7081. <a href=\"https://doi.org/10.1073/pnas.1919049117\">https://doi.org/10.1073/pnas.1919049117</a> (Open access)"
+        },
+        {
+          "id": "u9-r10",
+          "text": "Jehn, F. U. (2023). Anthropocene Under Dark Skies: The Compounding Effects of Nuclear Winter and Overstepped Planetary Boundaries. <em>Intersections, Reinforcements, Cascades: Proceedings of the 2023 Stanford Existential Risks Conference</em>, 119–132. <a href=\"https://doi.org/10.25740/zb109mz2513\">https://doi.org/10.25740/zb109mz2513</a> (Open access)"
+        },
+        {
+          "id": "u9-r11",
+          "text": "Sagan, C. (1983). Nuclear War and Climatic Catastrophe: Some Policy Implications. <em>Foreign Affairs</em>, 62(2), 257–292. Part IV. <a href=\"https://doi.org/10.2307/20041818\">https://doi.org/10.2307/20041818</a> (Open access)"
+        },
+        {
+          "id": "u9-r12",
+          "text": "Senf, F., Heinold, B., Kubin, A., Müller, J., Schrödner, R., &amp; Tegen, I. (2023). How the extreme 2019–2020 Australian wildfires affected global circulation and adjustments. <em>Atmospheric Chemistry and Physics</em>, 23(15), 8939–8958. <a href=\"https://doi.org/10.5194/acp-23-8939-2023\">https://doi.org/10.5194/acp-23-8939-2023</a> (Open access)"
+        }
+      ]
+    },
+    {
+      "theme": "Climate change",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u9-r13",
+          "text": "Baum, S. D., Maher, T. M., &amp; Haqq-Misra, J. (2013). Double catastrophe: Intermittent stratospheric geoengineering induced by societal collapse. <em>Environment Systems &amp; Decisions</em>, 33(1), 168–180. <a href=\"https://doi.org/10.1007/s10669-012-9429-y\">https://doi.org/10.1007/s10669-012-9429-y</a> (Access via university library)"
+        },
+        {
+          "id": "u9-r14",
+          "text": "Jehn, F. U. (2025). Manipulating the global thermostat. <em>Existential Crunch</em>. <a href=\"https://doi.org/10.59350/existentialcrunch.167348184\">https://doi.org/10.59350/existentialcrunch.167348184</a> (Free access)"
+        },
+        {
+          "id": "u9-r15",
+          "text": "EASAC. (2025). <em>Increasing Urgency for Transformative Change</em>. European Academies Science Advisory Council. <a href=\"https://www.austriaca.at/0xc1aa5572_0x0040187a\">https://www.austriaca.at/0xc1aa5572_0x0040187a</a> (Open access)",
+          "kind": "documents"
+        },
+        {
+          "id": "u9-r16",
+          "text": "Norman, C., Schwinden, L., Krusic, P., Rzepecki, A., Bebchuk, T., &amp; Büntgen, U. (2025). Droughts and conflicts during the late Roman period. <em>Climatic Change</em>, 178(5), 87. <a href=\"https://doi.org/10.1007/s10584-025-03925-4\">https://doi.org/10.1007/s10584-025-03925-4</a> (Open access)"
+        },
+        {
+          "id": "u9-r17",
+          "text": "Ripple, W. J., Wolf, C., Lenton, T. M., Gregg, J. W., Natali, S. M., Duffy, P. B., Rockström, J., &amp; Schellnhuber, H. J. (2023). Many risky feedback loops amplify the need for climate action. <em>One Earth</em>, 6(2), 86–91. <a href=\"https://doi.org/10.1016/j.oneear.2023.01.004\">https://doi.org/10.1016/j.oneear.2023.01.004</a> (Open access)"
+        },
+        {
+          "id": "u9-r18",
+          "text": "Ripple, W. J., Wolf, C., Rockström, J., Richardson, K., Wunderling, N., Gregg, J. W., Westerhold, T., &amp; Schellnhuber, H. J. (2026). The risk of a hothouse Earth trajectory. <em>One Earth</em>, 9(2), 101565. <a href=\"https://doi.org/10.1016/j.oneear.2025.101565\">https://doi.org/10.1016/j.oneear.2025.101565</a> (Open access)"
+        },
+        {
+          "id": "u9-r19",
+          "text": "Vecellio, D. J., Kong, Q., Kenney, W. L., &amp; Huber, M. (2023). Greatly enhanced risk to humans as a consequence of empirically determined lower moist heat stress tolerance. <em>Proceedings of the National Academy of Sciences</em>, 120(42), e2305427120. <a href=\"https://doi.org/10.1073/pnas.2305427120\">https://doi.org/10.1073/pnas.2305427120</a> (Open access)"
+        },
+        {
+          "id": "u9-r20",
+          "text": "Xu, C., Kohler, T. A., Lenton, T. M., Svenning, J.-C., &amp; Scheffer, M. (2020). Future of the human climate niche. <em>Proceedings of the National Academy of Sciences</em>, 117(21), 11350–11355. https://doi.org/10.1073/pnas.1910114117 (Open access)"
+        }
+      ]
+    },
+    {
+      "theme": "In-depth reading",
+      "level": 1,
+      "readings": [
+        {
+          "id": "u9-r21",
+          "text": "National Academies of Sciences, Engineering, and Medicine. (with Board on Atmospheric Sciences and Climate, Nuclear and Radiation Studies Board, Committee on Independent Study on Potential Environmental Effects of Nuclear War, Division on Earth and Life Studies, &amp; National Academies of Sciences, Engineering, and Medicine). (2025). <em>Potential Environmental Effects of Nuclear War</em>. National Academies Press. <a href=\"https://doi.org/10.17226/27515\">https://doi.org/10.17226/27515</a> (Open access)",
+          "kind": "documents"
+        },
+        {
+          "id": "u9-r22",
+          "text": "Poneman, D. B. (2019). <em>Double Jeopardy: Combating Nuclear Terror and Climate Change</em>. The MIT Press. <a href=\"https://doi.org/10.7551/mitpress/11314.001.0001\">https://doi.org/10.7551/mitpress/11314.001.0001</a> (Open access)"
+        },
+        {
+          "id": "u9-r23",
+          "text": "Ruddiman, W. F. (2013). <em>Earth's Climate: Past and Future</em> (3rd ed.). (Access via university library)"
+        },
+        {
+          "id": "u9-r24",
+          "text": "Wagner, G., &amp; Weitzman, M. L. (2015). <em>Climate Shock: The Economic Consequences of a Hotter Planet</em>. Princeton University Press. <a href=\"https://doi.org/10.1515/9781400865475\">https://doi.org/10.1515/9781400865475</a> (Access via university library)",
+          "kind": "books"
+        }
+      ]
+    },
+    {
+      "theme": "Recommended fiction",
+      "level": 1,
+      "readings": [
+        {
+          "id": "u9-r25",
+          "text": "SpokenVerse. (2011, August 20). <em>“Darkness” by Lord Byron (read by Tom O’Bedlam)</em> [Video recording]. <a href=\"https://www.youtube.com/watch?v=5uN5btgxsfI\">https://www.youtube.com/watch?v=5uN5btgxsfI</a> (Free access)",
+          "media": "video"
+        },
+        {
+          "id": "u9-r26",
+          "text": "McCarthy, C. (2006). <em>The Road</em>. (Commercial access)"
+        },
+        {
+          "id": "u9-r27",
+          "text": "The Clash. (1979). <em>London Calling</em> [Video recording]. <a href=\"https://www.youtube.com/watch?v=a3XqMtam1I0\">https://www.youtube.com/watch?v=a3XqMtam1I0</a> (Free access)",
+          "media": "video"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "u9-q1",
+      "text": "Why might a sudden cooling (nuclear winter, a large eruption, an impact) be <em>more</em> dangerous to a complex society than a gradual warming?"
+    },
+    {
+      "id": "u9-q2",
+      "text": "Does the termination-shock problem make stratospheric aerosol injection a technology that should never be deployed, or one whose danger lies in governance and commitment rather than in physics?"
+    },
+    {
+      "id": "u9-q3",
+      "text": "If you had to communicate this unit’s material to a wider public, where would you draw the line between informing people about the tail risks and paralysing them?"
+    }
+  ]
+}

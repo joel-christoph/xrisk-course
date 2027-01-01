@@ -1,0 +1,40 @@
+[
+  {
+    "id": "parevo",
+    "title": "ParEvo",
+    "contact": "jehn",
+    "url": "https://parevo.org/",
+    "summary": "A cooperative story about possible futures. You write it in a group of three.",
+    "happens": [
+      "You write for nine days, about 30 minutes a day, at a time that you choose.",
+      "Every day you add a short text about what happens next. Then you choose which story lines go on.",
+      "The briefing explains the method. At the halftime meeting and the final meeting, the groups talk about their stories. You vote on the time of both meetings."
+    ],
+    "prepare": [
+      "Read the method paper by Davies et al. (2024). It is also a <a href=\"{root}units/12/#readings\">required reading of Unit 12</a>.",
+      "Think about two students with whom you would like to write."
+    ],
+    "grading": "ParEvo counts for half of your grade. The grade comes from the reflection that you write after the exercise. What counts most is how you use the insights from the course materials. Ask at the briefing how long the reflection has to be and when it is due. You have one attempt.",
+    "data": "For your registration, the provider needs your name and your email address. It also stores the texts that you write in the exercise. The provider may later use these texts in anonymous form for research on the method.",
+    "provider": "The exercise takes place on the ParEvo platform. This site only prepares you and links to it."
+  },
+  {
+    "id": "intelligence-rising",
+    "title": "Intelligence Rising",
+    "contact": "christoph",
+    "url": "https://www.intelligencerising.org/",
+    "summary": "A strategic role-play on the future of AI, run by Technology Strategy Roleplay.",
+    "happens": [
+      "You represent governments and AI companies. You negotiate with the others in a crisis.",
+      "Two games take place at the same time in one session of five hours.",
+      "You talk on Discord and play in the provider’s app."
+    ],
+    "prepare": [
+      "Check before the briefing that you can use Discord on the computer that you will use for the game.",
+      "Keep the five hours of the game free. There is no second date."
+    ],
+    "grading": "Intelligence Rising counts for half of your grade. The grade comes from what you say in the game and from the reflection that you write after it. What counts most is how you use the insights from the course materials. Ask at the briefing how long the reflection has to be and when it is due. You have one attempt.",
+    "data": "For your participation, the provider needs your full name and your email address. You do not need your real name on Discord. The course team records the audio of the discussion after the game for its research. The recording stays on servers of FernUniversität in Hagen and is deleted when the research ends.",
+    "provider": "The game takes place on Discord and in the app of Technology Strategy Roleplay. This site only prepares you and links to it."
+  }
+]

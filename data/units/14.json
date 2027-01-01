@@ -1,0 +1,91 @@
+{
+  "number": 14,
+  "discipline": "Law",
+  "question": "How can we govern global risks?",
+  "lecturer": "christoph",
+  "introduction": [
+    "Unit 13 asked what politics can do about catastrophic risk. Law takes over when and where a political decision becomes a binding rule, enforceable against those who would rather ignore it. Catastrophic risk grows out of interconnected problems such as short-termism, externalities, regulatory capture and corruption, which economics, politics, engineering and computer science also study. Law can be part of the solution. It can also be part of the problem: rules lag behind new technologies, contain loopholes or do not exist at all. Even where binding law exists, liability exemptions and caps limit what it can achieve. Weak national enforcement and gaps in treaty implementation and verification leave further blind spots.",
+    "<em>Governance</em> is the broader system of institutions, rules and practices through which collective decisions are made and carried out. Law, often called hard law, consists of binding rules, rights and duties enforceable through legal institutions. Regulation is the part of law that uses rules and supervision to control conduct in a particular activity or sector. <em>Standards</em> set agreed technical, procedural or performance requirements and may be voluntary or legally required. Soft law covers non-binding instruments such as standards, guidelines and best practices. Contracts bind only the parties who agree to them. Technology policy and risk governance draw on all of these instruments.",
+    "Legal tools act either before or after harm occurs. Ex ante tools aim to prevent harm, for example permit systems, cap-and-trade schemes and regulation of specific sectors. Environmental law adds guiding principles. The precautionary and prevention principles call for action before harm occurs. The polluter-pays principle assigns the cost of harm to whoever causes it, while the source principle requires damage to be rectified where it originates. Ex post tools respond to harm through criminal or administrative penalties and through tort law, which obliges those who cause harm to compensate those who suffer it. Damages also deter others from causing similar harm.",
+    "Tort law and insurance help societies recover from a global catastrophe. Mass tort cases such as the Volkswagen emissions scandal and Fukushima show both their reach and their limits. Liability insurance is a contractual tool. Insurers do not make law, but their prices contain information. High premiums signal high risk. The absence of any insurance market can indicate a risk that is high or unknown. Here the line between global catastrophic and existential risk matters. A global catastrophe leaves survivors whom compensation and insurance can help. After human extinction, no one is left to compensate, so only the deterrent effect of liability remains, which works through prevention.",
+    "At the international level, treaties and other instruments govern specific hazards. For weapons, they include the Nuclear Non-Proliferation Treaty and the Biological and Chemical Weapons Conventions. For disasters and disease, they include the Sendai Framework for Disaster Risk Reduction and the World Health Organization’s International Health Regulations. The European Union’s REACH regulation on chemicals is often cited as a regional example of good practice. Rhodes and Kemp’s map from Unit 13 shows how these instruments fit together. Large blind spots remain. No treaty governs lethal autonomous weapons, despite years of talks under the Convention on Certain Conventional Weapons. Global rules on the safety of advanced AI remain largely voluntary. The Biological Weapons Convention has no verification mechanism. The Sendai Framework is not binding, and countries have applied it mainly to natural hazards. New START, the last treaty that limited the strategic nuclear weapons of the United States and Russia, expired on 5 February 2026. The Treaty on the Prohibition of Nuclear Weapons binds no nuclear-armed state.",
+    "This unit provides an overview of the legal and regulatory architecture for governing catastrophic risk, and where its limitations lie. We start with Hin-Yan Liu, Kristian Cedervall Lauta and Matthijs Maas’ system of <strong>existential vulnerabilities and exposures</strong>, which reframes catastrophe as a question of how legal and institutional systems are exposed to harm rather than concentrating on hazards. Lauta’s work on <strong>disaster law</strong> then takes up how legal systems handle low-probability, high-consequence events and where they fail when put to the test. Jonathan Wiener’s “tragedy of the uncommons” then frames why the politics of rare, global catastrophes is so difficult in the context of international treaty regimes governing weapons, proliferation, and climate.",
+    "The <strong>precautionary principle</strong> is examined through Cass Sunstein’s critique that it can paralyse as easily as protect. Liability is the instrument through which a legal system makes an actor bear the cost of harm it causes. Gabriel Weil asks what happens when the harm is large enough that no defendant could ever pay for it. Richard Posner examines how public policy can respond to catastrophes of small probability and enormous cost. Lawmakers who write rules on catastrophic risk decide, openly or not, how much present cost to accept for protection against uncertain and possibly irreversible future harm. Unit 15 examines that choice through the economics of discounting and shows its limits under deep uncertainty.",
+    "Legal personhood and limited liability add a further asymmetry. Behind the corporate veil, a shareholder can lose the money they have invested and no more, while the gains from a risky venture have no ceiling: this incentivizes taking more risk, not less. For a company developing a technology that could kill billions, the largest possible loss is either its investment or the fire-sale value of the corporation itself, while the scope for harm extends far beyond this. Those who would bear the brunt of the harm often have few means of making those responsible bear the cost, as Units 8 and 16 illustrate. Ramseyer illustrates this using the example of Fukushima: Tokyo Electric built reactors on a coast exposed to large earthquakes and tsunamis, because limited liability meant that the firm would never pay the full costs of a meltdown. However, state ownership does not remove the problem, since electoral incentives can reproduce the same distortion and dictatorships tend to lack a separation of (regulatory) powers, as the example of Chornobyl illustrates."
+  ],
+  "required": [
+    {
+      "id": "u14-r1",
+      "text": "Liu, H.-Y., Lauta, K. C., &amp; Maas, M. M. (2018). Governing Boring Apocalypses: A New Typology of Existential Vulnerabilities and Exposures for Existential Risk Research. <em>Futures</em>, 102, 6–19. <a href=\"https://doi.org/10.1016/j.futures.2018.04.009\">https://doi.org/10.1016/j.futures.2018.04.009</a> (Access via university library)"
+    },
+    {
+      "id": "u14-r2",
+      "text": "Lauta, K. C. (2015). <em>Disaster Law</em>. Routledge. Introduction and Chapter 6, “Disaster law” (23 pp.). <a href=\"https://www.taylorfrancis.com/books/mono/10.4324/9781315867670/disaster-law-kristian-cedervall-lauta\">https://www.taylorfrancis.com/books/mono/10.4324/9781315867670/disaster-law-kristian-cedervall-lauta</a> <a href=\"https://fub-hagen.digibib.net/search/katalog/record/(DE-605)HT031567554\">https://fub-hagen.digibib.net/search/katalog/record/(DE-605)HT031567554</a> (Access via university library)",
+      "kind": "books"
+    },
+    {
+      "id": "u14-r3",
+      "text": "Wiener, J. B. (2016). The Tragedy of the Uncommons: On the Politics of Apocalypse. <em>Global Policy</em>, 7(S1), 67–80. <a href=\"https://doi.org/10.1111/1758-5899.12319\">https://doi.org/10.1111/1758-5899.12319</a> (Open access)"
+    },
+    {
+      "id": "u14-r4",
+      "text": "Ramseyer, J. M. (2012). Why power companies build nuclear reactors on fault lines: The case of Japan. <em>Theoretical Inquiries in Law</em>, 13(2), 457–486. https://doi.org/10.1515/1565-3404.1301 (Access via university library)"
+    },
+    {
+      "id": "u14-r5",
+      "text": "Sunstein, C. R. (2005). <em>Laws of Fear: Beyond the Precautionary Principle</em>. Cambridge University Press. Chapter 5, “Reconstructing the Precautionary Principle — and Managing Fear” (pp. 109–128). <a href=\"https://doi.org/10.1017/CBO9780511790850\">https://doi.org/10.1017/CBO9780511790850</a> <a href=\"https://fub-hagen.digibib.net/search/katalog/record/(DE-605)HT014446203\">https://fub-hagen.digibib.net/search/katalog/record/(DE-605)HT014446203</a> (Access via university library)"
+    },
+    {
+      "id": "u14-r6",
+      "text": "Posner, R. A. (2008). Public policy towards catastrophe. In N. Bostrom &amp; M. M. Ćirković (Eds.), <em>Global catastrophic risks</em> (pp. 184–204). Oxford University Press. <a href=\"https://doi.org/10.1093/oso/9780198570509.003.0013\">https://doi.org/10.1093/oso/9780198570509.003.0013</a> (Access via university library)"
+    }
+  ],
+  "further": [
+    {
+      "theme": "",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u14-r7",
+          "text": "Jehn, F. U. (2026). The success and failure of the Montreal Protocol. <em>Existential Crunch</em>. <a href=\"https://existentialcrunch.substack.com/p/the-success-and-failure-of-the-montreal\">https://existentialcrunch.substack.com/p/the-success-and-failure-of-the-montreal</a> (Free access)"
+        },
+        {
+          "id": "u14-r8",
+          "text": "MacAskill, W. (2022). <em>What We Owe the Future</em>. Basic Books. Chapter 4, “Value Lock-in” (pp. 101–138). <a href=\"https://www.basicbooks.com/titles/william-macaskill/what-we-owe-the-future/9781541618626/\">https://www.basicbooks.com/titles/william-macaskill/what-we-owe-the-future/9781541618626/</a> <a href=\"https://fub-hagen.digibib.net/search/katalog/record/(DE-605)99377027628606441\">https://fub-hagen.digibib.net/search/katalog/record/(DE-605)99377027628606441</a> (Access via university library) Free book: <a href=\"https://80000hours.org/what-we-owe-the-future/\">https://80000hours.org/what-we-owe-the-future/</a>"
+        },
+        {
+          "id": "u14-r9",
+          "text": "Posner, R. A. (2004). <em>Catastrophe: Risk and Response</em>. Oxford University Press. Chapter 1 (pp. 21–91) and Chapter 3 (pp. 139–198). <a href=\"https://global.oup.com/academic/product/catastrophe-9780195306477\">https://global.oup.com/academic/product/catastrophe-9780195306477</a> (Access via university library)"
+        },
+        {
+          "id": "u14-r10",
+          "text": "Weil, G. (2024). <em>Tort law as a tool for mitigating catastrophic risk from artificial intelligence</em>. SSRN. <a href=\"https://doi.org/10.2139/ssrn.4694006\">https://doi.org/10.2139/ssrn.4694006</a> (Open access)"
+        }
+      ]
+    },
+    {
+      "theme": "Recommended fiction",
+      "level": 1,
+      "readings": [
+        {
+          "id": "u14-r11",
+          "text": "“Minority Report” (Spielberg, 2002, film). On acting pre-emptively against predicted future harm. Available on streaming services. <a href=\"https://www.imdb.com/title/tt0181689/\">https://www.imdb.com/title/tt0181689/ (Commercial access)</a>"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "u14-q1",
+      "text": "Pick one averted catastrophe (Y2K, the Montreal Protocol or the Cuban Missile Crisis). What legal or quasi-legal conditions enabled coordination?"
+    },
+    {
+      "id": "u14-q2",
+      "text": "Sunstein calls the precautionary principle “paralyzing”; defenders call it the only rational stance when facing deep uncertainty. Where would you draw the line, and what concrete test would you propose?"
+    },
+    {
+      "id": "u14-q3",
+      "text": "Ramseyer’s Fukushima case shows the costs of a disaster falling on people who took no part in the decisions behind it. Pick one disaster and trace who decided on the risk and who bore the harm. What would the law have needed to require for the costs to fall more fairly?"
+    }
+  ]
+}

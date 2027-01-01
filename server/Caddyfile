@@ -1,0 +1,15 @@
+# Caddy accepts the visitors, gets the certificate by itself and passes the requests on.
+# With a certificate of the university: put both files into server/certs/ and use the second line of "tls" below.
+{$SITE_HOST} {
+	encode zstd gzip
+	{$TLS_LINE}
+	request_body {
+		max_size 20MB
+	}
+	reverse_proxy {$APP_HOST:app}:8080 {
+		flush_interval -1
+	}
+	log {
+		output discard
+	}
+}

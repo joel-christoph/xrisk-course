@@ -1,0 +1,141 @@
+{
+  "number": 3,
+  "discipline": "Mathematics",
+  "question": "How can we understand the statistics of tail risks?",
+  "lecturer": "christoph",
+  "introduction": [
+    "Whereas the previous unit introduced risk as a multidisciplinary academic field, this unit and the subsequent two examine ways in which we can assess risks quantitatively, rationally and causally.",
+    "No prior statistics is assumed here. Probability expresses uncertainty about whether an event will occur. Frequentist probability is based on how often an event occurs in repeated cases. Bayesian probability updates an initial estimate as new evidence arrives. Aleatory uncertainty comes from randomness, while epistemic uncertainty comes from limited knowledge.",
+    "The aim is to read a probability claim critically rather than to derive one. The unit introduces theoretical foundations as well as a quantitative toolkit for reasoning about low-probability, high-impact events. We juxtapose <strong>frequentist probability</strong> with <strong>Bayesian reasoning,</strong> which is introduced as the main approach when data is sparse. We open with Stanley Kaplan and B. John Garrick’s well-established definition of risk. This contrasts with Nassim Nicholas Taleb’s argument that standard statistical methods are best suited to phenomena that occur often enough to generate a representative and reliable body of observations, making them potentially misleading when applied to rare extremes. We also introduce the distinction between <strong>aleatory uncertainty</strong> (irreducible randomness) and <strong>epistemic uncertainty</strong> (gaps in our knowledge). In addition to the philosophy introduced in Unit 1 and the scenarios illustrated in Unit 12, this unit also introduces the dichotomy between ‘known unknowns’ and ‘unknown unknowns’.",
+    "The core of the unit deals with the statistics of <strong>fat-tailed</strong> risk. In a fat-tailed distribution, extreme events are rare but so large that they account for most of the total harm. A catastrophe that almost never happens can therefore pose a greater risk than many everyday events. Pasquale Cirillo and Nassim Nicholas Taleb show, on the basis of an analysis of pandemic mortality, why the risk of extreme events follows power law rather than Gaussian distributions, as rare extremes dominate the expected value. Toby Ord, Rafaela Hillerbrand and Anders Sandberg add the methodological problems of probabilistic reasoning about events whose very nature is uncertain. The unit closes on the challenges of calibration and overconfidence, drawing on Philip Tetlock and Dan Gardner, and also examines the difference between a number that looks precise and one that is reliable.",
+    "Finally, the unit illustrates the value of mathematical formulas irrespective of the availability of quantitative data. An intriguing example of addressing deep uncertainty is the Drake equation, which multiplies a chain of uncertain factors to estimate how many communicating civilizations exist in our galaxy.",
+    "The same reasoning underlies the <strong>Fermi paradox</strong>, the apparent discrepancy between the high estimated probability of the existence of extraterrestrial civilizations and the absence of observational evidence for them. Anders Sandberg, Eric Drexler and Toby Ord show how carrying that uncertainty explicitly through the Drake equation can dissolve the apparent paradox. This unit treats the paradox as a problem in reasoning under deep uncertainty; its substantive risk implications are taken up again in Unit 12.",
+    "The tools in this unit assume a reasoner who applies them properly. The next unit examines why humans, including experts, systematically fail to do so."
+  ],
+  "required": [
+    {
+      "id": "u3-r1",
+      "text": "Kaplan, S., &amp; Garrick, B. J. (1981). On the quantitative definition of risk. <em>Risk Analysis</em>, 1(1), 11–27. <a href=\"https://doi.org/10.1111/j.1539-6924.1981.tb01350.x\">https://doi.org/10.1111/j.1539-6924.1981.tb01350.x</a> (Access via university library)"
+    },
+    {
+      "id": "u3-r2",
+      "text": "Taleb, N. N. (2007a). Black Swans and the Domains of Statistics. <em>The American Statistician</em>, 61(3), 198–200. <a href=\"https://doi.org/10.1198/000313007X219996\">https://doi.org/10.1198/000313007X219996</a> (Access via university library)"
+    },
+    {
+      "id": "u3-r3",
+      "text": "Cirillo, P., &amp; Taleb, N. N. (2020). Tail risk of contagious diseases. <em>Nature Physics</em>, 16(6), 606–613. https://doi.org/10.1038/s41567-020-0921-x (Open access preprint: https://arxiv.org/abs/2004.08658)"
+    },
+    {
+      "id": "u3-r4",
+      "text": "Ord, T., Hillerbrand, R., &amp; Sandberg, A. (2010). Probing the Improbable: Methodological Challenges for Risks with Low Probabilities and High Stakes. <em>Journal of Risk Research</em>, 13(2), 191–205. <a href=\"https://doi.org/10.1080/13669870903126267\">https://doi.org/10.1080/13669870903126267</a> (Access via university library)"
+    },
+    {
+      "id": "u3-r5",
+      "text": "Tetlock, P. E., &amp; Gardner, D. (2015). <em>Superforecasting: The Art and Science of Prediction</em>. Crown. Chapter 4 on calibration (pp. 81–104). <a href=\"https://fub-hagen.digibib.net/search/katalog/record/(DE-605)HT018779015\">https://fub-hagen.digibib.net/search/katalog/record/(DE-605)HT018779015</a> (Access via university library)"
+    },
+    {
+      "id": "u3-r6",
+      "text": "Sandberg, A., Drexler, E., &amp; Ord, T. (2018). <em>Dissolving the Fermi Paradox</em>. arXiv:1806.02404. <a href=\"https://arxiv.org/abs/1806.02404\">https://arxiv.org/abs/1806.02404</a> (Open access)"
+    },
+    {
+      "id": "u3-r7",
+      "text": "Beard, S. J., Rowe, T., &amp; Fox, J. (2024). An analysis and evaluation of methods currently used to quantify the likelihood of existential hazards. In S. J. Beard &amp; T. Hobson (Eds.), <em>An Anthology of Global Risk</em> (pp. 221–258). Open Book Publishers. <a href=\"https://repository.lboro.ac.uk/ndownloader/articles/27224871/versions/1\">https://repository.lboro.ac.uk/ndownloader/articles/27224871/versions/1#page=230</a> (Open access)"
+    }
+  ],
+  "further": [
+    {
+      "theme": "Support with the mathematics",
+      "level": 1,
+      "readings": [
+        {
+          "id": "u3-r8",
+          "text": "3Blue1Brown (2019). <em>Bayes theorem, the geometry of changing beliefs</em> (video, 15 minutes 10 seconds). YouTube. https://www.youtube.com/watch?v=HZGCoVF3YvM (Open access)",
+          "media": "video"
+        },
+        {
+          "id": "u3-r9",
+          "text": "McGrayne, S. B. (2011). <em>The Theory That Would Not Die: How Bayes’ Rule Cracked the Enigma Code, Hunted Down Russian Submarines, and Emerged Triumphant from Two Centuries of Controversy</em>. Yale University Press. <a href=\"https://doi.org/10.12987/9780300175097\">https://doi.org/10.12987/9780300175097</a> (Access via university library)"
+        }
+      ]
+    },
+    {
+      "theme": "Going deeper",
+      "level": 1,
+      "readings": [
+        {
+          "id": "u3-r10",
+          "text": "Ćirković, M. M. (2008). Observation selection effects and global catastrophic risks. In N. Bostrom &amp; M. M. Ćirković (Eds.), <em>Global catastrophic risks</em> (pp. 120–145). Oxford University Press. <a href=\"https://doi.org/10.1093/oso/9780198570509.003.0010\">https://doi.org/10.1093/oso/9780198570509.003.0010</a> (Access via university library)"
+        },
+        {
+          "id": "u3-r11",
+          "text": "Hanson, R. (1998). <em>The great filter — Are we almost past it?</em> (Unpublished manuscript). https://mason.gmu.edu/~rhanson/greatfilter.html (Open access)",
+          "kind": "essays"
+        },
+        {
+          "id": "u3-r12",
+          "text": "Kahneman, D. (2011). <em>Thinking, Fast and Slow</em>. Farrar, Straus and Giroux. Part III, “Overconfidence” (pp. 195–260). <a href=\"https://us.macmillan.com/books/9780374533557/thinkingfastandslow\">https://us.macmillan.com/books/9780374533557/thinkingfastandslow</a> (Access via university library)"
+        },
+        {
+          "id": "u3-r13",
+          "text": "Ord, T. (2020). Quantifying the risks. In <em>The precipice: Existential risk and the future of humanity</em> (Ch. 6). Bloomsbury. <a href=\"https://fub-hagen.digibib.net/search/katalog/record/(DE-605)99377026476806441\">https://fub-hagen.digibib.net/search/katalog/record/(DE-605)99377026476806441</a> (Access via university library)"
+        },
+        {
+          "id": "u3-r14",
+          "text": "Rational Animations. (2021). <em>Humanity was born way ahead of its time. The reason is grabby aliens</em> [Video recording]. YouTube. <a href=\"https://www.youtube.com/watch?v=l3whaviTqqg\">https://www.youtube.com/watch?v=l3whaviTqqg</a> (Free access)",
+          "media": "video"
+        },
+        {
+          "id": "u3-r15",
+          "text": "Taleb, N. N. (2019). Probability, risk, and extremes. In D. Needham &amp; J. Weitzdörfer (Eds.), <em>Extremes</em> (pp. 46–66). Cambridge University Press. <a href=\"https://doi.org/10.1017/9781108654722.004\">https://doi.org/10.1017/9781108654722.004</a> (Access via university library)"
+        },
+        {
+          "id": "u3-r16",
+          "text": "The 80,000 Hours Podcast. (2024, September 4). <em>Ezra Karger on what superforecasters and experts think about existential risks</em> (Episode 200) [podcast]. 80,000 Hours. https://80000hours.org/podcast/episodes/ezra-karger-forecasting-existential-risks/ (Free access)",
+          "media": "audio"
+        },
+        {
+          "id": "u3-r17",
+          "text": "Venn, J. (1866). <em>The logic of chance</em>. Macmillan. (Public domain)"
+        }
+      ]
+    },
+    {
+      "theme": "In-depth reading",
+      "level": 1,
+      "readings": [
+        {
+          "id": "u3-r18",
+          "text": "Taleb, N. N. (2007b). <em>The Black Swan: The Impact of the Highly Improbable</em>. Random House. (Access via university library)"
+        }
+      ]
+    },
+    {
+      "theme": "Recommended fiction",
+      "level": 1,
+      "readings": [
+        {
+          "id": "u3-r19",
+          "text": "Stoppard, T. (1967). <em>Rosencrantz and Guildenstern Are Dead</em>. Faber &amp; Faber. The opening coin-tossing scene dramatizes probability and the gambler’s intuition the unit examines. (Access via university library)"
+        },
+        {
+          "id": "u3-r20",
+          "text": "Asimov, I. (1952). <em>Foundation and Empire</em>. Gnome Press. The Mule, a single unforeseen individual, invalidates a predictive model of history. (Access via university library)"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "u3-q1",
+      "text": "Audit one quantitative claim from the Bostrom (2013) or Ord (2020) readings: what assumptions does the number rest on, and where would Cirillo and Taleb’s fat-tail critique apply?"
+    },
+    {
+      "id": "u3-q2",
+      "text": "Some of the literature in the field relies on numbers such as “1-in-6 chance of existential catastrophe this century”. Given what you know about calibration, how much weight can such a number bear?"
+    },
+    {
+      "id": "u3-q3",
+      "text": "Pasquale Cirillo and Nassim Nicholas Taleb argue that fat tails make the historical average a poor guide to future risk. Pick one hazard from a subsequent unit and explain how a fat-tailed view would change how you read its past record."
+    }
+  ]
+}

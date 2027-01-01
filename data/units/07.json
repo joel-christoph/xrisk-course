@@ -1,0 +1,120 @@
+{
+  "number": 7,
+  "discipline": "Engineering",
+  "question": "What shapes infrastructure fragility and resilience?",
+  "lecturer": "jehn",
+  "introduction": [
+    "Food is not the only precondition for modern life: water, electricity, information and transport are also crucial. Their supporting <strong>infrastructures</strong> are the backbone of civilization. Remove them and the systems built on top, including governance, healthcare, and food distribution, fail quickly. Just as with the food system we looked at in Unit 6, modern infrastructure is optimized for efficiency at the cost of resilience: centralized generation, long transmission lines, and interconnected control systems create high reliability and high dependence under normal conditions and catastrophic fragility under abnormal ones.",
+    "This unit examines hazards, vulnerabilities and exposures that threaten infrastructure at scale. For example, <strong>large-scale cyberattacks</strong> can simultaneously disable grid components beyond national borders. <strong>High-altitude electromagnetic pulses</strong> from nuclear detonations can destroy unshielded electronics on a continental scale. <strong>Geomagnetic storms</strong> caused by space weather can induce currents in long transmission lines capable of burning out transformers that potentially take years to replace. The 1989 Quebec blackout and the near-miss Carrington-level event of 2012 illustrate these are not merely theoretical concerns.",
+    "Prolonged, wide-area failures overwhelm emergency systems. For example, <strong>electricity</strong> loss stops communication and fuel supply, but both are needed to restart electricity provision. Finally, the unit examines how resilience can be increased through microgrids, distributed generation, local storage and analogue fallbacks or exposure can be reduced by improved surveillance of solar activity.",
+    "Up till now, events of this scale have been modelled rather than observed, so the next unit turns to the historical record to understand and learn from the past. It also expands the scope from technological to social systems."
+  ],
+  "required": [
+    {
+      "id": "u7-r1",
+      "text": "Petermann, Th., Bradke, H., Lüllmann, A., Poetzsch, M., &amp; Riehm, U. (2011). Zusammenfassung. In <em>Was bei einem Blackout geschieht: Folgen eines langandauernden und großräumigen Stromausfalls</em>. edition sigma. <a href=\"https://publikationen.bibliothek.kit.edu/140085927\">https://publikationen.bibliothek.kit.edu/140085927</a> (Open access); English summary here: <a href=\"https://existentialcrunch.substack.com/p/the-consequences-of-blackouts\">https://existentialcrunch.substack.com/p/the-consequences-of-blackouts</a>",
+      "kind": "documents"
+    },
+    {
+      "id": "u7-r2",
+      "text": "Blouin, S., Herwix, A., Rivers, M., Tieman, R. J., &amp; Denkenberger, D. C. (2024). Assessing the Impact of Catastrophic Electricity Loss on the Food Supply Chain. <em>International Journal of Disaster Risk Science</em>, 15(4), 481–493. <a href=\"https://doi.org/10.1007/s13753-024-00574-6\">https://doi.org/10.1007/s13753-024-00574-6</a> (Open access)"
+    },
+    {
+      "id": "u7-r3",
+      "text": "Kallenborn, Z., &amp; Willis, H. H. (2025). Globally Critical Infrastructure: The Unique Risks and Challenges. <em>Risk Analysis</em>, 45(12), 4804–4817. <a href=\"https://doi.org/10.1111/risa.70147\">https://doi.org/10.1111/risa.70147</a> (Open access)"
+    },
+    {
+      "id": "u7-r4",
+      "text": "Eastwood, J., Biffis, E., Hapgood, M., Green, L., Bisi, M., Bentley, R., Wicks, R., McKinnell, L.-A., Gibbs, M., &amp; Burnett, C. (2017). The Economic Impact of Space Weather: Where Do We Stand? <em>Risk Analysis</em>, 37(2), 206–218. <a href=\"https://doi.org/10.1111/risa.12765\">https://doi.org/10.1111/risa.12765</a> (Open access)"
+    },
+    {
+      "id": "u7-r5",
+      "text": "Jehn, F. U., Rössler, M., Kemp, L., Cassidy, M., Kallenborn, Z., García Martínez, J. B., Mani, L., &amp; Boyd, M. (2026). No Place to Hide? Regional Resilience and Vulnerability to Global Catastrophic Risk. <em>Global Challenges</em>, 10(8), e70146. <a href=\"https://doi.org/10.1002/gch2.70146\">https://doi.org/10.1002/gch2.70146</a> (Open access)"
+    }
+  ],
+  "further": [
+    {
+      "theme": "Resilience",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u7-r6",
+          "text": "Hussain, A., Bui, V.-H., &amp; Kim, H.-M. (2019). Microgrids as a resilience resource and strategies used by microgrids for enhancing resilience. <em>Applied Energy</em>, 240, 56–72. <a href=\"https://doi.org/10.1016/j.apenergy.2019.02.055\">https://doi.org/10.1016/j.apenergy.2019.02.055</a> (Access via university library)"
+        },
+        {
+          "id": "u7-r7",
+          "text": "Johnson, M., Gorospe, G., Landry, J., &amp; Schuster, A. (2016). Review of mitigation technologies for terrestrial power grids against space weather effects. <em>International Journal of Electrical Power &amp; Energy Systems</em>, 82, 382–391. <a href=\"https://doi.org/10.1016/j.ijepes.2016.02.049\">https://doi.org/10.1016/j.ijepes.2016.02.049</a> (Access via university library)"
+        },
+        {
+          "id": "u7-r8",
+          "text": "Lamilla Cuellar, J. E., Palm, R., Denkenberger, D. C., &amp; Jehn, F. U. (2026). Frost depth increase under a nuclear winter scenario projected to sever piped-water access in the Northern Hemisphere. <em>Water Security</em>, 27, 100193. <a href=\"https://doi.org/10.1016/j.wasec.2025.100193\">https://doi.org/10.1016/j.wasec.2025.100193</a> (Open access)"
+        }
+      ]
+    },
+    {
+      "theme": "Infrastructure hazards",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u7-r9",
+          "text": "Cliver, E. W., Schrijver, C. J., Shibata, K., &amp; Usoskin, I. G. (2022). Extreme solar events. <em>Living Reviews in Solar Physics</em>, 19(1), 2. <a href=\"https://doi.org/10.1007/s41116-022-00033-8\">https://doi.org/10.1007/s41116-022-00033-8</a> (Open access)"
+        },
+        {
+          "id": "u7-r10",
+          "text": "Isobe, H., Takahashi, T., Seki, D., &amp; Yamashiki, Y. (2022). Extreme Solar Flare as a Catastrophic Risk. <em>Journal of Disaster Research</em>, 17(2), 230–236. <a href=\"https://doi.org/10.20965/jdr.2022.p0230\">https://doi.org/10.20965/jdr.2022.p0230</a> (Open access)"
+        },
+        {
+          "id": "u7-r11",
+          "text": "Jehn, F. U. (2025). <em>Auroras, space weather and the threat to critical infrastructure</em>. Existential Crunch. <a href=\"https://doi.org/10.59350/g95ww-xym22\">https://doi.org/10.59350/g95ww-xym22</a> (Free access)"
+        },
+        {
+          "id": "u7-r12",
+          "text": "Mani, L., Tzachor, A., &amp; Cole, P. (2021). Global catastrophic risk from lower magnitude volcanic eruptions. <em>Nature Communications</em>, 12(1), 4756. <a href=\"https://doi.org/10.1038/s41467-021-25021-8\">https://doi.org/10.1038/s41467-021-25021-8</a> (Open access)"
+        }
+      ]
+    },
+    {
+      "theme": "In-depth reading",
+      "level": 1,
+      "readings": [
+        {
+          "id": "u7-r13",
+          "text": "Dartnell, L. (2014). <em>The Knowledge: How to Rebuild Our World from Scratch</em>. The Bodley Head. <a href=\"https://fub-hagen.digibib.net/search/katalog/record/(DE-605)HT031490797\">https://fub-hagen.digibib.net/search/katalog/record/(DE-605)HT031490797</a> (Access via university library)"
+        }
+      ]
+    },
+    {
+      "theme": "Recommended fiction",
+      "level": 1,
+      "readings": [
+        {
+          "id": "u7-r14",
+          "text": "Kraftwerk. (1981). <em>Computerwelt</em> [Video recording]. <a href=\"https://www.youtube.com/watch?v=zWSkwvvfmco\">https://www.youtube.com/watch?v=zWSkwvvfmco</a> (Free access)",
+          "media": "video"
+        },
+        {
+          "id": "u7-r15",
+          "text": "Doctorow, C. (2007). <em>When Sysadmins Ruled the Earth</em>. <a href=\"https://craphound.com/overclocked/Cory_Doctorow_-_Overclocked_-_When_Sysadmins_Ruled_the_Earth.html\">https://craphound.com/overclocked/Cory_Doctorow_-_Overclocked_-_When_Sysadmins_Ruled_the_Earth.html</a> (Free access)"
+        },
+        {
+          "id": "u7-r16",
+          "text": "Elsberg, M. (2012). <em>Blackout: Tomorrow will be too late</em>. Blanvalet. (Commercial access)"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "u7-q1",
+      "text": "Roughly 80% of critical infrastructure in Germany is privately owned, across hundreds of firms with no obligation to coordinate in a crisis. Thomas Petermann identified this as a structural barrier to emergency response. Should more infrastructure be nationalized to enable effective coordination during a crisis?"
+    },
+    {
+      "id": "u7-q2",
+      "text": "Estimates of both the likelihood of a severe geomagnetic storm and the damage it could cause vary widely, with substantial uncertainty surrounding both. How should regulators make investment decisions (such as stockpiling transformers, modifying grounding arrangements, and hardening infrastructure) in the face of such uncertainty about both likelihood and consequence?"
+    },
+    {
+      "id": "u7-q3",
+      "text": "Microgrids, distributed generation, and local storage all trade some efficiency for resilience. During peacetime, that slack looks like waste and raises prices. How should a society decide how much resilience to buy, and is the right unit of decision the household, the municipality, the nation, or the continent?"
+    }
+  ]
+}

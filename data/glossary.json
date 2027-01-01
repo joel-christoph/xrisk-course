@@ -1,0 +1,970 @@
+[
+ {
+  "id": "human-extinction",
+  "term": "Human extinction",
+  "also": [
+   "human extinction"
+  ],
+  "units": [
+   1,
+   2,
+   15,
+   16
+  ],
+  "text": "The death of all human beings, so that the species no longer exists."
+ },
+ {
+  "id": "longtermism",
+  "term": "Longtermism",
+  "also": [
+   "longtermist",
+   "longtermism"
+  ],
+  "units": [
+   1
+  ],
+  "in": 1,
+  "words": "Longtermism starts from the idea that"
+ },
+ {
+  "id": "existential-risk",
+  "term": "Existential risk",
+  "also": [
+   "humanity’s long-term potential",
+   "existential risk"
+  ],
+  "units": [
+   1,
+   2
+  ],
+  "in": 2,
+  "words": "Nick Bostrom defines existential risk"
+ },
+ {
+  "id": "global-catastrophic-risk",
+  "term": "Global catastrophic risk",
+  "also": [
+   "global catastrophic risk"
+  ],
+  "units": [
+   2
+  ],
+  "text": "The risk of an event that does great harm to people all over the world. A common threshold is the death of about 10% of the world population. The article by Kemp et al. in Unit 9 uses 25%."
+ },
+ {
+  "id": "probability-impact",
+  "term": "Risk as probability × impact",
+  "also": [
+   "probability × impact"
+  ],
+  "units": [
+   2
+  ],
+  "text": "The chance of an event multiplied by the damage it would do. Engineering and finance often define risk in this way."
+ },
+ {
+  "id": "hazard-exposure-vulnerability",
+  "term": "Risk as hazard × exposure × vulnerability",
+  "also": [
+   "hazard × exposure × vulnerability",
+   "vulnerabilities"
+  ],
+  "units": [
+   2,
+   5,
+   14
+  ],
+  "text": "A hazard is a possible source of harm. Exposure means that people or things are in its way. Vulnerability is how easily they come to harm. The risk grows if any of the three grows."
+ },
+ {
+  "id": "systemic-risk",
+  "term": "Systemic risk",
+  "also": [
+   "systemic risks",
+   "systemic risk"
+  ],
+  "units": [
+   2,
+   5,
+   15
+  ],
+  "in": 5,
+  "words": "Systemic risk is the potential"
+ },
+ {
+  "id": "frequentist-probability",
+  "term": "Frequentist probability",
+  "also": [
+   "frequentist probability"
+  ],
+  "units": [
+   3
+  ],
+  "in": 3,
+  "words": "Frequentist probability is based"
+ },
+ {
+  "id": "bayesian-reasoning",
+  "term": "Bayesian reasoning",
+  "also": [
+   "Bayesian reasoning"
+  ],
+  "units": [
+   3
+  ],
+  "in": 3,
+  "words": "Bayesian probability updates"
+ },
+ {
+  "id": "aleatory-uncertainty",
+  "term": "Aleatory uncertainty",
+  "also": [
+   "aleatory uncertainty"
+  ],
+  "units": [
+   3
+  ],
+  "text": "Uncertainty that comes from chance, such as the next throw of a dice. More knowledge does not remove it."
+ },
+ {
+  "id": "epistemic-uncertainty",
+  "term": "Epistemic uncertainty",
+  "also": [
+   "epistemic uncertainty"
+  ],
+  "units": [
+   3
+  ],
+  "text": "Uncertainty that comes from missing knowledge. More data or better theories can reduce it."
+ },
+ {
+  "id": "fat-tailed",
+  "term": "Fat-tailed distribution",
+  "also": [
+   "fat-tailed"
+  ],
+  "units": [
+   3,
+   15
+  ],
+  "in": 3,
+  "words": "In a fat-tailed distribution"
+ },
+ {
+  "id": "fermi-paradox",
+  "term": "Fermi paradox",
+  "also": [
+   "Fermi paradox"
+  ],
+  "units": [
+   3,
+   12
+  ],
+  "text": "The puzzle that we see no sign of other civilizations, although the universe has so many stars and planets that we would expect them."
+ },
+ {
+  "id": "heuristics-and-biases",
+  "term": "Heuristics and biases",
+  "also": [
+   "heuristics and biases"
+  ],
+  "units": [
+   4
+  ],
+  "text": "Heuristics are mental shortcuts for judging probabilities and values. They often help. They also lead to typical mistakes, called biases."
+ },
+ {
+  "id": "prospect-theory",
+  "term": "Prospect theory",
+  "also": [
+   "prospect theory"
+  ],
+  "units": [
+   4
+  ],
+  "text": "A theory by Daniel Kahneman and Amos Tversky of how people decide under risk. People judge gains and losses from a reference point. A loss weighs more than a gain of the same size."
+ },
+ {
+  "id": "psychic-numbing",
+  "term": "Psychic numbing",
+  "also": [
+   "psychic numbing"
+  ],
+  "units": [
+   4
+  ],
+  "text": "The more people suffer, the less each single life touches us. Our feelings do not grow in step with the number of victims."
+ },
+ {
+  "id": "scope-insensitivity",
+  "term": "Scope insensitivity",
+  "also": [
+   "scope insensitivity"
+  ],
+  "units": [
+   4
+  ],
+  "text": "People react to problems of very different size in nearly the same way, for example to a thousand deaths and to a hundred thousand."
+ },
+ {
+  "id": "groupthink",
+  "term": "Groupthink",
+  "also": [
+   "groupthink"
+  ],
+  "units": [
+   4
+  ],
+  "text": "The tendency of a close group to avoid disagreement. Members keep their doubts to themselves, so the group decides badly. Irving Janis described it."
+ },
+ {
+  "id": "risk-perception",
+  "term": "Risk perception",
+  "also": [
+   "risk perception"
+  ],
+  "units": [
+   4
+  ],
+  "text": "How people judge a danger. Feelings, trust and familiarity count as well as numbers."
+ },
+ {
+  "id": "crisis",
+  "term": "Crisis",
+  "also": [
+   "Crises"
+  ],
+  "units": [
+   5
+  ],
+  "text": "A situation in which a hazard meets exposed and vulnerable people or systems and causes harm."
+ },
+ {
+  "id": "polycrisis",
+  "term": "Polycrisis",
+  "also": [
+   "polycrisis"
+  ],
+  "units": [
+   5
+  ],
+  "in": 5,
+  "words": "A polycrisis can emerge when"
+ },
+ {
+  "id": "tipping-points",
+  "term": "Tipping points",
+  "also": [
+   "tipping points"
+  ],
+  "units": [
+   5,
+   9
+  ],
+  "text": "A threshold in a system. Once it is passed, the change feeds itself and is hard or impossible to stop."
+ },
+ {
+  "id": "anthropocene-traps",
+  "term": "Anthropocene traps",
+  "also": [
+   "Anthropocene traps"
+  ],
+  "units": [
+   5
+  ],
+  "text": "Processes in which societies lock themselves into a harmful path, for example because they fail to coordinate or consume too much."
+ },
+ {
+  "id": "planetary-boundaries",
+  "term": "Planetary boundaries",
+  "also": [
+   "Planetary boundaries"
+  ],
+  "units": [
+   5
+  ],
+  "text": "A framework with nine processes of the Earth system. It gives a limit for each one. Beyond the limit, the risk of abrupt or irreversible change rises."
+ },
+ {
+  "id": "food-system",
+  "term": "Food system",
+  "also": [
+   "food system"
+  ],
+  "units": [
+   6
+  ],
+  "text": "Everything that brings food to people: farming, fishing, processing, trade, transport and shops."
+ },
+ {
+  "id": "global-catastrophic-food-failure",
+  "term": "Global catastrophic food failure",
+  "also": [
+   "global catastrophic food failure"
+  ],
+  "units": [
+   6
+  ],
+  "text": "A loss of more than 10% of the world’s food production, measured in calories, in less than a year."
+ },
+ {
+  "id": "famine",
+  "term": "Famine",
+  "also": [
+   "famine"
+  ],
+  "units": [
+   6
+  ],
+  "text": "A severe lack of food in a region that leads to hunger and to many deaths."
+ },
+ {
+  "id": "resilient-food",
+  "term": "Resilient food",
+  "also": [
+   "resilient food"
+  ],
+  "units": [
+   6
+  ],
+  "text": "Food that people can still produce after a global catastrophe, for example seaweed."
+ },
+ {
+  "id": "infrastructure",
+  "term": "Infrastructure",
+  "also": [
+   "infrastructures"
+  ],
+  "units": [
+   7
+  ],
+  "text": "The technical systems that supply a society with water, electricity, information and transport."
+ },
+ {
+  "id": "cyberattacks",
+  "term": "Large-scale cyberattacks",
+  "also": [
+   "large-scale cyberattacks"
+  ],
+  "units": [
+   7
+  ],
+  "text": "Attacks on computer systems that can switch off essential services, such as the power grid, in several countries at the same time."
+ },
+ {
+  "id": "emp",
+  "term": "High-altitude electromagnetic pulse",
+  "also": [
+   "High-altitude electromagnetic pulses"
+  ],
+  "units": [
+   7
+  ],
+  "text": "A strong electromagnetic wave from a nuclear explosion high above the ground. It can destroy unprotected electronics across a whole continent."
+ },
+ {
+  "id": "geomagnetic-storm",
+  "term": "Geomagnetic storm",
+  "also": [
+   "Geomagnetic storms"
+  ],
+  "units": [
+   7
+  ],
+  "text": "A disturbance of the Earth’s magnetic field by the Sun. It can cause currents in long power lines and destroy transformers."
+ },
+ {
+  "id": "crisis-management",
+  "term": "Crisis management",
+  "also": [
+   "crisis management"
+  ],
+  "units": [
+   8
+  ],
+  "text": "What people and institutions do to end a crisis or to limit its harm."
+ },
+ {
+  "id": "near-miss",
+  "term": "Near miss",
+  "also": [
+   "near misses"
+  ],
+  "units": [
+   8
+  ],
+  "text": "An event that nearly led to a catastrophe, for example a false alarm during the nuclear arms race."
+ },
+ {
+  "id": "collapse-theories",
+  "term": "Collapse theories",
+  "also": [
+   "Collapse theories"
+  ],
+  "units": [
+   8
+  ],
+  "text": "Explanations of why a society loses its institutions, its complexity or a large part of its population."
+ },
+ {
+  "id": "complexity-thesis",
+  "term": "Complexity thesis",
+  "also": [
+   "complexity thesis"
+  ],
+  "units": [
+   8
+  ],
+  "text": "Joseph Tainter’s theory. Societies solve problems by becoming more complex. Each further step brings a smaller benefit, until a simpler society becomes the better option."
+ },
+ {
+  "id": "structural-demographic-theory",
+  "term": "Structural-demographic theory",
+  "also": [
+   "structural-demographic theory"
+  ],
+  "units": [
+   8
+  ],
+  "text": "Jack Goldstone proposed this theory; Peter Turchin developed it further. A society becomes unstable when the living conditions of most people fall, too many members of the elite compete for power and the state runs out of money."
+ },
+ {
+  "id": "limits-to-growth",
+  "term": "Limits to growth",
+  "also": [
+   "limits to growth"
+  ],
+  "units": [
+   8
+  ],
+  "text": "The idea that the economy and the population cannot grow forever on a planet with limited resources. It comes from a report of 1972 that used a computer model of the world."
+ },
+ {
+  "id": "goliaths-curse",
+  "term": "Goliath’s curse",
+  "also": [
+   "Goliath’s curse"
+  ],
+  "units": [
+   8
+  ],
+  "text": "Luke Kemp’s theory. Large states with a strict hierarchy take wealth from most of their people. This makes them fragile, so in the end they break apart."
+ },
+ {
+  "id": "resilience",
+  "term": "Resilience",
+  "also": [
+   "Resilience",
+   "general resilience"
+  ],
+  "units": [
+   2,
+   6,
+   7,
+   8,
+   12,
+   16
+  ],
+  "text": "The ability of people, societies or systems to withstand a shock and to recover from it."
+ },
+ {
+  "id": "holocene",
+  "term": "Holocene",
+  "also": [
+   "Holocene"
+  ],
+  "units": [
+   9
+  ],
+  "text": "The current period of the Earth’s history, since the last ice age. Its stable climate made farming and complex societies possible."
+ },
+ {
+  "id": "global-warming",
+  "term": "Global warming",
+  "also": [
+   "Global warming"
+  ],
+  "units": [
+   9
+  ],
+  "text": "The rise of the average temperature of the Earth. Greenhouse gases from human activity cause it."
+ },
+ {
+  "id": "multi-breadbasket-failure",
+  "term": "Multi-breadbasket failure",
+  "also": [
+   "multi-breadbasket failures"
+  ],
+  "units": [
+   9
+  ],
+  "text": "Bad harvests in the same year in several of the regions that grow most of the world’s grain."
+ },
+ {
+  "id": "nuclear-winter",
+  "term": "Nuclear winter",
+  "also": [
+   "nuclear war, large or supervolcanic eruptions, and near-Earth object impacts",
+   "nuclear winter"
+  ],
+  "units": [
+   6,
+   9
+  ],
+  "text": "The cold and dark time after a nuclear war. Smoke from burning cities rises into the stratosphere and blocks the sunlight. A very large volcanic eruption or the impact of an asteroid can have a similar effect."
+ },
+ {
+  "id": "stratospheric-aerosol-injection",
+  "term": "Stratospheric aerosol injection",
+  "also": [
+   "stratospheric aerosol injection"
+  ],
+  "units": [
+   9
+  ],
+  "text": "A form of solar geoengineering. Small particles high in the atmosphere would reflect sunlight and cool the Earth."
+ },
+ {
+  "id": "termination-shock",
+  "term": "Termination shock",
+  "also": [
+   "termination shock"
+  ],
+  "units": [
+   9
+  ],
+  "text": "The very fast warming that would follow if solar geoengineering stopped suddenly."
+ },
+ {
+  "id": "one-health",
+  "term": "One Health",
+  "also": [
+   "One Health framework"
+  ],
+  "units": [
+   10
+  ],
+  "text": "The idea that the health of people, the health of animals and the health of ecosystems depend on each other. Harm to one of them can lead to pandemics."
+ },
+ {
+  "id": "natural-pandemics",
+  "term": "Natural pandemics",
+  "also": [
+   "natural pandemics"
+  ],
+  "units": [
+   10
+  ],
+  "text": "Worldwide outbreaks of a disease that comes from nature, for example from animals. They come again and again and are partly predictable."
+ },
+ {
+  "id": "engineered-pathogens",
+  "term": "Engineered pathogens",
+  "also": [
+   "engineered pathogens"
+  ],
+  "units": [
+   10
+  ],
+  "text": "Viruses or bacteria that people have changed on purpose. They are rarer than natural ones but could be far more severe."
+ },
+ {
+  "id": "global-catastrophic-biological-risk",
+  "term": "Global catastrophic biological risk",
+  "also": [
+   "global catastrophic biological risk"
+  ],
+  "units": [
+   10
+  ],
+  "text": "A biological event so sudden and so large that governments and companies together can no longer control it. It can start in nature, in a laboratory or on purpose. After Schoch-Spana et al. (2017)."
+ },
+ {
+  "id": "dual-use",
+  "term": "Dual-use dilemma",
+  "also": [
+   "dual-use dilemma"
+  ],
+  "units": [
+   10
+  ],
+  "text": "The same knowledge can help and harm. Research that leads to a vaccine can also help somebody to build a weapon."
+ },
+ {
+  "id": "misalignment",
+  "term": "Misalignment",
+  "also": [
+   "misalignment"
+  ],
+  "units": [
+   11
+  ],
+  "text": "An AI system pursues a goal with skill, but the goal differs from the one that its designers wanted."
+ },
+ {
+  "id": "misuse",
+  "term": "Misuse",
+  "also": [
+   "misuse"
+  ],
+  "units": [
+   11
+  ],
+  "text": "People with harmful or mistaken aims use a capable AI system."
+ },
+ {
+  "id": "structural-failure",
+  "term": "Structural and multi-agent failure",
+  "also": [
+   "structural and multi-agent failure"
+  ],
+  "units": [
+   11
+  ],
+  "text": "Harm that comes from competition between companies, states or AI systems, even if no single system has a wrong goal."
+ },
+ {
+  "id": "intelligence-explosion",
+  "term": "Intelligence explosion",
+  "also": [
+   "intelligence explosion"
+  ],
+  "units": [
+   11
+  ],
+  "text": "Very fast growth in the abilities of AI, because AI systems themselves speed up the research on AI."
+ },
+ {
+  "id": "known-low-probability-scenarios",
+  "term": "Known low-probability scenarios",
+  "also": [
+   "known low-probability scenarios"
+  ],
+  "units": [
+   12
+  ],
+  "text": "Rare events that we can study with proven tools, for example from mathematics, history or economics. For known unknowns, we have only informed guesses."
+ },
+ {
+  "id": "known-unknowns",
+  "term": "Known unknowns",
+  "also": [
+   "“known unknowns”"
+  ],
+  "units": [
+   3,
+   12
+  ],
+  "text": "Things that we know we do not know. We can describe them and make informed guesses."
+ },
+ {
+  "id": "unknown-unknowns",
+  "term": "Unknown unknowns",
+  "also": [
+   "“unknown unknowns”"
+  ],
+  "units": [
+   3,
+   12
+  ],
+  "text": "Things that we have not even thought of. There is little or no basis to judge what they are and how probable they are."
+ },
+ {
+  "id": "grey-goo",
+  "term": "Grey goo",
+  "also": [
+   "uncontrolled replication of nanomachines"
+  ],
+  "units": [
+   12
+  ],
+  "text": "A scenario in which tiny machines copy themselves without limit and use up everything around them."
+ },
+ {
+  "id": "downward-counterfactuals",
+  "term": "Downward counterfactuals",
+  "also": [
+   "downward counterfactuals"
+  ],
+  "units": [
+   12
+  ],
+  "in": 12,
+  "words": "Downward counterfactuals ask how"
+ },
+ {
+  "id": "narrative-exploration",
+  "term": "Narrative exploration",
+  "also": [
+   "narrative exploration"
+  ],
+  "units": [
+   12
+  ],
+  "text": "A method that explores possible futures with stories. In ParEvo, groups write such stories together."
+ },
+ {
+  "id": "horizon-scanning",
+  "term": "Horizon scanning",
+  "also": [
+   "horizon scanning"
+  ],
+  "units": [
+   12
+  ],
+  "in": 12,
+  "words": "Horizon scanning searches for"
+ },
+ {
+  "id": "prediction-markets",
+  "term": "Prediction markets",
+  "also": [
+   "prediction markets"
+  ],
+  "units": [
+   12
+  ],
+  "text": "Markets in which people buy and sell shares in the outcome of a future event. The price shows how likely the group finds it."
+ },
+ {
+  "id": "superforecasting",
+  "term": "Superforecasting",
+  "also": [
+   "superforecasting"
+  ],
+  "units": [
+   3,
+   12
+  ],
+  "text": "Forecasting by people who have predicted world events with unusual accuracy again and again. Philip Tetlock calls them superforecasters."
+ },
+ {
+  "id": "xpt",
+  "term": "Existential Risk Persuasion Tournament",
+  "also": [
+   "the Existential Risk Persuasion Tournament"
+  ],
+  "units": [
+   12
+  ],
+  "text": "A forecasting tournament of 2022. Experts and superforecasters estimated risks to humanity, then tried to convince each other."
+ },
+ {
+  "id": "precautionary-principle",
+  "term": "Precautionary principle",
+  "also": [
+   "precautionary principle",
+   "precautionary approach"
+  ],
+  "units": [
+   12,
+   14
+  ],
+  "text": "If something may cause serious harm, society should protect itself before there is full proof."
+ },
+ {
+  "id": "preparedness-paradox",
+  "term": "Preparedness paradox",
+  "also": [
+   "preparedness paradox"
+  ],
+  "units": [
+   13
+  ],
+  "in": 13,
+  "words": "The preparedness paradox removes"
+ },
+ {
+  "id": "regulatory-capture",
+  "term": "Regulatory capture",
+  "also": [
+   "Regulatory capture"
+  ],
+  "units": [
+   13,
+   14
+  ],
+  "text": "A regulator serves the companies that it should control, for example because it depends on their knowledge or exchanges staff with them."
+ },
+ {
+  "id": "collective-action-problem",
+  "term": "Collective action problem",
+  "also": [
+   "collective action problems"
+  ],
+  "units": [
+   13
+  ],
+  "text": "Everyone would gain if all acted together. Each one alone has a reason to wait for the others."
+ },
+ {
+  "id": "securitization",
+  "term": "Securitization",
+  "also": [
+   "Securitization"
+  ],
+  "units": [
+   13
+  ],
+  "text": "Politicians present a topic as a threat to national security. The topic then leaves the normal political debate."
+ },
+ {
+  "id": "democratic-backsliding",
+  "term": "Democratic backsliding",
+  "also": [
+   "Democratic backsliding"
+  ],
+  "units": [
+   13
+  ],
+  "text": "The slow weakening of elections, courts, free media and other parts of a democracy."
+ },
+ {
+  "id": "maim",
+  "term": "Mutual Assured AI Malfunction",
+  "also": [
+   "Mutual Assured AI Malfunction"
+  ],
+  "units": [
+   13
+  ],
+  "text": "A proposal by Hendrycks, Schmidt and Wang. States do not try to dominate AI alone, because their rivals would sabotage such a project."
+ },
+ {
+  "id": "existential-vulnerabilities",
+  "term": "Existential vulnerabilities and exposures",
+  "also": [
+   "existential vulnerabilities and exposures"
+  ],
+  "units": [
+   14
+  ],
+  "text": "Weak points of societies and their legal systems that turn a hazard into a catastrophe. The term comes from Hin-Yan Liu, Kristian Cedervall Lauta and Matthijs Maas."
+ },
+ {
+  "id": "disaster-law",
+  "term": "Disaster law",
+  "also": [
+   "disaster law"
+  ],
+  "units": [
+   14
+  ],
+  "text": "The part of the law that deals with disasters before, during and after they happen."
+ },
+ {
+  "id": "cost-benefit-analysis",
+  "term": "Cost-benefit analysis",
+  "also": [
+   "Cost-benefit analysis"
+  ],
+  "units": [
+   15
+  ],
+  "text": "A method that expresses all costs and benefits of a decision in money, then compares the two sums."
+ },
+ {
+  "id": "externality-pricing",
+  "term": "Externality pricing",
+  "also": [
+   "Externality pricing"
+  ],
+  "units": [
+   15
+  ],
+  "text": "Whoever harms others pays for the harm, for example through a tax on emissions."
+ },
+ {
+  "id": "discounting",
+  "term": "Discounting",
+  "also": [
+   "Discounting"
+  ],
+  "units": [
+   14,
+   15
+  ],
+  "in": 15,
+  "words": "Discounting converts future costs"
+ },
+ {
+  "id": "biodiversity-loss",
+  "term": "Biodiversity loss",
+  "also": [
+   "Biodiversity loss"
+  ],
+  "units": [
+   10,
+   15
+  ],
+  "text": "The decline in the variety of life. It includes species, the differences within a species and whole ecosystems."
+ },
+ {
+  "id": "market-failure",
+  "term": "Market failure",
+  "also": [
+   "market failures"
+  ],
+  "units": [
+   15
+  ],
+  "text": "Each person or company makes a reasonable decision, but the common result is one that no one would choose. One example is too little money for prevention."
+ },
+ {
+  "id": "sustainability",
+  "term": "Sustainability",
+  "also": [
+   "Sustainability"
+  ],
+  "units": [
+   15
+  ],
+  "in": 15,
+  "words": "Partha Dasgupta posits that"
+ },
+ {
+  "id": "competitive-dynamics",
+  "term": "Competitive dynamics",
+  "also": [
+   "competitive dynamics"
+  ],
+  "units": [
+   11,
+   15
+  ],
+  "text": "Pressure between companies or states to act faster or cheaper than the others, even if this raises the risk for all."
+ },
+ {
+  "id": "social-capital",
+  "term": "Social capital",
+  "also": [
+   "social capital"
+  ],
+  "units": [
+   16
+  ],
+  "text": "The value of ties between people: trust, contacts and the habit of helping each other."
+ },
+ {
+  "id": "social-resilience",
+  "term": "Social resilience",
+  "also": [
+   "social resilience"
+  ],
+  "units": [
+   16
+  ],
+  "text": "The ability of a community to recover because people know, trust and help each other."
+ },
+ {
+  "id": "sts",
+  "term": "Science and technology studies",
+  "also": [
+   "science and technology studies"
+  ],
+  "units": [
+   16
+  ],
+  "text": "A field that studies how society influences science and technology and how both change society."
+ }
+]

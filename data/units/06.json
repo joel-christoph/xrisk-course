@@ -1,0 +1,136 @@
+{
+  "number": 6,
+  "discipline": "Food Systems Science",
+  "question": "What shapes food system fragility and resilience?",
+  "lecturer": "jehn",
+  "introduction": [
+    "Every society depends on food. Without it, governance collapses, supply chains dissolve and social order can break down within days to weeks. This makes it the prime example of how entangled, complex systems, as introduced in Unit 5, can quickly unravel.",
+    "Jennifer Clapp argues that the modern food system operates on an assumption of stability. Just-in-time logistics, globalized commodity markets, and nitrogen-intensive monocultures have made the system extraordinarily productive but correspondingly fragile. Nuclear winter, discussed in Unit 9, is just one of many scenarios examined in this course that could have profound impacts on the <strong>food system</strong>, but nearly all of the scenarios considered across the other units can have negative impacts.",
+    "Noah Wescombe and others have framed these vulnerabilities in terms of <strong>global catastrophic food failure</strong>, which is defined as a loss of more than 10% of total global food production by calories in less than a year. Events of this magnitude are very rare, the most recent examples being the Second World War and the Year Without a Summer (1816). Such a failure could trigger <strong>famine</strong> dynamics that outpace any conventional humanitarian response. The risk is amplified by concentration: a handful of crops supply the majority of human calories, a handful of nations dominate export markets, and critical chokepoints carry disproportionate shares of global logistics. When any part of this supply chain fails, cascading shortages can spread faster than markets or governments can adapt and, in extreme cases, cause a global catastrophe, though such a disruption would probably not constitute an existential risk on its own. On top of the immediate impacts of famine, subsequently societies are destabilized and more prone to conflict and generally less resilient.",
+    "As a counter to this, there is a growing body of literature identifying <strong>resilient food</strong> options (e.g. seaweed) that offer possibilities to maintain food production even in extreme scenarios, as well as approaches that make food production and logistics more resilient in general. Additional measures such as public or private food stockpiling or reducing food waste can provide a buffer that allows more time for ramping up resilient food production, but can only delay, not overcome, a global catastrophic failure."
+  ],
+  "required": [
+    {
+      "id": "u6-r1",
+      "text": "Clapp, J. (2023). Concentration and crises: Exploring the deep roots of vulnerability in the global industrial food system. <em>The Journal of Peasant Studies</em>, 50(1), 1–25. <a href=\"https://doi.org/10.1080/03066150.2022.2129013\">https://doi.org/10.1080/03066150.2022.2129013</a> (Open access)"
+    },
+    {
+      "id": "u6-r2",
+      "text": "Wescombe, N. J., Martínez, J. G., Jehn, F. U., Wunderling, N., Tzachor, A., Sandström, V., Cassidy, M., Ainsworth, R., &amp; Denkenberger, D. (2025). It’s time to consider global catastrophic food failures. <em>Global Food Security</em>, 46, 100880. <a href=\"https://doi.org/10.1016/j.gfs.2025.100880\">https://doi.org/10.1016/j.gfs.2025.100880</a> (Access via university library)"
+    },
+    {
+      "id": "u6-r3",
+      "text": "Xia, L., Robock, A., Scherrer, K., Harrison, C. S., Bodirsky, B. L., Weindl, I., Jägermeyr, J., Bardeen, C. G., Toon, O. B., &amp; Heneghan, R. (2022). Global food insecurity and famine from reduced crop, marine fishery and livestock production due to climate disruption from nuclear war soot injection. <em>Nature Food</em>, 3(8), 586–596. <a href=\"https://doi.org/10.1038/s43016-022-00573-0\">https://doi.org/10.1038/s43016-022-00573-0</a> (Open access)"
+    },
+    {
+      "id": "u6-r4",
+      "text": "Jehn, F. U., Gajewski, Ł. G., Hedlund, J., Arnscheidt, C. W., Xia, L., Wunderling, N., &amp; Denkenberger, D. (2025). Food trade disruption after global catastrophes. <em>Earth System Dynamics</em>, 16(5), 1585–1603. <a href=\"https://doi.org/10.5194/esd-16-1585-2025\">https://doi.org/10.5194/esd-16-1585-2025</a> (Open access)"
+    },
+    {
+      "id": "u6-r5",
+      "text": "García Martínez, J. B., Behr, J., Pearce, J., &amp; Denkenberger, D. (2025). Resilient foods for preventing global famine: A review of food supply interventions for global catastrophic food shocks including nuclear winter and infrastructure collapse. <em>Critical Reviews in Food Science and Nutrition</em>, 65(28), 6068–6094. <a href=\"https://doi.org/10.1080/10408398.2024.2431207\">https://doi.org/10.1080/10408398.2024.2431207</a> (Open access)"
+    }
+  ],
+  "further": [
+    {
+      "theme": "Food system",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u6-r6",
+          "text": "Alexander, P., Brown, C., Arneth, A., Finnigan, J., Moran, D., &amp; Rounsevell, M. D. A. (2017). Losses, inefficiencies and waste in the global food system. <em>Agricultural Systems</em>, 153, 190–200. <a href=\"https://doi.org/10.1016/j.agsy.2017.01.014\">https://doi.org/10.1016/j.agsy.2017.01.014</a> (Open access)"
+        },
+        {
+          "id": "u6-r7",
+          "text": "Charalampopoulos, I., &amp; Droulia, F. (2021). The Agro-Meteorological Caused Famines as an Evolutionary Factor in the Formation of Civilisation and History: Representative Cases in Europe. <em>Climate</em>, 9(1). <a href=\"https://doi.org/10.3390/cli9010005\">https://doi.org/10.3390/cli9010005</a> (Open access)"
+        },
+        {
+          "id": "u6-r8",
+          "text": "D’Odorico, P., Carr, J. A., Laio, F., Ridolfi, L., &amp; Vandoni, S. (2014). Feeding humanity through global food trade. <em>Earth’s Future</em>, 2(9), 458–469. <a href=\"https://doi.org/10.1002/2014EF000250\">https://doi.org/10.1002/2014EF000250</a> (Open access)"
+        },
+        {
+          "id": "u6-r9",
+          "text": "Jehn, F. U. (2023). Famine’s Role in Societal Collapse. <em>Existential Crunch</em>. <a href=\"https://doi.org/10.59350/w5p0a-8b496\">https://doi.org/10.59350/w5p0a-8b496</a> (Free access)"
+        },
+        {
+          "id": "u6-r10",
+          "text": "Jehn, F. U., Mulhall, J., Blouin, S., Gajewski, Ł. G., &amp; Wunderling, N. (2026). The largest crop production shocks: Magnitude, causes and frequency. <em>Earth System Dynamics</em>, 17(1), 151–166. <a href=\"https://doi.org/10.5194/esd-17-151-2026\">https://doi.org/10.5194/esd-17-151-2026</a> (Open access)"
+        },
+        {
+          "id": "u6-r11",
+          "text": "Moersdorf, J., Rivers, M., Denkenberger, D., Breuer, L., &amp; Jehn, F. U. (2024). The Fragile State of Industrial Agriculture: Estimating Crop Yield Reductions in a Global Catastrophic Infrastructure Loss Scenario. <em>Global Challenges</em>, 8(1), 2300206. <a href=\"https://doi.org/10.1002/gch2.202300206\">https://doi.org/10.1002/gch2.202300206</a> (Open access)"
+        },
+        {
+          "id": "u6-r12",
+          "text": "Puma, M. J., Bose, S., Chon, S. Y., &amp; Cook, B. I. (2015). Assessing the evolving fragility of the global food system. <em>Environmental Research Letters</em>, 10(2), 024007. <a href=\"https://doi.org/10.1088/1748-9326/10/2/024007\">https://doi.org/10.1088/1748-9326/10/2/024007</a> (Open access)"
+        },
+        {
+          "id": "u6-r13",
+          "text": "Wellesley, L., Preston, F., Lehne, J., &amp; Bailey, R. (2017). Chokepoints in global food trade: Assessing the risk. <em>Research in Transportation Business &amp; Management</em>, 25, 15–28. <a href=\"https://doi.org/10.1016/j.rtbm.2017.07.007\">https://doi.org/10.1016/j.rtbm.2017.07.007</a> (Open access)"
+        }
+      ]
+    },
+    {
+      "theme": "Resilient foods",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u6-r14",
+          "text": "Jehn, F. U., Dingal, F. J., Mill, A., Harrison, C., Ilin, E., Roleda, M. Y., James, S. C., &amp; Denkenberger, D. (2024). Seaweed as a Resilient Food Solution After a Nuclear War. <em>Earth’s Future</em>, 12(1), e2023EF003710. <a href=\"https://doi.org/10.1029/2023EF003710\">https://doi.org/10.1029/2023EF003710</a> (Open access)"
+        },
+        {
+          "id": "u6-r15",
+          "text": "Rivers, M., Hinge, M., Rassool, K., Blouin, S., Jehn, F. U., Martínez, J. B. G., Grilo, V. A., Jaeck, V., Tieman, R. J., Mulhall, J., Butt, T. E., &amp; Denkenberger, D. C. (2024). Food system adaptation and maintaining trade could mitigate global famine in abrupt sunlight reduction scenarios. <em>Global Food Security</em>, 43, 100807. <a href=\"https://doi.org/10.1016/j.gfs.2024.100807\">https://doi.org/10.1016/j.gfs.2024.100807</a> (Access via university library)"
+        },
+        {
+          "id": "u6-r16",
+          "text": "Denkenberger, D. (Guest Expert), Wiblin, R., &amp; Harris, K. (Hosts). (2018). <em>We could feed all eight billion people through a nuclear winter. David Denkenberger is working to make it practical</em> (No. 50) [Broadcast]. 80,000 Hours. <a href=\"https://80000hours.org/podcast/episodes/david-denkenberger-allfed-and-feeding-everyone-no-matter-what/\">https://80000hours.org/podcast/episodes/david-denkenberger-allfed-and-feeding-everyone-no-matter-what/</a> (Free access)",
+          "media": "audio"
+        }
+      ]
+    },
+    {
+      "theme": "In-depth reading",
+      "level": 1,
+      "readings": [
+        {
+          "id": "u6-r17",
+          "text": "Ó Gráda, C. (2009). <em>Famine: A short history</em>. Princeton University Press. <a href=\"https://doi.org/10.2307/j.ctv1jk0jpr\">https://doi.org/10.2307/j.ctv1jk0jpr</a> (Access via university library)"
+        },
+        {
+          "id": "u6-r18",
+          "text": "Denkenberger, D., &amp; Pearce, J. (2014). <em>Feeding Everyone No Matter What: Managing Food Security After Global Catastrophe</em>. (Access via university library)"
+        }
+      ]
+    },
+    {
+      "theme": "Recommended fiction",
+      "level": 1,
+      "readings": [
+        {
+          "id": "u6-r19",
+          "text": "UB40. (1980). <em>Food For Thought</em> [Video recording]. <a href=\"https://www.youtube.com/watch?v=mOBZ6ygWk7I\">https://www.youtube.com/watch?v=mOBZ6ygWk7I</a> (Free access)",
+          "media": "video"
+        },
+        {
+          "id": "u6-r20",
+          "text": "Christopher, J. (1956). <em>The Death of Grass</em>. (Commercial access)"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "u6-q1",
+      "text": "The food system is frequently described as “robust yet fragile”: the very efficiency that feeds eight billion people cheaply is also what would propagate a major shock. Is this an unavoidable trade-off, or could we have a food system that is both highly productive and shock-resilient?"
+    },
+    {
+      "id": "u6-q2",
+      "text": "Where should money be invested in preparation for potential scarcity situations: building up capacities for resilient foods, increasing the size of grain reserves, or strengthening the institutions that distribute food in a crisis?"
+    },
+    {
+      "id": "u6-q3",
+      "text": "Is there a danger that emphasizing solutions breeds complacency about prevention (arms control, emissions cuts), in the same way that geoengineering can become a “moral hazard”? How should this unit communicate that “famine is survivable with preparation” without implying “so the catastrophe matters less”?"
+    }
+  ]
+}

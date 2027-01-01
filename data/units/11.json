@@ -1,0 +1,156 @@
+{
+  "number": 11,
+  "discipline": "Computer Science",
+  "question": "Advanced AI and autonomous systems as causes, interpreters and accelerators of risk",
+  "lecturer": "christoph",
+  "introduction": [
+    "The unit begins with an overview of advanced AI: its definition, core concepts and recent developments. The opening chapters of the International AI Safety Report (Bengio et al., 2026) serve as the primer here, introducing in accessible terms what modern AI systems are, how they are built, and how their capabilities have been changing. Importantly, AI is not merely a passive tool: it can actively reduce or amplify risks, for instance, by developing new pathogens or cures for them. Consequently, AI appears in this course as a source of risk, an interpreter of other risks, a solution to them, and an accelerator of them.",
+    "The unit uses three risk pathways, drawing on the classification proposed by Dan Hendrycks, Mantas Mazeika and Thomas Woodside. The first, <strong>misalignment</strong>, concerns systems that competently pursue objectives that diverge from human intent; that is, the system is capable enough to achieve what it aims at, but what it aims at is not what its designers intended. This is grounded in Dario Amodei and colleagues’ work on concrete safety problems and Joseph Carlsmith’s work on power-seeking. The second, <strong>misuse</strong>, concerns capable systems in the hands of malicious or misguided actors. Rebecca Crootof’s discussion of lethal autonomous weapons is a relevant case study. The third, <strong>structural and multi-agent failure</strong>, concerns harms that emerge from competition even when no single system is misaligned. The required readings concentrate on the first pathway. For the second and third, see Crootof and Kulveit et al. in the further reading.",
+    "Yoshua Bengio and colleagues (2024) frame the overarching case for treating these as extreme risks amid rapid progress, while William MacAskill and Fin Moorhouse examine what an <strong>intelligence explosion</strong> would demand of our institutions and Daniel Kokotajlo and colleagues set out a concrete scenario forecast of how AI development could unfold. Whereas the above articles provide an overview of the problems arising from advanced AI, the International AI Safety Report led by Bengio also gives students an authoritative survey of the institutional response, including the role of AI Safety Institutes and emerging regulation. Two questions underlie both the problems and the responses. Transparency concerns what we can and cannot observe about frontier models, whereas information hazards concern what cannot safely be published about them. The remaining articles take up each of these cases.",
+    "Advanced AI shows the limits of our methods for assessing risk. The next unit confronts that problem directly, asking how to reason about hazards that are speculative, unprecedented or entirely unknown."
+  ],
+  "required": [
+    {
+      "id": "u11-r1",
+      "text": "Bengio, Y., Hinton, G., Yao, A., Song, D., et al. (2024). Managing Extreme AI Risks amid Rapid Progress. <em>Science</em>, 384(6698), 842–845. <a href=\"https://doi.org/10.1126/science.adn0117\">https://doi.org/10.1126/science.adn0117</a> (Open access)"
+    },
+    {
+      "id": "u11-r2",
+      "text": "Bengio, Y., et al. (2026). <em>International AI Safety Report 2026</em> (DSIT 2026/001). Key developments, Executive summary, Introduction, Chapter 1 (pp. 10–43). <a href=\"https://internationalaisafetyreport.org\">https://internationalaisafetyreport.org</a>. PDF: <a href=\"https://internationalaisafetyreport.org/sites/default/files/2026-02/international-ai-safety-report-2026_1.pdf\">https://internationalaisafetyreport.org/sites/default/files/2026-02/international-ai-safety-report-2026_1.pdf</a> (Open access)",
+      "kind": "documents"
+    },
+    {
+      "id": "u11-r3",
+      "text": "MacAskill, W., &amp; Moorhouse, F. (2025). <em>Preparing for the Intelligence Explosion</em>. <a href=\"https://www.forethought.org/research/preparing-for-the-intelligence-explosion\">https://www.forethought.org/research/preparing-for-the-intelligence-explosion</a> (Open access)"
+    },
+    {
+      "id": "u11-r4",
+      "text": "Kokotajlo, D., Alexander, S., Larsen, T., Lifland, E., &amp; Dean, R. (2025). <em>AI 2027: A scenario forecast of AI development</em>. <a href=\"https://ai-2027.com/\">https://ai-2027.com/</a> (Open access)",
+      "kind": "documents"
+    },
+    {
+      "id": "u11-r5",
+      "text": "Hendrycks, D., Mazeika, M., &amp; Woodside, T. (2023). <em>An Overview of Catastrophic AI Risks</em>. arXiv:2306.12001. <a href=\"https://arxiv.org/abs/2306.12001\">https://arxiv.org/abs/2306.12001</a> (Open access)"
+    }
+  ],
+  "further": [
+    {
+      "theme": "",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u11-r6",
+          "text": "Ord, T. (2020). Unaligned artificial intelligence. In <em>The precipice: Existential risk and the future of humanity</em> (Ch. 5). Bloomsbury. <a href=\"https://fub-hagen.digibib.net/search/katalog/record/(DE-605)99377026476806441\">https://fub-hagen.digibib.net/search/katalog/record/(DE-605)99377026476806441</a> (Access via university library)"
+        },
+        {
+          "id": "u11-r7",
+          "text": "The 80,000 Hours Team. (2025). <em>11 essential readings on AI safety, risk, and alignment</em>. 80,000 Hours. <a href=\"https://80000hours.org/articles/11-essential-resources-ai-risk/\">https://80000hours.org/articles/11-essential-resources-ai-risk/</a> (Open access)",
+          "kind": "essays"
+        },
+        {
+          "id": "u11-r8",
+          "text": "Juijn, D., van Baarsen, S., Dada, J., et al. (2026). <em>Europe 2031: What getting AI wrong means for us</em>. https://europe2031.ai/ Summary: https://europe2031.ai/summary Audio version: <a href=\"https://open.spotify.com/show/033rrGB8hyzLmWtNAEvOJU\">https://open.spotify.com/show/033rrGB8hyzLmWtNAEvOJU</a> (Open access)",
+          "media": "audio",
+          "kind": "documents"
+        },
+        {
+          "id": "u11-r9",
+          "text": "Amodei, D., Olah, C., Steinhardt, J., Christiano, P., Schulman, J., &amp; Mané, D. (2016). <em>Concrete Problems in AI Safety</em>. arXiv:1606.06565. <a href=\"https://arxiv.org/abs/1606.06565\">https://arxiv.org/abs/1606.06565</a> (Open access)"
+        },
+        {
+          "id": "u11-r10",
+          "text": "Crootof, R. (2015). The Killer Robots Are Here: Legal and Policy Implications. <em>Cardozo Law Review</em>, 36, 1837–1915. <a href=\"https://ssrn.com/abstract=2534567\">https://ssrn.com/abstract=2534567</a> (Open access)"
+        },
+        {
+          "id": "u11-r11",
+          "text": "Aschenbrenner, L. (2024). <em>Situational Awareness: The Decade Ahead</em>. <a href=\"https://situational-awareness.ai/\">https://situational-awareness.ai/</a> (Open access)",
+          "kind": "essays"
+        },
+        {
+          "id": "u11-r12",
+          "text": "Bregman, R. (2026, June 7). <em>Why Smart People Keep Getting AI Wrong</em> [Video]. YouTube. <a href=\"https://www.youtube.com/watch?v=KpTZbq-eV38\">https://www.youtube.com/watch?v=KpTZbq-eV38</a> (Open access)",
+          "media": "video"
+        },
+        {
+          "id": "u11-r13",
+          "text": "The Rest Is Politics: Leading (2026). <em>Is It Already Too Late To Control AI? | Jack Clark, Co-Founder of Anthropic</em> (podcast episode). 1 hour 3 minutes. YouTube. <a href=\"https://www.youtube.com/watch?v=CHcMkIq2yXM\">https://www.youtube.com/watch?v=CHcMkIq2yXM</a> (Open access)",
+          "media": "audio"
+        },
+        {
+          "id": "u11-r14",
+          "text": "Carlsmith, J. (2022). <em>Is Power-Seeking AI an Existential Risk?</em> arXiv:2206.13353. <a href=\"https://arxiv.org/abs/2206.13353\">https://arxiv.org/abs/2206.13353</a> (Open access)"
+        },
+        {
+          "id": "u11-r15",
+          "text": "Bommasani, R., et al. (2023). <em>The Foundation Model Transparency Index</em>. arXiv:2310.12941. <a href=\"https://arxiv.org/abs/2310.12941\">https://arxiv.org/abs/2310.12941</a> (Open access)"
+        },
+        {
+          "id": "u11-r16",
+          "text": "Christian, B. (2020). <em>The Alignment Problem: Machine Learning and Human Values</em>. W. W. Norton. <a href=\"https://wwnorton.com/books/the-alignment-problem\">https://wwnorton.com/books/the-alignment-problem</a> (Access via university library)"
+        },
+        {
+          "id": "u11-r17",
+          "text": "Hammond, L., et al. (2025). <em>Multi-agent risks from advanced AI</em>. arXiv:2502.14143. <a href=\"https://arxiv.org/pdf/2502.14143\">https://arxiv.org/pdf/2502.14143</a> (Open access)"
+        },
+        {
+          "id": "u11-r18",
+          "text": "Kulveit, J., et al. (2025). <em>Gradual disempowerment: Systemic existential risks from incremental AI development</em>. arXiv:2501.16946. <a href=\"https://arxiv.org/pdf/2501.16946\">https://arxiv.org/pdf/2501.16946</a> (Open access)"
+        },
+        {
+          "id": "u11-r19",
+          "text": "Ouyang, L., et al. (2022). Training language models to follow instructions with human feedback. <em>Advances in Neural Information Processing Systems</em>, 35, 27730–27744. <a href=\"https://proceedings.neurips.cc/paper_files/paper/2022/file/b1efde53be364a73914f58805a001731-Paper-Conference.pdf\">https://proceedings.neurips.cc/paper_files/paper/2022/file/b1efde53be364a73914f58805a001731-Paper-Conference.pdf</a> (Open access)"
+        },
+        {
+          "id": "u11-r20",
+          "text": "Russell, S. (2019). <em>Human Compatible: Artificial Intelligence and the Problem of Control</em>. Viking. Chapters 1–2. <a href=\"https://www.penguinrandomhouse.com/books/566677/human-compatible-by-stuart-russell/\">https://www.penguinrandomhouse.com/books/566677/human-compatible-by-stuart-russell/</a> (Access via university library)"
+        },
+        {
+          "id": "u11-r21",
+          "text": "Weidinger, L., et al. (2021). <em>Ethical and Social Risks of Harm from Language Models</em>. arXiv:2112.04359. <a href=\"https://arxiv.org/abs/2112.04359\">https://arxiv.org/abs/2112.04359</a> (Open access)"
+        },
+        {
+          "id": "u11-r22",
+          "text": "Dwarkesh Podcast (Host). (2025, November 25). <em>Ilya Sutskever on superintelligence and the limits of scaling</em> [Broadcast]. https://www.dwarkesh.com/ (Free access)",
+          "media": "audio"
+        },
+        {
+          "id": "u11-r23",
+          "text": "Dwarkesh Podcast (Host). (2025, September 26). <em>Richard Sutton on why reinforcement learning beats LLMs</em> [Broadcast]. https://www.dwarkesh.com/ (Free access)"
+        },
+        {
+          "id": "u11-r24",
+          "text": "Yudkowsky, E. (2008). Artificial intelligence as a positive and negative factor in global risk. In N. Bostrom &amp; M. M. Ćirković (Eds.), <em>Global catastrophic risks</em> (pp. 308–345). Oxford University Press. <a href=\"https://doi.org/10.1093/oso/9780198570509.003.0021\">https://doi.org/10.1093/oso/9780198570509.003.0021</a> (Access via university library)"
+        },
+        {
+          "id": "u11-r25",
+          "text": "Yudkowsky, E., &amp; Soares, N. (2025). <em>If anyone builds it, everyone dies: the case against superintelligent AI</em>. Random House. (Access via university library)"
+        }
+      ]
+    },
+    {
+      "theme": "Recommended fiction",
+      "level": 1,
+      "readings": [
+        {
+          "id": "u11-r26",
+          "text": "“2001: A Space Odyssey” (Kubrick, 1968, film). Available on streaming services. (Commercial access)",
+          "media": "video"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "u11-q1",
+      "text": "Concerning Bengio et al., MacAskill and Moorhouse, and Kokotajlo et al., what is the strongest argument for treating advanced AI as a catastrophic risk rather than merely a major technological disruption? Where does that argument depend most on contested assumptions about timelines, take-off speed, model capabilities and institutional response capacity?"
+    },
+    {
+      "id": "u11-q2",
+      "text": "The required texts imply different theories of action: institutional risk assessment, intelligence explosion preparedness, scenario forecasting and risk taxonomy. Which approach gives governments the best guidance for the next two years, and what would it miss if its core assumptions turned out to be wrong?"
+    },
+    {
+      "id": "u11-q3",
+      "text": "This unit frames advanced AI as a cause of risk, a tool for recognizing and interpreting risk, and an accelerator of existing risks. Choose one major non-AI risk and explain how advanced AI could change its probability, detectability, governance difficulty and society’s capacity to respond. In the case you have chosen, does AI primarily add to this risk, make it more visible, or amplify the risk that was already present?"
+    }
+  ]
+}

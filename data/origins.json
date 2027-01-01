@@ -1,0 +1,5519 @@
+{
+ "checked": "2026-12-31",
+ "source": "https://openalex.org/",
+ "readings": 313,
+ "works": 125,
+ "institutions": [
+  {
+   "id": "i241749",
+   "name": "University of Cambridge",
+   "url": "https://www.cam.ac.uk",
+   "city": "Cambridge",
+   "country": "GB",
+   "lat": 52.2,
+   "lon": 0.12,
+   "units": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    15
+   ],
+   "readings": [
+    "u2-r3",
+    "u2-r5",
+    "u2-r11",
+    "u2-r14",
+    "u4-r8",
+    "u5-r4",
+    "u6-r2",
+    "u6-r4",
+    "u7-r5",
+    "u7-r12",
+    "u8-r5",
+    "u8-r6",
+    "u8-r20",
+    "u9-r1",
+    "u9-r7",
+    "u9-r16",
+    "u11-r1",
+    "u12-r4",
+    "u12-r15",
+    "u12-r17",
+    "u13-r10",
+    "u15-r5"
+   ]
+  },
+  {
+   "id": "i40120149",
+   "name": "University of Oxford",
+   "url": "https://www.ox.ac.uk",
+   "city": "Oxford",
+   "country": "GB",
+   "lat": 51.75,
+   "lon": -1.26,
+   "units": [
+    1,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "readings": [
+    "u1-r6",
+    "u1-r8",
+    "u3-r4",
+    "u3-r6",
+    "u4-r7",
+    "u4-r11",
+    "u4-r12",
+    "u5-r2",
+    "u7-r3",
+    "u7-r5",
+    "u8-r4",
+    "u9-r1",
+    "u9-r7",
+    "u10-r6",
+    "u10-r7",
+    "u10-r14",
+    "u10-r15",
+    "u11-r1",
+    "u11-r17",
+    "u12-r7b",
+    "u12-r17"
+   ]
+  },
+  {
+   "id": "i60200437",
+   "name": "Potsdam Institute for Climate Impact Research",
+   "url": "https://www.pik-potsdam.de/",
+   "city": "Potsdam",
+   "country": "DE",
+   "lat": 52.4,
+   "lon": 13.07,
+   "units": [
+    1,
+    4,
+    5,
+    6,
+    8,
+    9
+   ],
+   "readings": [
+    "u1-r14",
+    "u4-r14",
+    "u5-r1",
+    "u5-r3",
+    "u5-r4",
+    "u5-r11",
+    "u5-r12",
+    "u6-r2",
+    "u6-r3",
+    "u6-r4",
+    "u6-r10",
+    "u8-r20",
+    "u9-r1",
+    "u9-r9",
+    "u9-r17",
+    "u9-r18"
+   ]
+  },
+  {
+   "id": "i4405254763",
+   "name": "Alliance to Feed the Earth in Disasters",
+   "url": "https://allfed.info",
+   "city": "Lafayette",
+   "country": "US",
+   "lat": 39.99,
+   "lon": -105.09,
+   "units": [
+    2,
+    5,
+    6,
+    7,
+    8,
+    12
+   ],
+   "readings": [
+    "u2-r3",
+    "u5-r6",
+    "u6-r2",
+    "u6-r4",
+    "u6-r5",
+    "u6-r9",
+    "u6-r10",
+    "u6-r11",
+    "u6-r14",
+    "u6-r15",
+    "u7-r2",
+    "u7-r5",
+    "u7-r8",
+    "u8-r17",
+    "u12-r16"
+   ]
+  },
+  {
+   "id": "i136199984",
+   "name": "Harvard University",
+   "url": "https://www.harvard.edu",
+   "city": "Cambridge",
+   "country": "US",
+   "lat": 42.38,
+   "lon": -71.11,
+   "units": [
+    4,
+    8,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "readings": [
+    "u4-r7",
+    "u4-r8",
+    "u4-r11",
+    "u4-r14",
+    "u8-r20",
+    "u10-r21",
+    "u11-r17",
+    "u12-r17",
+    "u13-r4",
+    "u14-r4",
+    "u15-r3",
+    "u16-r8",
+    "u16-r14"
+   ]
+  },
+  {
+   "id": "i97018004",
+   "name": "Stanford University",
+   "url": "https://www.stanford.edu",
+   "city": "Stanford",
+   "country": "US",
+   "lat": 37.42,
+   "lon": -122.17,
+   "units": [
+    6,
+    8,
+    11,
+    12,
+    13,
+    15
+   ],
+   "readings": [
+    "u6-r4",
+    "u8-r6",
+    "u11-r9",
+    "u11-r15",
+    "u11-r17",
+    "u12-r17",
+    "u13-r4",
+    "u15-r6"
+   ]
+  },
+  {
+   "id": "i185492890",
+   "name": "University of Canterbury",
+   "url": "https://www.canterbury.ac.nz",
+   "city": "Christchurch",
+   "country": "NZ",
+   "lat": -43.53,
+   "lon": 172.63,
+   "units": [
+    6,
+    7
+   ],
+   "readings": [
+    "u6-r2",
+    "u6-r4",
+    "u6-r5",
+    "u6-r11",
+    "u6-r14",
+    "u6-r15",
+    "u7-r2",
+    "u7-r8"
+   ]
+  },
+  {
+   "id": "i23923803",
+   "name": "University of Exeter",
+   "url": "https://www.exeter.ac.uk",
+   "city": "Exeter",
+   "country": "GB",
+   "lat": 50.72,
+   "lon": -3.53,
+   "units": [
+    4,
+    5,
+    8,
+    9,
+    12
+   ],
+   "readings": [
+    "u4-r12",
+    "u5-r12",
+    "u8-r5",
+    "u9-r1",
+    "u9-r17",
+    "u9-r20",
+    "u12-r2"
+   ]
+  },
+  {
+   "id": "i114090438",
+   "name": "Goethe University Frankfurt",
+   "url": "https://www.uni-frankfurt.de",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lat": 50.12,
+   "lon": 8.68,
+   "units": [
+    5,
+    6,
+    7,
+    9
+   ],
+   "readings": [
+    "u5-r4",
+    "u5-r10",
+    "u6-r4",
+    "u6-r10",
+    "u7-r5",
+    "u9-r18"
+   ]
+  },
+  {
+   "id": "i20089843",
+   "name": "Princeton University",
+   "url": "https://www.princeton.edu",
+   "city": "Princeton",
+   "country": "US",
+   "lat": 40.35,
+   "lon": -74.66,
+   "units": [
+    5,
+    6,
+    11
+   ],
+   "readings": [
+    "u5-r4",
+    "u5-r12",
+    "u6-r4",
+    "u6-r10",
+    "u11-r1",
+    "u11-r15"
+   ]
+  },
+  {
+   "id": "i124055696",
+   "name": "University of Copenhagen",
+   "url": "https://www.ku.dk",
+   "city": "Copenhagen",
+   "country": "DK",
+   "lat": 55.68,
+   "lon": 12.57,
+   "units": [
+    2,
+    5,
+    9,
+    14
+   ],
+   "readings": [
+    "u2-r14",
+    "u5-r11",
+    "u5-r12",
+    "u9-r3",
+    "u9-r18",
+    "u14-r1"
+   ]
+  },
+  {
+   "id": "i201448701",
+   "name": "University of Washington",
+   "url": "https://www.washington.edu",
+   "city": "Seattle",
+   "country": "US",
+   "lat": 47.61,
+   "lon": -122.33,
+   "units": [
+    5,
+    8,
+    9,
+    10,
+    12
+   ],
+   "readings": [
+    "u5-r2",
+    "u8-r4",
+    "u9-r1",
+    "u9-r3",
+    "u10-r21",
+    "u12-r13"
+   ]
+  },
+  {
+   "id": "i118347636",
+   "name": "Australian National University",
+   "url": "https://www.anu.edu.au",
+   "city": "Canberra",
+   "country": "AU",
+   "lat": -35.28,
+   "lon": 149.13,
+   "units": [
+    5,
+    8,
+    9,
+    12
+   ],
+   "readings": [
+    "u5-r3",
+    "u5-r11",
+    "u8-r14",
+    "u9-r1",
+    "u12-r15"
+   ]
+  },
+  {
+   "id": "i78577930",
+   "name": "Columbia University",
+   "url": "https://www.columbia.edu",
+   "city": "New York",
+   "country": "US",
+   "lat": 40.71,
+   "lon": -74.01,
+   "units": [
+    6,
+    9,
+    15
+   ],
+   "readings": [
+    "u6-r3",
+    "u6-r12",
+    "u9-r9",
+    "u9-r13",
+    "u15-r2"
+   ]
+  },
+  {
+   "id": "i4210114008",
+   "name": "Laboratory for Atmospheric and Space Physics",
+   "url": "http://lasp.colorado.edu/home/",
+   "city": "Boulder",
+   "country": "US",
+   "lat": 40.01,
+   "lon": -105.27,
+   "units": [
+    6,
+    9
+   ],
+   "readings": [
+    "u6-r3",
+    "u9-r2",
+    "u9-r4",
+    "u9-r8",
+    "u9-r9"
+   ]
+  },
+  {
+   "id": "i107766831",
+   "name": "NSF National Center for Atmospheric Research",
+   "url": "https://ncar.ucar.edu/",
+   "city": "Boulder",
+   "country": "US",
+   "lat": 40.01,
+   "lon": -105.27,
+   "units": [
+    6,
+    8,
+    9
+   ],
+   "readings": [
+    "u6-r3",
+    "u8-r14",
+    "u9-r2",
+    "u9-r8",
+    "u9-r9"
+   ]
+  },
+  {
+   "id": "i57206974",
+   "name": "New York University",
+   "url": "https://www.nyu.edu",
+   "city": "New York",
+   "country": "US",
+   "lat": 40.71,
+   "lon": -74.01,
+   "units": [
+    3,
+    4,
+    12
+   ],
+   "readings": [
+    "u3-r3",
+    "u4-r7",
+    "u4-r8",
+    "u4-r11",
+    "u12-r17"
+   ]
+  },
+  {
+   "id": "i102322142",
+   "name": "Rutgers, The State University of New Jersey",
+   "url": "https://www.rutgers.edu/",
+   "city": "New Brunswick",
+   "country": "US",
+   "lat": 40.49,
+   "lon": -74.45,
+   "units": [
+    6,
+    9
+   ],
+   "readings": [
+    "u6-r3",
+    "u6-r4",
+    "u9-r2",
+    "u9-r8",
+    "u9-r9"
+   ]
+  },
+  {
+   "id": "i161593684",
+   "name": "Stockholm University",
+   "url": "https://www.su.se",
+   "city": "Stockholm",
+   "country": "SE",
+   "lat": 59.33,
+   "lon": 18.07,
+   "units": [
+    5,
+    8
+   ],
+   "readings": [
+    "u5-r1",
+    "u5-r3",
+    "u5-r11",
+    "u5-r12",
+    "u8-r20"
+   ]
+  },
+  {
+   "id": "i95457486",
+   "name": "University of California, Berkeley",
+   "url": "https://www.berkeley.edu",
+   "city": "Berkeley",
+   "country": "US",
+   "lat": 37.87,
+   "lon": -122.27,
+   "units": [
+    4,
+    9,
+    11
+   ],
+   "readings": [
+    "u4-r11",
+    "u9-r3",
+    "u11-r1",
+    "u11-r9",
+    "u11-r17"
+   ]
+  },
+  {
+   "id": "i188538660",
+   "name": "University of Colorado Boulder",
+   "url": "https://www.colorado.edu/",
+   "city": "Boulder",
+   "country": "US",
+   "lat": 40.01,
+   "lon": -105.27,
+   "units": [
+    6,
+    9
+   ],
+   "readings": [
+    "u6-r3",
+    "u9-r2",
+    "u9-r4",
+    "u9-r8",
+    "u9-r9"
+   ]
+  },
+  {
+   "id": "i185261750",
+   "name": "University of Toronto",
+   "url": "https://www.utoronto.ca",
+   "city": "Toronto",
+   "country": "CA",
+   "lat": 43.71,
+   "lon": -79.4,
+   "units": [
+    5,
+    11
+   ],
+   "readings": [
+    "u5-r2",
+    "u11-r1",
+    "u11-r17",
+    "u11-r18",
+    "u11-r21"
+   ]
+  },
+  {
+   "id": "i200763008",
+   "name": "Justus-Liebig-Universität Gießen",
+   "url": "https://www.uni-giessen.de",
+   "city": "Giessen",
+   "country": "DE",
+   "lat": 50.59,
+   "lon": 8.68,
+   "units": [
+    2,
+    6,
+    8
+   ],
+   "readings": [
+    "u2-r3",
+    "u6-r11",
+    "u6-r14",
+    "u8-r20"
+   ]
+  },
+  {
+   "id": "i138595864",
+   "name": "Stockholm Resilience Centre",
+   "url": "http://www.stockholmresilience.org",
+   "city": "Stockholm",
+   "country": "SE",
+   "lat": 59.33,
+   "lon": 18.07,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r1",
+    "u5-r3",
+    "u5-r11",
+    "u5-r12"
+   ]
+  },
+  {
+   "id": "i45129253",
+   "name": "University College London",
+   "url": "http://www.ucl.ac.uk/",
+   "city": "London",
+   "country": "GB",
+   "lat": 51.51,
+   "lon": -0.13,
+   "units": [
+    7,
+    10,
+    11,
+    12
+   ],
+   "readings": [
+    "u7-r4",
+    "u10-r21",
+    "u11-r17",
+    "u12-r15"
+   ]
+  },
+  {
+   "id": "i79619799",
+   "name": "University of Birmingham",
+   "url": "http://www.birmingham.ac.uk/index.aspx",
+   "city": "Birmingham",
+   "country": "GB",
+   "lat": 52.48,
+   "lon": -1.9,
+   "units": [
+    6,
+    7,
+    9,
+    12
+   ],
+   "readings": [
+    "u6-r2",
+    "u7-r5",
+    "u9-r7",
+    "u12-r15"
+   ]
+  },
+  {
+   "id": "i72951846",
+   "name": "Washington State University",
+   "url": "https://wsu.edu/",
+   "city": "Pullman",
+   "country": "US",
+   "lat": 46.73,
+   "lon": -117.18,
+   "units": [
+    8,
+    9,
+    10
+   ],
+   "readings": [
+    "u8-r5",
+    "u9-r1",
+    "u9-r20",
+    "u10-r20"
+   ]
+  },
+  {
+   "id": "i204337017",
+   "name": "Aarhus University",
+   "url": "https://www.au.dk",
+   "city": "Aarhus",
+   "country": "DK",
+   "lat": 56.16,
+   "lon": 10.21,
+   "units": [
+    8,
+    9,
+    13
+   ],
+   "readings": [
+    "u8-r14",
+    "u9-r20",
+    "u13-r4"
+   ]
+  },
+  {
+   "id": "i4210161097",
+   "name": "Bolin Centre for Climate Research",
+   "url": "https://www.su.se/bolin-centre-for-climate-research/",
+   "city": "Stockholm",
+   "country": "SE",
+   "lat": 59.33,
+   "lon": 18.07,
+   "units": [
+    5,
+    8
+   ],
+   "readings": [
+    "u5-r11",
+    "u5-r12",
+    "u8-r20"
+   ]
+  },
+  {
+   "id": "i4210112497",
+   "name": "Czech Academy of Sciences, Global Change Research Institute",
+   "url": "https://www.czechglobe.cz",
+   "city": "Brno",
+   "country": "CZ",
+   "lat": 49.2,
+   "lon": 16.61,
+   "units": [
+    8,
+    9
+   ],
+   "readings": [
+    "u8-r20",
+    "u9-r3",
+    "u9-r16"
+   ]
+  },
+  {
+   "id": "i4210121621",
+   "name": "Decision Research",
+   "url": "http://www.decisionresearch.org/",
+   "city": "Eugene",
+   "country": "US",
+   "lat": 44.05,
+   "lon": -123.09,
+   "units": [
+    4
+   ],
+   "readings": [
+    "u4-r3",
+    "u4-r4",
+    "u4-r13"
+   ]
+  },
+  {
+   "id": "i120691247",
+   "name": "FernUniversität in Hagen",
+   "url": "https://www.fernuni-hagen.de",
+   "city": "Hagen",
+   "country": "DE",
+   "lat": 51.36,
+   "lon": 7.47,
+   "units": [
+    7,
+    12,
+    15
+   ],
+   "readings": [
+    "u7-r5",
+    "u12-r15",
+    "u15-r5"
+   ]
+  },
+  {
+   "id": "i2802093357",
+   "name": "Field Museum of Natural History",
+   "url": "https://www.fieldmuseum.org",
+   "city": "Chicago",
+   "country": "US",
+   "lat": 41.85,
+   "lon": -87.65,
+   "units": [
+    5,
+    8
+   ],
+   "readings": [
+    "u5-r2",
+    "u8-r4",
+    "u8-r15"
+   ]
+  },
+  {
+   "id": "i116578957",
+   "name": "Goddard Institute for Space Studies",
+   "url": "https://www.giss.nasa.gov",
+   "city": "New York",
+   "country": "US",
+   "lat": 40.71,
+   "lon": -74.01,
+   "units": [
+    6,
+    9
+   ],
+   "readings": [
+    "u6-r3",
+    "u6-r12",
+    "u9-r9"
+   ]
+  },
+  {
+   "id": "i4405268937",
+   "name": "High Meadows Environmental Institute",
+   "url": "https://environment.princeton.edu",
+   "city": "Princeton",
+   "country": "US",
+   "lat": 40.35,
+   "lon": -74.66,
+   "units": [
+    5,
+    6
+   ],
+   "readings": [
+    "u5-r4",
+    "u5-r12",
+    "u6-r4"
+   ]
+  },
+  {
+   "id": "i145311948",
+   "name": "Johns Hopkins University",
+   "url": "https://www.jhu.edu/",
+   "city": "Baltimore",
+   "country": "US",
+   "lat": 39.29,
+   "lon": -76.61,
+   "units": [
+    10,
+    11
+   ],
+   "readings": [
+    "u10-r7",
+    "u10-r21",
+    "u11-r17"
+   ]
+  },
+  {
+   "id": "i183935753",
+   "name": "King's College London",
+   "url": "https://www.kcl.ac.uk/",
+   "city": "London",
+   "country": "GB",
+   "lat": 51.51,
+   "lon": -0.13,
+   "units": [
+    7,
+    12
+   ],
+   "readings": [
+    "u7-r3",
+    "u7-r5",
+    "u12-r12"
+   ]
+  },
+  {
+   "id": "i121820613",
+   "name": "Louisiana State University",
+   "url": "http://www.lsu.edu/",
+   "city": "Baton Rouge",
+   "country": "US",
+   "lat": 30.44,
+   "lon": -91.19,
+   "units": [
+    6,
+    9
+   ],
+   "readings": [
+    "u6-r3",
+    "u6-r14",
+    "u9-r2"
+   ]
+  },
+  {
+   "id": "i63966007",
+   "name": "Massachusetts Institute of Technology",
+   "url": "https://web.mit.edu",
+   "city": "Cambridge",
+   "country": "US",
+   "lat": 42.38,
+   "lon": -71.11,
+   "units": [
+    11,
+    15
+   ],
+   "readings": [
+    "u11-r15",
+    "u15-r2",
+    "u15-r7"
+   ]
+  },
+  {
+   "id": "i4210164802",
+   "name": "Mila - Quebec Artificial Intelligence Institute",
+   "url": "https://mila.quebec",
+   "city": "Montreal",
+   "country": "CA",
+   "lat": 45.51,
+   "lon": -73.59,
+   "units": [
+    11
+   ],
+   "readings": [
+    "u11-r1",
+    "u11-r17",
+    "u11-r18"
+   ]
+  },
+  {
+   "id": "i4387156242",
+   "name": "NSF NCAR Atmospheric Chemistry Observations & Modeling",
+   "url": "https://www2.acom.ucar.edu",
+   "city": "Boulder",
+   "country": "US",
+   "lat": 40.01,
+   "lon": -105.27,
+   "units": [
+    9
+   ],
+   "readings": [
+    "u9-r2",
+    "u9-r8",
+    "u9-r9"
+   ]
+  },
+  {
+   "id": "i881766915",
+   "name": "Nanjing University",
+   "url": "http://www.nju.edu.cn/english/",
+   "city": "Nanjing",
+   "country": "CN",
+   "lat": 32.06,
+   "lon": 118.78,
+   "units": [
+    8,
+    9
+   ],
+   "readings": [
+    "u8-r5",
+    "u9-r1",
+    "u9-r20"
+   ]
+  },
+  {
+   "id": "i12912129",
+   "name": "Northeastern University",
+   "url": "https://www.northeastern.edu/",
+   "city": "Boston",
+   "country": "US",
+   "lat": 42.36,
+   "lon": -71.06,
+   "units": [
+    4,
+    5
+   ],
+   "readings": [
+    "u4-r7",
+    "u4-r8",
+    "u5-r2"
+   ]
+  },
+  {
+   "id": "i1299204452",
+   "name": "Oeschger Centre for Climate Change Research",
+   "url": "https://www.oeschger.unibe.ch/",
+   "city": "Bern",
+   "country": "CH",
+   "lat": 46.95,
+   "lon": 7.44,
+   "units": [
+    8,
+    9
+   ],
+   "readings": [
+    "u8-r20",
+    "u9-r3",
+    "u9-r7"
+   ]
+  },
+  {
+   "id": "i130769515",
+   "name": "Pennsylvania State University",
+   "url": "https://www.psu.edu",
+   "city": "State College",
+   "country": "US",
+   "lat": 40.79,
+   "lon": -77.86,
+   "units": [
+    6,
+    9
+   ],
+   "readings": [
+    "u6-r14",
+    "u9-r13",
+    "u9-r19"
+   ]
+  },
+  {
+   "id": "i219193219",
+   "name": "Purdue University West Lafayette",
+   "url": "http://www.purdue.edu/",
+   "city": "West Lafayette",
+   "country": "US",
+   "lat": 40.43,
+   "lon": -86.91,
+   "units": [
+    8,
+    9
+   ],
+   "readings": [
+    "u8-r15",
+    "u9-r3",
+    "u9-r19"
+   ]
+  },
+  {
+   "id": "i99065089",
+   "name": "Tsinghua University",
+   "url": "https://www.tsinghua.edu.cn",
+   "city": "Beijing",
+   "country": "CN",
+   "lat": 39.91,
+   "lon": 116.4,
+   "units": [
+    9,
+    10,
+    11
+   ],
+   "readings": [
+    "u9-r1",
+    "u10-r21",
+    "u11-r1"
+   ]
+  },
+  {
+   "id": "i118564535",
+   "name": "University of Bern",
+   "url": "https://www.unibe.ch",
+   "city": "Bern",
+   "country": "CH",
+   "lat": 46.95,
+   "lon": 7.45,
+   "units": [
+    8,
+    9
+   ],
+   "readings": [
+    "u8-r20",
+    "u9-r3",
+    "u9-r7"
+   ]
+  },
+  {
+   "id": "i40347166",
+   "name": "University of Chicago",
+   "url": "https://www.uchicago.edu",
+   "city": "Chicago",
+   "country": "US",
+   "lat": 41.85,
+   "lon": -87.65,
+   "units": [
+    4,
+    9,
+    14
+   ],
+   "readings": [
+    "u4-r5",
+    "u9-r9",
+    "u14-r5"
+   ]
+  },
+  {
+   "id": "i114457229",
+   "name": "University of Geneva",
+   "url": "https://www.unige.ch/",
+   "city": "Geneva",
+   "country": "CH",
+   "lat": 46.2,
+   "lon": 6.15,
+   "units": [
+    5,
+    8,
+    13
+   ],
+   "readings": [
+    "u5-r12",
+    "u8-r14",
+    "u13-r3"
+   ]
+  },
+  {
+   "id": "i176453806",
+   "name": "University of Potsdam",
+   "url": "https://www.uni-potsdam.de/en/",
+   "city": "Potsdam",
+   "country": "DE",
+   "lat": 52.4,
+   "lon": 13.07,
+   "units": [
+    4,
+    5
+   ],
+   "readings": [
+    "u4-r14",
+    "u5-r11",
+    "u5-r12"
+   ]
+  },
+  {
+   "id": "i913481162",
+   "name": "Wageningen University & Research",
+   "url": "https://www.wur.nl/",
+   "city": "Wageningen",
+   "country": "NL",
+   "lat": 51.97,
+   "lon": 5.67,
+   "units": [
+    8,
+    9
+   ],
+   "readings": [
+    "u8-r5",
+    "u9-r1",
+    "u9-r20"
+   ]
+  },
+  {
+   "id": "i32971472",
+   "name": "Yale University",
+   "url": "https://www.yale.edu",
+   "city": "New Haven",
+   "country": "US",
+   "lat": 41.31,
+   "lon": -72.93,
+   "units": [
+    9,
+    13,
+    15
+   ],
+   "readings": [
+    "u9-r3",
+    "u13-r4",
+    "u15-r4"
+   ]
+  },
+  {
+   "id": "i127251866",
+   "name": "Alfred-Wegener-Institut Helmholtz-Zentrum für Polar- und Meeresforschung",
+   "url": "https://www.awi.de",
+   "city": "Bremerhaven",
+   "country": "DE",
+   "lat": 53.54,
+   "lon": 8.59,
+   "units": [
+    8,
+    9
+   ],
+   "readings": [
+    "u8-r14",
+    "u9-r3"
+   ]
+  },
+  {
+   "id": "i1280536761",
+   "name": "Ames Research Center",
+   "url": "http://www.nasa.gov/centers/ames/home/index.html",
+   "city": "Mountain View",
+   "country": "US",
+   "lat": 37.39,
+   "lon": -122.08,
+   "units": [
+    7,
+    9
+   ],
+   "readings": [
+    "u7-r7",
+    "u9-r4"
+   ]
+  },
+  {
+   "id": "i55732556",
+   "name": "Arizona State University",
+   "url": "https://www.asu.edu",
+   "city": "Tempe",
+   "country": "US",
+   "lat": 33.41,
+   "lon": -111.91,
+   "units": [
+    8,
+    13
+   ],
+   "readings": [
+    "u8-r11",
+    "u13-r5"
+   ]
+  },
+  {
+   "id": "i138211613",
+   "name": "Austrian Academy of Sciences",
+   "url": "https://www.oeaw.ac.at",
+   "city": "Vienna",
+   "country": "AT",
+   "lat": 48.21,
+   "lon": 16.37,
+   "units": [
+    5,
+    8
+   ],
+   "readings": [
+    "u5-r2",
+    "u8-r4"
+   ]
+  },
+  {
+   "id": "i4210154041",
+   "name": "Blue Marble Space Institute of Science",
+   "url": "https://www.bmsis.org/",
+   "city": "Seattle",
+   "country": "US",
+   "lat": 47.61,
+   "lon": -122.33,
+   "units": [
+    9,
+    12
+   ],
+   "readings": [
+    "u9-r13",
+    "u12-r13"
+   ]
+  },
+  {
+   "id": "i1284577377",
+   "name": "Center for Strategic and International Studies",
+   "url": "https://www.csis.org/",
+   "city": "Washington, DC",
+   "country": "US",
+   "lat": 38.9,
+   "lon": -77.04,
+   "units": [
+    7
+   ],
+   "readings": [
+    "u7-r3",
+    "u7-r5"
+   ]
+  },
+  {
+   "id": "i21250087",
+   "name": "Charles University",
+   "url": "https://www.cuni.cz",
+   "city": "Prague",
+   "country": "CZ",
+   "lat": 50.09,
+   "lon": 14.42,
+   "units": [
+    11
+   ],
+   "readings": [
+    "u11-r17",
+    "u11-r18"
+   ]
+  },
+  {
+   "id": "i136774965",
+   "name": "Chatham House",
+   "url": "https://www.chathamhouse.org/",
+   "city": "London",
+   "country": "GB",
+   "lat": 51.51,
+   "lon": -0.13,
+   "units": [
+    6,
+    10
+   ],
+   "readings": [
+    "u6-r13",
+    "u10-r1"
+   ]
+  },
+  {
+   "id": "i32021983",
+   "name": "Christian-Albrechts-Universität zu Kiel",
+   "url": "https://www.uni-kiel.de",
+   "city": "Kiel",
+   "country": "DE",
+   "lat": 54.32,
+   "lon": 10.13,
+   "units": [
+    5,
+    9
+   ],
+   "readings": [
+    "u5-r11",
+    "u9-r1"
+   ]
+  },
+  {
+   "id": "i4210112164",
+   "name": "Complexity Science Hub",
+   "url": "https://csh.ac.at",
+   "city": "Vienna",
+   "country": "AT",
+   "lat": 48.21,
+   "lon": 16.37,
+   "units": [
+    5,
+    8
+   ],
+   "readings": [
+    "u5-r2",
+    "u8-r12"
+   ]
+  },
+  {
+   "id": "i4387155502",
+   "name": "Conservation Biology Institute",
+   "url": "https://consbio.org",
+   "city": "Corvallis",
+   "country": "US",
+   "lat": 44.56,
+   "lon": -123.26,
+   "units": [
+    9
+   ],
+   "readings": [
+    "u9-r17",
+    "u9-r18"
+   ]
+  },
+  {
+   "id": "i170897317",
+   "name": "Duke University",
+   "url": "https://duke.edu",
+   "city": "Durham",
+   "country": "US",
+   "lat": 35.99,
+   "lon": -78.9,
+   "units": [
+    10,
+    14
+   ],
+   "readings": [
+    "u10-r21",
+    "u14-r3"
+   ]
+  },
+  {
+   "id": "i162714631",
+   "name": "George Mason University",
+   "url": "https://www.gmu.edu/",
+   "city": "Fairfax",
+   "country": "US",
+   "lat": 38.85,
+   "lon": -77.31,
+   "units": [
+    7
+   ],
+   "readings": [
+    "u7-r3",
+    "u7-r5"
+   ]
+  },
+  {
+   "id": "i4210090411",
+   "name": "Google DeepMind",
+   "url": "https://deepmind.google",
+   "city": "London",
+   "country": "GB",
+   "lat": 51.51,
+   "lon": -0.13,
+   "units": [
+    11
+   ],
+   "readings": [
+    "u11-r17",
+    "u11-r21"
+   ]
+  },
+  {
+   "id": "i197251160",
+   "name": "Hebrew University of Jerusalem",
+   "url": "https://new.huji.ac.il/en",
+   "city": "Jerusalem",
+   "country": "IL",
+   "lat": 31.77,
+   "lon": 35.22,
+   "units": [
+    4,
+    11
+   ],
+   "readings": [
+    "u4-r2",
+    "u11-r1"
+   ]
+  },
+  {
+   "id": "i4210099977",
+   "name": "Institute for Futures Studies",
+   "url": "http://www.iffs.se/en/",
+   "city": "Stockholm",
+   "country": "SE",
+   "lat": 59.34,
+   "lon": 18.06,
+   "units": [
+    1,
+    5
+   ],
+   "readings": [
+    "u1-r11",
+    "u5-r4"
+   ]
+  },
+  {
+   "id": "i187481652",
+   "name": "Instituto Tecnológico Autónomo de México",
+   "url": "https://www.itam.mx",
+   "city": "Mexico City",
+   "country": "MX",
+   "lat": 19.43,
+   "lon": -99.13,
+   "units": [
+    4
+   ],
+   "readings": [
+    "u4-r7",
+    "u4-r11"
+   ]
+  },
+  {
+   "id": "i1317774081",
+   "name": "International Institute for Applied Systems Analysis",
+   "url": "https://iiasa.ac.at",
+   "city": "Laxenburg",
+   "country": "AT",
+   "lat": 48.07,
+   "lon": 16.36,
+   "units": [
+    9
+   ],
+   "readings": [
+    "u9-r9",
+    "u9-r18"
+   ]
+  },
+  {
+   "id": "i102335020",
+   "name": "Karlsruhe Institute of Technology",
+   "url": "https://www.kit.edu",
+   "city": "Karlsruhe",
+   "country": "DE",
+   "lat": 49.01,
+   "lon": 8.4,
+   "units": [
+    6,
+    9
+   ],
+   "readings": [
+    "u6-r6",
+    "u9-r9"
+   ]
+  },
+  {
+   "id": "i4210124937",
+   "name": "Laboratoire des Sciences du Climat et de l'Environnement",
+   "url": "https://www.lsce.ipsl.fr",
+   "city": "Gif-sur-Yvette",
+   "country": "FR",
+   "lat": 48.68,
+   "lon": 2.13,
+   "units": [
+    5,
+    9
+   ],
+   "readings": [
+    "u5-r12",
+    "u9-r9"
+   ]
+  },
+  {
+   "id": "i113456305",
+   "name": "Leuphana University of Lüneburg",
+   "url": "https://www.leuphana.de",
+   "city": "Lüneburg",
+   "country": "DE",
+   "lat": 53.25,
+   "lon": 10.42,
+   "units": [
+    2,
+    5
+   ],
+   "readings": [
+    "u2-r3",
+    "u5-r10"
+   ]
+  },
+  {
+   "id": "i187531555",
+   "name": "Lund University",
+   "url": "https://www.lu.se",
+   "city": "Lund",
+   "country": "SE",
+   "lat": 55.71,
+   "lon": 13.19,
+   "units": [
+    4,
+    9
+   ],
+   "readings": [
+    "u4-r13",
+    "u9-r3"
+   ]
+  },
+  {
+   "id": "i21449261",
+   "name": "Masaryk University",
+   "url": "https://www.muni.cz",
+   "city": "Brno",
+   "country": "CZ",
+   "lat": 49.2,
+   "lon": 16.61,
+   "units": [
+    8,
+    9
+   ],
+   "readings": [
+    "u8-r20",
+    "u9-r16"
+   ]
+  },
+  {
+   "id": "i87216513",
+   "name": "Michigan State University",
+   "url": "https://msu.edu/",
+   "city": "East Lansing",
+   "country": "US",
+   "lat": 42.74,
+   "lon": -84.48,
+   "units": [
+    12,
+    16
+   ],
+   "readings": [
+    "u12-r17",
+    "u16-r4"
+   ]
+  },
+  {
+   "id": "i118501908",
+   "name": "National Research University Higher School of Economics",
+   "url": "https://www.hse.ru/",
+   "city": "Moscow",
+   "country": "RU",
+   "lat": 55.75,
+   "lon": 37.62,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r4",
+    "u8-r12"
+   ]
+  },
+  {
+   "id": "i131249849",
+   "name": "Oregon State University",
+   "url": "https://oregonstate.edu",
+   "city": "Corvallis",
+   "country": "US",
+   "lat": 44.56,
+   "lon": -123.26,
+   "units": [
+    9
+   ],
+   "readings": [
+    "u9-r17",
+    "u9-r18"
+   ]
+  },
+  {
+   "id": "i1309849503",
+   "name": "RAND Corporation",
+   "url": "https://www.rand.org/",
+   "city": "Santa Monica",
+   "country": "US",
+   "lat": 34.02,
+   "lon": -118.49,
+   "units": [
+    7,
+    11
+   ],
+   "readings": [
+    "u7-r3",
+    "u11-r1"
+   ]
+  },
+  {
+   "id": "i138898306",
+   "name": "Reichman University",
+   "url": "https://www.runi.ac.il",
+   "city": "Herzliya",
+   "country": "IL",
+   "lat": 32.17,
+   "lon": 34.83,
+   "units": [
+    6,
+    7
+   ],
+   "readings": [
+    "u6-r2",
+    "u7-r12"
+   ]
+  },
+  {
+   "id": "i4210107867",
+   "name": "Research Institute for Sustainability at GFZ",
+   "url": "https://www.rifs-potsdam.de",
+   "city": "Potsdam",
+   "country": "DE",
+   "lat": 52.4,
+   "lon": 13.07,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r1",
+    "u5-r7"
+   ]
+  },
+  {
+   "id": "i1341284090",
+   "name": "Royal Swedish Academy of Sciences",
+   "url": "https://www.kva.se",
+   "city": "Stockholm",
+   "country": "SE",
+   "lat": 59.33,
+   "lon": 18.07,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r3",
+    "u5-r12"
+   ]
+  },
+  {
+   "id": "i1308548392",
+   "name": "Santa Fe Institute",
+   "url": "https://www.santafe.edu",
+   "city": "Santa Fe",
+   "country": "US",
+   "lat": 35.69,
+   "lon": -105.94,
+   "units": [
+    9
+   ],
+   "readings": [
+    "u9-r1",
+    "u9-r20"
+   ]
+  },
+  {
+   "id": "i2802565870",
+   "name": "Senckenberg Research Institute and Natural History Museum Frankfurt/M",
+   "url": "https://www.senckenberg.de/en/research/institutes-overview/sf/",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lat": 50.12,
+   "lon": 8.68,
+   "units": [
+    7,
+    9
+   ],
+   "readings": [
+    "u7-r5",
+    "u9-r18"
+   ]
+  },
+  {
+   "id": "i2800262456",
+   "name": "Swiss Federal Institute for Forest, Snow and Landscape Research",
+   "url": "https://www.wsl.ch/",
+   "city": "Birmensdorf",
+   "country": "CH",
+   "lat": 47.36,
+   "lon": 8.44,
+   "units": [
+    8,
+    9
+   ],
+   "readings": [
+    "u8-r20",
+    "u9-r3"
+   ]
+  },
+  {
+   "id": "i52357470",
+   "name": "The Ohio State University",
+   "url": "https://www.osu.edu/",
+   "city": "Columbus",
+   "country": "US",
+   "lat": 39.96,
+   "lon": -83.0,
+   "units": [
+    8,
+    13
+   ],
+   "readings": [
+    "u8-r5",
+    "u13-r4"
+   ]
+  },
+  {
+   "id": "i100930933",
+   "name": "University College Dublin",
+   "url": "https://www.ucd.ie",
+   "city": "Dublin",
+   "country": "IE",
+   "lat": 53.33,
+   "lon": -6.25,
+   "units": [
+    11,
+    13
+   ],
+   "readings": [
+    "u11-r21",
+    "u13-r4"
+   ]
+  },
+  {
+   "id": "i138006243",
+   "name": "University of Arizona",
+   "url": "http://www.arizona.edu/",
+   "city": "Tucson",
+   "country": "US",
+   "lat": 32.22,
+   "lon": -110.93,
+   "units": [
+    8,
+    9
+   ],
+   "readings": [
+    "u8-r20",
+    "u9-r3"
+   ]
+  },
+  {
+   "id": "i141945490",
+   "name": "University of British Columbia",
+   "url": "https://www.ubc.ca/",
+   "city": "Vancouver",
+   "country": "CA",
+   "lat": 49.25,
+   "lon": -123.12,
+   "units": [
+    11,
+    13
+   ],
+   "readings": [
+    "u11-r1",
+    "u13-r4"
+   ]
+  },
+  {
+   "id": "i188329596",
+   "name": "University of Canberra",
+   "url": "https://www.canberra.edu.au",
+   "city": "Canberra",
+   "country": "AU",
+   "lat": -35.28,
+   "lon": 149.13,
+   "units": [
+    13
+   ],
+   "readings": [
+    "u13-r3",
+    "u13-r4"
+   ]
+  },
+  {
+   "id": "i1118541",
+   "name": "University of East Anglia",
+   "url": "https://www.uea.ac.uk/",
+   "city": "Norwich",
+   "country": "GB",
+   "lat": 52.63,
+   "lon": 1.3,
+   "units": [
+    5,
+    6
+   ],
+   "readings": [
+    "u5-r2",
+    "u6-r2"
+   ]
+  },
+  {
+   "id": "i133731052",
+   "name": "University of Helsinki",
+   "url": "https://www.helsinki.fi/",
+   "city": "Helsinki",
+   "country": "FI",
+   "lat": 60.17,
+   "lon": 24.94,
+   "units": [
+    5,
+    6
+   ],
+   "readings": [
+    "u5-r7",
+    "u6-r2"
+   ]
+  },
+  {
+   "id": "i28407311",
+   "name": "University of Manchester",
+   "url": "https://www.manchester.ac.uk/",
+   "city": "Manchester",
+   "country": "GB",
+   "lat": 53.48,
+   "lon": -2.24,
+   "units": [
+    13
+   ],
+   "readings": [
+    "u13-r1",
+    "u13-r13"
+   ]
+  },
+  {
+   "id": "i107639228",
+   "name": "University of Notre Dame",
+   "url": "https://www.nd.edu/",
+   "city": "Notre Dame",
+   "country": "US",
+   "lat": 41.7,
+   "lon": -86.24,
+   "units": [
+    2,
+    5
+   ],
+   "readings": [
+    "u2-r3",
+    "u5-r4"
+   ]
+  },
+  {
+   "id": "i181233156",
+   "name": "University of Oregon",
+   "url": "https://www.uoregon.edu",
+   "city": "Eugene",
+   "country": "US",
+   "lat": 44.05,
+   "lon": -123.09,
+   "units": [
+    4
+   ],
+   "readings": [
+    "u4-r3",
+    "u4-r13"
+   ]
+  },
+  {
+   "id": "i79576946",
+   "name": "University of Pennsylvania",
+   "url": "https://www.upenn.edu",
+   "city": "Philadelphia",
+   "country": "US",
+   "lat": 39.95,
+   "lon": -75.16,
+   "units": [
+    4,
+    13
+   ],
+   "readings": [
+    "u4-r8",
+    "u13-r4"
+   ]
+  },
+  {
+   "id": "i100066346",
+   "name": "University of Stuttgart",
+   "url": "https://www.uni-stuttgart.de/",
+   "city": "Stuttgart",
+   "country": "DE",
+   "lat": 48.78,
+   "lon": 9.18,
+   "units": [
+    13
+   ],
+   "readings": [
+    "u13-r3",
+    "u13-r4"
+   ]
+  },
+  {
+   "id": "i167277809",
+   "name": "University of Vechta",
+   "url": "https://www.uni-vechta.de",
+   "city": "Vechta",
+   "country": "DE",
+   "lat": 52.73,
+   "lon": 8.29,
+   "units": [
+    2,
+    5
+   ],
+   "readings": [
+    "u2-r3",
+    "u5-r10"
+   ]
+  },
+  {
+   "id": "i151746483",
+   "name": "University of Waterloo",
+   "url": "https://uwaterloo.ca/",
+   "city": "Waterloo",
+   "country": "CA",
+   "lat": 43.47,
+   "lon": -80.52,
+   "units": [
+    6,
+    11
+   ],
+   "readings": [
+    "u6-r1",
+    "u11-r17"
+   ]
+  },
+  {
+   "id": "i202697423",
+   "name": "University of Zurich",
+   "url": "https://uzh.ch/de.html",
+   "city": "Zurich",
+   "country": "CH",
+   "lat": 47.37,
+   "lon": 8.55,
+   "units": [
+    1,
+    13
+   ],
+   "readings": [
+    "u1-r14",
+    "u13-r3"
+   ]
+  },
+  {
+   "id": "i277688954",
+   "name": "Université Paris-Saclay",
+   "url": "https://www.universite-paris-saclay.fr/",
+   "city": "Gif-sur-Yvette",
+   "country": "FR",
+   "lat": 48.68,
+   "lon": 2.13,
+   "units": [
+    5,
+    9
+   ],
+   "readings": [
+    "u5-r12",
+    "u9-r9"
+   ]
+  },
+  {
+   "id": "i70931966",
+   "name": "Université de Montréal",
+   "url": "https://www.umontreal.ca",
+   "city": "Montreal",
+   "country": "CA",
+   "lat": 45.51,
+   "lon": -73.59,
+   "units": [
+    11
+   ],
+   "readings": [
+    "u11-r1",
+    "u11-r18"
+   ]
+  },
+  {
+   "id": "i9927081",
+   "name": "Aalto University",
+   "url": "https://www.aalto.fi",
+   "city": "Espoo",
+   "country": "FI",
+   "lat": 60.21,
+   "lon": 24.65,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r11"
+   ]
+  },
+  {
+   "id": "i4405262244",
+   "name": "Advanced Research + Invention Agency",
+   "url": "https://www.aria.org.uk",
+   "city": "London",
+   "country": "GB",
+   "lat": 51.51,
+   "lon": -0.13,
+   "units": [
+    11
+   ],
+   "readings": [
+    "u11-r18"
+   ]
+  },
+  {
+   "id": "i4210129448",
+   "name": "African Population and Health Research Center",
+   "url": "https://aphrc.org/",
+   "city": "Nairobi",
+   "country": "KE",
+   "lat": -1.28,
+   "lon": 36.82,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r21"
+   ]
+  },
+  {
+   "id": "i1312222531",
+   "name": "Agricultural Research Service",
+   "url": "http://www.ars.usda.gov/main/main.htm",
+   "city": "Washington, DC",
+   "country": "US",
+   "lat": 38.9,
+   "lon": -77.04,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r20"
+   ]
+  },
+  {
+   "id": "i109954829",
+   "name": "Agricultural University of Athens",
+   "url": "https://www2.aua.gr",
+   "city": "Athens",
+   "country": "GR",
+   "lat": 37.98,
+   "lon": 23.73,
+   "units": [
+    6
+   ],
+   "readings": [
+    "u6-r7"
+   ]
+  },
+  {
+   "id": "i1288380561",
+   "name": "Animal and Plant Health Inspection Service",
+   "url": "https://www.aphis.usda.gov/aphis/home/",
+   "city": "Riverdale Park",
+   "country": "US",
+   "lat": 38.96,
+   "lon": -76.93,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r20"
+   ]
+  },
+  {
+   "id": "i4387930290",
+   "name": "Anthropic",
+   "url": "https://www.anthropic.com",
+   "city": "San Francisco",
+   "country": "US",
+   "lat": 37.77,
+   "lon": -122.42,
+   "units": [
+    11
+   ],
+   "readings": [
+    "u11-r17"
+   ]
+  },
+  {
+   "id": "i4210153776",
+   "name": "Apple",
+   "url": "http://www.apple.com/",
+   "city": "Cupertino",
+   "country": "US",
+   "lat": 37.32,
+   "lon": -122.03,
+   "units": [
+    13
+   ],
+   "readings": [
+    "u13-r4"
+   ]
+  },
+  {
+   "id": "i1282105669",
+   "name": "Argonne National Laboratory",
+   "url": "https://www.anl.gov",
+   "city": "Lemont",
+   "country": "US",
+   "lat": 41.67,
+   "lon": -88.0,
+   "units": [
+    9
+   ],
+   "readings": [
+    "u9-r9"
+   ]
+  },
+  {
+   "id": "i92869138",
+   "name": "BOKU University",
+   "url": "https://boku.ac.at",
+   "city": "Vienna",
+   "country": "AT",
+   "lat": 48.21,
+   "lon": 16.37,
+   "units": [
+    9
+   ],
+   "readings": [
+    "u9-r9"
+   ]
+  },
+  {
+   "id": "i39661318",
+   "name": "Bard College",
+   "url": "https://www.bard.edu",
+   "city": "Annandale-on-Hudson",
+   "country": "US",
+   "lat": 42.01,
+   "lon": -73.91,
+   "units": [
+    9
+   ],
+   "readings": [
+    "u9-r13"
+   ]
+  },
+  {
+   "id": "i157394403",
+   "name": "Baylor University",
+   "url": "https://www.baylor.edu",
+   "city": "Waco",
+   "country": "US",
+   "lat": 31.55,
+   "lon": -97.15,
+   "units": [
+    6
+   ],
+   "readings": [
+    "u6-r14"
+   ]
+  },
+  {
+   "id": "i2799966484",
+   "name": "Bjerknes Centre for Climate Research",
+   "url": "http://www.bjerknes.uib.no/en/",
+   "city": "Bergen",
+   "country": "NO",
+   "lat": 60.39,
+   "lon": 5.32,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r12"
+   ]
+  },
+  {
+   "id": "i71209653",
+   "name": "Bocconi University",
+   "url": "https://www.unibocconi.it",
+   "city": "Milan",
+   "country": "IT",
+   "lat": 45.46,
+   "lon": 9.19,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r6"
+   ]
+  },
+  {
+   "id": "i111088046",
+   "name": "Boston University",
+   "url": "https://www.bu.edu",
+   "city": "Boston",
+   "country": "US",
+   "lat": 42.36,
+   "lon": -71.06,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r4"
+   ]
+  },
+  {
+   "id": "i1319328641",
+   "name": "British Antarctic Survey",
+   "url": "https://www.bas.ac.uk/",
+   "city": "Cambridge",
+   "country": "GB",
+   "lat": 52.2,
+   "lon": 0.12,
+   "units": [
+    9
+   ],
+   "readings": [
+    "u9-r3"
+   ]
+  },
+  {
+   "id": "i1286406326",
+   "name": "Bureau of Meteorology",
+   "url": "https://www.bom.gov.au/",
+   "city": "Melbourne",
+   "country": "AU",
+   "lat": -37.81,
+   "lon": 144.96,
+   "units": [
+    6
+   ],
+   "readings": [
+    "u6-r6"
+   ]
+  },
+  {
+   "id": "i4210128565",
+   "name": "CEA Paris-Saclay",
+   "url": "https://www.cea.fr/paris-saclay",
+   "city": "Gif-sur-Yvette",
+   "country": "FR",
+   "lat": 48.68,
+   "lon": 2.13,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r12"
+   ]
+  },
+  {
+   "id": "i4210108282",
+   "name": "CICERO Center for International Climate Research",
+   "url": "https://cicero.oslo.no",
+   "city": "Oslo",
+   "country": "NO",
+   "lat": 59.91,
+   "lon": 10.75,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r12"
+   ]
+  },
+  {
+   "id": "i122411786",
+   "name": "California Institute of Technology",
+   "url": "https://www.caltech.edu",
+   "city": "Pasadena",
+   "country": "US",
+   "lat": 34.15,
+   "lon": -118.14,
+   "units": [
+    11
+   ],
+   "readings": [
+    "u11-r21"
+   ]
+  },
+  {
+   "id": "i79510175",
+   "name": "Cardiff University",
+   "url": "http://www.cardiff.ac.uk/",
+   "city": "Cardiff",
+   "country": "GB",
+   "lat": 51.48,
+   "lon": -3.18,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r12"
+   ]
+  },
+  {
+   "id": "i74973139",
+   "name": "Carnegie Mellon University",
+   "url": "https://www.cmu.edu",
+   "city": "Pittsburgh",
+   "country": "US",
+   "lat": 40.44,
+   "lon": -80.0,
+   "units": [
+    11
+   ],
+   "readings": [
+    "u11-r17"
+   ]
+  },
+  {
+   "id": "i4405289154",
+   "name": "Cascade Institute",
+   "url": "https://cascadeinstitute.org/",
+   "city": "Colwood",
+   "country": "CA",
+   "lat": 48.43,
+   "lon": -123.49,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r1"
+   ]
+  },
+  {
+   "id": "i1289490764",
+   "name": "Centers for Disease Control and Prevention",
+   "url": "http://www.cdc.gov/",
+   "city": "Atlanta",
+   "country": "US",
+   "lat": 33.75,
+   "lon": -84.39,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r1"
+   ]
+  },
+  {
+   "id": "i4387155932",
+   "name": "Centre for the Governance of AI",
+   "url": "https://www.governance.ai",
+   "city": "Oxford",
+   "country": "GB",
+   "lat": 51.75,
+   "lon": -1.26,
+   "units": [
+    11
+   ],
+   "readings": [
+    "u11-r17"
+   ]
+  },
+  {
+   "id": "i68368234",
+   "name": "Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional",
+   "url": "https://www.cinvestav.mx",
+   "city": "Mexico City",
+   "country": "MX",
+   "lat": 19.43,
+   "lon": -99.13,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r15"
+   ]
+  },
+  {
+   "id": "i184490438",
+   "name": "Chinese Center For Disease Control and Prevention",
+   "url": "http://www.chinacdc.cn/en/",
+   "city": "Beijing",
+   "country": "CN",
+   "lat": 39.91,
+   "lon": 116.4,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r1"
+   ]
+  },
+  {
+   "id": "i4210122844",
+   "name": "Coastal Oceans Research and Development in the Indian Ocean",
+   "url": "http://cordioea.net/",
+   "city": "Mombasa",
+   "country": "KE",
+   "lat": -3.99,
+   "lon": 39.74,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r12"
+   ]
+  },
+  {
+   "id": "i2738703131",
+   "name": "Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
+   "url": "https://www.cea.fr",
+   "city": "Paris",
+   "country": "FR",
+   "lat": 48.85,
+   "lon": 2.35,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r12"
+   ]
+  },
+  {
+   "id": "i1292875679",
+   "name": "Commonwealth Scientific and Industrial Research Organisation",
+   "url": "https://www.csiro.au",
+   "city": "Canberra",
+   "country": "AU",
+   "lat": -35.28,
+   "lon": 149.13,
+   "units": [
+    6
+   ],
+   "readings": [
+    "u6-r6"
+   ]
+  },
+  {
+   "id": "i205783295",
+   "name": "Cornell University",
+   "url": "https://www.cornell.edu",
+   "city": "Ithaca",
+   "country": "US",
+   "lat": 42.44,
+   "lon": -76.5,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r20"
+   ]
+  },
+  {
+   "id": "i1288416581",
+   "name": "Crow Canyon Archaeological Center",
+   "url": "https://crowcanyon.org",
+   "city": "Cortez",
+   "country": "US",
+   "lat": 37.35,
+   "lon": -108.59,
+   "units": [
+    9
+   ],
+   "readings": [
+    "u9-r20"
+   ]
+  },
+  {
+   "id": "i205640436",
+   "name": "Curtin University",
+   "url": "https://www.curtin.edu.au",
+   "city": "Perth",
+   "country": "AU",
+   "lat": -31.95,
+   "lon": 115.86,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r1"
+   ]
+  },
+  {
+   "id": "i44504214",
+   "name": "Czech Technical University in Prague",
+   "url": "https://www.cvut.cz",
+   "city": "Prague",
+   "country": "CZ",
+   "lat": 50.09,
+   "lon": 14.42,
+   "units": [
+    11
+   ],
+   "readings": [
+    "u11-r17"
+   ]
+  },
+  {
+   "id": "i98358874",
+   "name": "Delft University of Technology",
+   "url": "https://www.tudelft.nl",
+   "city": "Delft",
+   "country": "NL",
+   "lat": 52.01,
+   "lon": 4.36,
+   "units": [
+    3
+   ],
+   "readings": [
+    "u3-r3"
+   ]
+  },
+  {
+   "id": "i4210087299",
+   "name": "Demos",
+   "url": "http://www.demos.co.uk/",
+   "city": "London",
+   "country": "GB",
+   "lat": 51.51,
+   "lon": -0.13,
+   "units": [
+    12
+   ],
+   "readings": [
+    "u12-r17"
+   ]
+  },
+  {
+   "id": "i60138030",
+   "name": "Desert Research Institute",
+   "url": "https://www.dri.edu/",
+   "city": "Reno",
+   "country": "US",
+   "lat": 39.53,
+   "lon": -119.81,
+   "units": [
+    9
+   ],
+   "readings": [
+    "u9-r3"
+   ]
+  },
+  {
+   "id": "i133984924",
+   "name": "Doshisha University",
+   "url": "https://www.doshisha.ac.jp/en/",
+   "city": "Kyoto",
+   "country": "JP",
+   "lat": 35.02,
+   "lon": 135.75,
+   "units": [
+    7
+   ],
+   "readings": [
+    "u7-r9"
+   ]
+  },
+  {
+   "id": "i42934936",
+   "name": "Dublin City University",
+   "url": "https://www.dcu.ie",
+   "city": "Dublin",
+   "country": "IE",
+   "lat": 53.33,
+   "lon": -6.25,
+   "units": [
+    13
+   ],
+   "readings": [
+    "u13-r4"
+   ]
+  },
+  {
+   "id": "i4405263145",
+   "name": "ELLIS Institute Tübingen",
+   "url": "https://institute-tue.ellis.eu",
+   "city": "Tübingen",
+   "country": "DE",
+   "lat": 48.52,
+   "lon": 9.05,
+   "units": [
+    11
+   ],
+   "readings": [
+    "u11-r1"
+   ]
+  },
+  {
+   "id": "i35440088",
+   "name": "ETH Zurich",
+   "url": "https://ethz.ch",
+   "city": "Zurich",
+   "country": "CH",
+   "lat": 47.37,
+   "lon": 8.55,
+   "units": [
+    6
+   ],
+   "readings": [
+    "u6-r15"
+   ]
+  },
+  {
+   "id": "i78974044",
+   "name": "East China University of Political Science and Law",
+   "url": "https://www.ecupl.edu.cn",
+   "city": "Shanghai",
+   "country": "CN",
+   "lat": 31.22,
+   "lon": 121.46,
+   "units": [
+    11
+   ],
+   "readings": [
+    "u11-r1"
+   ]
+  },
+  {
+   "id": "i54383971",
+   "name": "EcoHealth Alliance",
+   "url": "http://www.ecohealthalliance.org/",
+   "city": "New York",
+   "country": "US",
+   "lat": 40.71,
+   "lon": -74.01,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r1"
+   ]
+  },
+  {
+   "id": "i4210090348",
+   "name": "Ecological Sequestration Trust",
+   "url": "https://ecosequestrust.org/",
+   "city": "London",
+   "country": "GB",
+   "lat": 51.51,
+   "lon": -0.09,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r21"
+   ]
+  },
+  {
+   "id": "i199691007",
+   "name": "Embrapa",
+   "url": "https://www.embrapa.br/en/",
+   "city": "Brasília",
+   "country": "BR",
+   "lat": -15.78,
+   "lon": -47.93,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r1"
+   ]
+  },
+  {
+   "id": "i4405283075",
+   "name": "Embrapa Suínos e Aves",
+   "url": "https://www.embrapa.br/web/suinos-e-aves",
+   "city": "Concórdia",
+   "country": "BR",
+   "lat": -27.23,
+   "lon": -52.03,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r1"
+   ]
+  },
+  {
+   "id": "i4210147577",
+   "name": "Emil Racovita Institute of Speleology",
+   "url": "https://iser.ro",
+   "city": "Bucharest",
+   "country": "RO",
+   "lat": 44.43,
+   "lon": 26.11,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r14"
+   ]
+  },
+  {
+   "id": "i1302368450",
+   "name": "Environmental Protection Agency",
+   "url": "https://www.epa.gov",
+   "city": "Washington, DC",
+   "country": "US",
+   "lat": 38.9,
+   "lon": -77.04,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r21"
+   ]
+  },
+  {
+   "id": "i4210099840",
+   "name": "Environnements et Paléoenvironnements Océaniques et Continentaux",
+   "url": "https://epoc-umr.fr",
+   "city": "Pessac",
+   "country": "FR",
+   "lat": 44.81,
+   "lon": -0.63,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r12"
+   ]
+  },
+  {
+   "id": "i2801952686",
+   "name": "Erasmus MC",
+   "url": "https://www.erasmusmc.nl",
+   "city": "Rotterdam",
+   "country": "NL",
+   "lat": 51.92,
+   "lon": 4.48,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r1"
+   ]
+  },
+  {
+   "id": "i67311998",
+   "name": "European Organization for Nuclear Research",
+   "url": "https://home.cern",
+   "city": "Geneva",
+   "country": "CH",
+   "lat": 46.2,
+   "lon": 6.15,
+   "units": [
+    12
+   ],
+   "readings": [
+    "u12-r12"
+   ]
+  },
+  {
+   "id": "i4396570643",
+   "name": "Fathom",
+   "url": "https://www.fathom.global",
+   "city": "Bristol",
+   "country": "GB",
+   "lat": 51.46,
+   "lon": -2.6,
+   "units": [
+    12
+   ],
+   "readings": [
+    "u12-r15"
+   ]
+  },
+  {
+   "id": "i4210145347",
+   "name": "Federal Service for Surveillance on Consumer Rights Protection and Human Wellbeing",
+   "url": "https://rospotrebnadzor.ru/",
+   "city": "Moscow",
+   "country": "RU",
+   "lat": 55.75,
+   "lon": 37.62,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r1"
+   ]
+  },
+  {
+   "id": "i1310048521",
+   "name": "Friedrich-Loeffler-Institut",
+   "url": "https://www.fli.de/",
+   "city": "Greifswald",
+   "country": "DE",
+   "lat": 54.09,
+   "lon": 13.4,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r1"
+   ]
+  },
+  {
+   "id": "i34403800",
+   "name": "GEOMAR Helmholtz Centre for Ocean Research Kiel",
+   "url": "https://www.geomar.de",
+   "city": "Kiel",
+   "country": "DE",
+   "lat": 54.32,
+   "lon": 10.13,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r11"
+   ]
+  },
+  {
+   "id": "i4210135778",
+   "name": "Generaldirektion Kulturelles Erbe Rheinland-Pfalz",
+   "url": "http://www.gdke-rlp.de/",
+   "city": "Mainz",
+   "country": "DE",
+   "lat": 49.98,
+   "lon": 8.28,
+   "units": [
+    9
+   ],
+   "readings": [
+    "u9-r16"
+   ]
+  },
+  {
+   "id": "i184565670",
+   "name": "Georgetown University",
+   "url": "https://www.georgetown.edu",
+   "city": "Washington, DC",
+   "country": "US",
+   "lat": 38.9,
+   "lon": -77.04,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r2"
+   ]
+  },
+  {
+   "id": "i181565077",
+   "name": "Georgia State University",
+   "url": "https://www.gsu.edu",
+   "city": "Atlanta",
+   "country": "US",
+   "lat": 33.75,
+   "lon": -84.39,
+   "units": [
+    7
+   ],
+   "readings": [
+    "u7-r4"
+   ]
+  },
+  {
+   "id": "i4210161576",
+   "name": "Global Institute for Water Security",
+   "url": "https://water.usask.ca/",
+   "city": "Saskatoon",
+   "country": "CA",
+   "lat": 52.13,
+   "lon": -106.67,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r11"
+   ]
+  },
+  {
+   "id": "i1291425158",
+   "name": "Google",
+   "url": "https://www.google.com/",
+   "city": "Mountain View",
+   "country": "US",
+   "lat": 37.39,
+   "lon": -122.08,
+   "units": [
+    11
+   ],
+   "readings": [
+    "u11-r9"
+   ]
+  },
+  {
+   "id": "i154893126",
+   "name": "Guizhou Normal University",
+   "url": "https://gznu.edu.cn",
+   "city": "Guiyang",
+   "country": "CN",
+   "lat": 26.58,
+   "lon": 106.72,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r18"
+   ]
+  },
+  {
+   "id": "i4210164354",
+   "name": "Heartfile",
+   "url": "http://www.heartfile.org/",
+   "city": "Islamabad",
+   "country": "PK",
+   "lat": 33.67,
+   "lon": 73.15,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r21"
+   ]
+  },
+  {
+   "id": "i39343248",
+   "name": "Humboldt-Universität zu Berlin",
+   "url": "https://www.hu-berlin.de/?set_language=en&cl=en",
+   "city": "Berlin",
+   "country": "DE",
+   "lat": 52.52,
+   "lon": 13.41,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r11"
+   ]
+  },
+  {
+   "id": "i4387152864",
+   "name": "IBS Center for Climate Physics",
+   "url": "https://ibsclimate.org",
+   "city": "Busan",
+   "country": "KR",
+   "lat": 35.1,
+   "lon": 129.03,
+   "units": [
+    1
+   ],
+   "readings": [
+    "u1-r14"
+   ]
+  },
+  {
+   "id": "i47508984",
+   "name": "Imperial College London",
+   "url": "https://www.imperial.ac.uk",
+   "city": "London",
+   "country": "GB",
+   "lat": 51.51,
+   "lon": -0.13,
+   "units": [
+    7
+   ],
+   "readings": [
+    "u7-r4"
+   ]
+  },
+  {
+   "id": "i146429904",
+   "name": "Incheon National University",
+   "url": "https://www.inu.ac.kr/",
+   "city": "Incheon",
+   "country": "KR",
+   "lat": 37.46,
+   "lon": 126.71,
+   "units": [
+    7
+   ],
+   "readings": [
+    "u7-r6"
+   ]
+  },
+  {
+   "id": "i59270414",
+   "name": "Indian Institute of Science Bangalore",
+   "url": "https://www.iisc.ac.in/",
+   "city": "Bengaluru",
+   "country": "IN",
+   "lat": 12.97,
+   "lon": 77.59,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r11"
+   ]
+  },
+  {
+   "id": "i94234084",
+   "name": "Indian Institute of Technology Kanpur",
+   "url": "https://www.iitk.ac.in",
+   "city": "Kanpur",
+   "country": "IN",
+   "lat": 26.47,
+   "lon": 80.35,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r1"
+   ]
+  },
+  {
+   "id": "i592451",
+   "name": "Indiana University",
+   "url": "https://www.iu.edu/",
+   "city": "Bloomington",
+   "country": "US",
+   "lat": 39.17,
+   "lon": -86.53,
+   "units": [
+    13
+   ],
+   "readings": [
+    "u13-r5"
+   ]
+  },
+  {
+   "id": "i4210160189",
+   "name": "Institut Polytechnique de Bordeaux",
+   "url": "https://www.bordeaux-inp.fr/en",
+   "city": "Bordeaux",
+   "country": "FR",
+   "lat": 44.84,
+   "lon": -0.58,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r12"
+   ]
+  },
+  {
+   "id": "i4210166444",
+   "name": "Institut de Recherche pour le Développement",
+   "url": "https://en.ird.fr/",
+   "city": "Marseille",
+   "country": "FR",
+   "lat": 43.3,
+   "lon": 5.38,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r1"
+   ]
+  },
+  {
+   "id": "i4210115336",
+   "name": "Institute for African Studies",
+   "url": "http://www.inafran.ru/en/",
+   "city": "Moscow",
+   "country": "RU",
+   "lat": 55.76,
+   "lon": 37.59,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r4"
+   ]
+  },
+  {
+   "id": "i4210104335",
+   "name": "Institute for Basic Science",
+   "url": "https://www.ibs.re.kr",
+   "city": "Daejeon",
+   "country": "KR",
+   "lat": 36.35,
+   "lon": 127.38,
+   "units": [
+    1
+   ],
+   "readings": [
+    "u1-r14"
+   ]
+  },
+  {
+   "id": "i182286215",
+   "name": "Institute of Arctic and Alpine Research",
+   "url": "https://instaar.colorado.edu/",
+   "city": "Boulder",
+   "country": "US",
+   "lat": 40.01,
+   "lon": -105.27,
+   "units": [
+    9
+   ],
+   "readings": [
+    "u9-r2"
+   ]
+  },
+  {
+   "id": "i4210096500",
+   "name": "Institute of Atmospheric Sciences and Climate",
+   "url": "http://www.isac.cnr.it/",
+   "city": "Bologna",
+   "country": "IT",
+   "lat": 44.52,
+   "lon": 11.34,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r12"
+   ]
+  },
+  {
+   "id": "i4210162819",
+   "name": "Institute of Oriental Studies",
+   "url": "http://www.ivran.ru/",
+   "city": "Moscow",
+   "country": "RU",
+   "lat": 55.76,
+   "lon": 37.62,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r12"
+   ]
+  },
+  {
+   "id": "i1289142772",
+   "name": "International Development Research Centre",
+   "url": "https://idrc-crdi.ca",
+   "city": "Ottawa",
+   "country": "CA",
+   "lat": 45.41,
+   "lon": -75.7,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r1"
+   ]
+  },
+  {
+   "id": "i1337321241",
+   "name": "International Federation of Red Cross and Red Crescent Societies",
+   "url": "http://www.ifrc.org/",
+   "city": "Geneva",
+   "country": "CH",
+   "lat": 46.2,
+   "lon": 6.15,
+   "units": [
+    12
+   ],
+   "readings": [
+    "u12-r15"
+   ]
+  },
+  {
+   "id": "i173911158",
+   "name": "Iowa State University",
+   "url": "https://www.iastate.edu",
+   "city": "Ames",
+   "country": "US",
+   "lat": 42.03,
+   "lon": -93.62,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r20"
+   ]
+  },
+  {
+   "id": "i4405252500",
+   "name": "Ivey Business School",
+   "url": "https://www.ivey.uwo.ca",
+   "city": "London",
+   "country": "CA",
+   "lat": 42.98,
+   "lon": -81.23,
+   "units": [
+    6
+   ],
+   "readings": [
+    "u6-r5"
+   ]
+  },
+  {
+   "id": "i159948400",
+   "name": "Jinan University",
+   "url": "https://english.jnu.edu.cn/",
+   "city": "Guangzhou",
+   "country": "CN",
+   "lat": 23.12,
+   "lon": 113.25,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r18"
+   ]
+  },
+  {
+   "id": "i197323543",
+   "name": "Johannes Gutenberg University Mainz",
+   "url": "https://www.uni-mainz.de",
+   "city": "Mainz",
+   "country": "DE",
+   "lat": 49.98,
+   "lon": 8.28,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r20"
+   ]
+  },
+  {
+   "id": "i4210114877",
+   "name": "Johns Hopkins Center for Health Security",
+   "url": "https://www.centerforhealthsecurity.org/",
+   "city": "Baltimore",
+   "country": "US",
+   "lat": 39.34,
+   "lon": -76.66,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r7"
+   ]
+  },
+  {
+   "id": "i4210118689",
+   "name": "Joint Research Centre",
+   "url": "https://ec.europa.eu/jrc/",
+   "city": "Ispra",
+   "country": "IT",
+   "lat": 45.81,
+   "lon": 8.61,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r12"
+   ]
+  },
+  {
+   "id": "i4210155734",
+   "name": "KPMG",
+   "url": "https://home.kpmg/us/en/home.html",
+   "city": "New York",
+   "country": "US",
+   "lat": 40.76,
+   "lon": -73.97,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r9"
+   ]
+  },
+  {
+   "id": "i99464096",
+   "name": "KU Leuven",
+   "url": "https://www.kuleuven.be",
+   "city": "Leuven",
+   "country": "BE",
+   "lat": 50.88,
+   "lon": 4.7,
+   "units": [
+    13
+   ],
+   "readings": [
+    "u13-r4"
+   ]
+  },
+  {
+   "id": "i198105771",
+   "name": "Kasetsart University",
+   "url": "https://www.ku.ac.th/",
+   "city": "Bangkok",
+   "country": "TH",
+   "lat": 13.75,
+   "lon": 100.5,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r1"
+   ]
+  },
+  {
+   "id": "i22299242",
+   "name": "Kyoto University",
+   "url": "http://www.kyoto-u.ac.jp/en",
+   "city": "Kyoto",
+   "country": "JP",
+   "lat": 35.02,
+   "lon": 135.75,
+   "units": [
+    7
+   ],
+   "readings": [
+    "u7-r9"
+   ]
+  },
+  {
+   "id": "i1282311441",
+   "name": "Lawrence Livermore National Laboratory",
+   "url": "https://www.llnl.gov",
+   "city": "Livermore",
+   "country": "US",
+   "lat": 37.68,
+   "lon": -121.77,
+   "units": [
+    9
+   ],
+   "readings": [
+    "u9-r4"
+   ]
+  },
+  {
+   "id": "i153592363",
+   "name": "Lawrence University",
+   "url": "http://www.lawrence.edu/",
+   "city": "Appleton",
+   "country": "US",
+   "lat": 44.26,
+   "lon": -88.4,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r22"
+   ]
+  },
+  {
+   "id": "i2799713863",
+   "name": "Leibniz Institute for Astrophysics Potsdam",
+   "url": "https://www.aip.de/",
+   "city": "Potsdam",
+   "country": "DE",
+   "lat": 52.4,
+   "lon": 13.07,
+   "units": [
+    6
+   ],
+   "readings": [
+    "u6-r14"
+   ]
+  },
+  {
+   "id": "i4210117062",
+   "name": "Leibniz Institute for Tropospheric Research",
+   "url": "https://www.tropos.de/en/",
+   "city": "Leipzig",
+   "country": "DE",
+   "lat": 51.34,
+   "lon": 12.37,
+   "units": [
+    9
+   ],
+   "readings": [
+    "u9-r12"
+   ]
+  },
+  {
+   "id": "i102134673",
+   "name": "Linköping University",
+   "url": "https://liu.se/",
+   "city": "Linköping",
+   "country": "SE",
+   "lat": 58.41,
+   "lon": 15.62,
+   "units": [
+    4
+   ],
+   "readings": [
+    "u4-r13"
+   ]
+  },
+  {
+   "id": "i61544103",
+   "name": "London Business School",
+   "url": "https://www.london.edu/",
+   "city": "London",
+   "country": "GB",
+   "lat": 51.51,
+   "lon": -0.13,
+   "units": [
+    3
+   ],
+   "readings": [
+    "u3-r2"
+   ]
+  },
+  {
+   "id": "i909854389",
+   "name": "London School of Economics and Political Science",
+   "url": "https://www.lse.ac.uk/",
+   "city": "London",
+   "country": "GB",
+   "lat": 51.51,
+   "lon": -0.13,
+   "units": [
+    15
+   ],
+   "readings": [
+    "u15-r7"
+   ]
+  },
+  {
+   "id": "i4210089966",
+   "name": "London School of Hygiene & Tropical Medicine",
+   "url": "http://www.lshtm.ac.uk/",
+   "city": "London",
+   "country": "GB",
+   "lat": 51.51,
+   "lon": -0.13,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r21"
+   ]
+  },
+  {
+   "id": "i8204097",
+   "name": "Ludwig-Maximilians-Universität München",
+   "url": "https://www.lmu.de",
+   "city": "Munich",
+   "country": "DE",
+   "lat": 48.14,
+   "lon": 11.58,
+   "units": [
+    9
+   ],
+   "readings": [
+    "u9-r9"
+   ]
+  },
+  {
+   "id": "i4210087127",
+   "name": "Maladies Infectieuses et Vecteurs: Écologie, Génétique, Évolution et Contrôle",
+   "url": "https://www.mivegec.fr",
+   "city": "Montpellier",
+   "country": "FR",
+   "lat": 43.61,
+   "lon": 3.88,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r1"
+   ]
+  },
+  {
+   "id": "i51158804",
+   "name": "Massey University",
+   "url": "https://www.massey.ac.nz",
+   "city": "Palmerston North",
+   "country": "NZ",
+   "lat": -40.36,
+   "lon": 175.61,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r1"
+   ]
+  },
+  {
+   "id": "i4210098882",
+   "name": "Max Planck - Harvard Research Center for the Archaeoscience of the Ancient Mediterranean",
+   "url": "https://www.archaeoscience.org/",
+   "city": "Jena",
+   "country": "DE",
+   "lat": 50.93,
+   "lon": 11.59,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r20"
+   ]
+  },
+  {
+   "id": "i4210154168",
+   "name": "Max Planck Institute for Biogeochemistry",
+   "url": "https://www.bgc-jena.mpg.de",
+   "city": "Jena",
+   "country": "DE",
+   "lat": 50.93,
+   "lon": 11.59,
+   "units": [
+    12
+   ],
+   "readings": [
+    "u12-r13"
+   ]
+  },
+  {
+   "id": "i4210120221",
+   "name": "Max Planck Institute for Human Development",
+   "url": "https://www.mpib-berlin.mpg.de/en",
+   "city": "Berlin",
+   "country": "DE",
+   "lat": 52.52,
+   "lon": 13.41,
+   "units": [
+    11
+   ],
+   "readings": [
+    "u11-r17"
+   ]
+  },
+  {
+   "id": "i4210163131",
+   "name": "Max Planck Institute for Meteorology",
+   "url": "http://www.mpimet.mpg.de/en/home.html",
+   "city": "Hamburg",
+   "country": "DE",
+   "lat": 53.55,
+   "lon": 9.99,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r12"
+   ]
+  },
+  {
+   "id": "i149899117",
+   "name": "Max Planck Society",
+   "url": "https://www.mpg.de",
+   "city": "Munich",
+   "country": "DE",
+   "lat": 48.14,
+   "lon": 11.58,
+   "units": [
+    12
+   ],
+   "readings": [
+    "u12-r13"
+   ]
+  },
+  {
+   "id": "i5023651",
+   "name": "McGill University",
+   "url": "https://www.mcgill.ca",
+   "city": "Montreal",
+   "country": "CA",
+   "lat": 45.51,
+   "lon": -73.59,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r14"
+   ]
+  },
+  {
+   "id": "i1293035123",
+   "name": "Met Office",
+   "url": "https://www.metoffice.gov.uk/",
+   "city": "Exeter",
+   "country": "GB",
+   "lat": 50.72,
+   "lon": -3.53,
+   "units": [
+    7
+   ],
+   "readings": [
+    "u7-r4"
+   ]
+  },
+  {
+   "id": "i4210114444",
+   "name": "Meta",
+   "url": "https://www.meta.com/",
+   "city": "Menlo Park",
+   "country": "US",
+   "lat": 37.45,
+   "lon": -122.18,
+   "units": [
+    11
+   ],
+   "readings": [
+    "u11-r17"
+   ]
+  },
+  {
+   "id": "i4210110275",
+   "name": "Ministerio de Salud",
+   "url": "http://www.msal.gov.ar/",
+   "city": "Buenos Aires",
+   "country": "AR",
+   "lat": -34.61,
+   "lon": -58.38,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r1"
+   ]
+  },
+  {
+   "id": "i4210093045",
+   "name": "Ministry of Public Health",
+   "url": "https://phs.moph.gov.qa/",
+   "city": "Doha",
+   "country": "QA",
+   "lat": 25.3,
+   "lon": 51.51,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r1"
+   ]
+  },
+  {
+   "id": "i99041443",
+   "name": "Mississippi State University",
+   "url": "https://www.msstate.edu",
+   "city": "Starkville",
+   "country": "US",
+   "lat": 33.45,
+   "lon": -88.82,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r1"
+   ]
+  },
+  {
+   "id": "i4210107808",
+   "name": "NORCE Research AS",
+   "url": "https://www.norceresearch.no",
+   "city": "Bergen",
+   "country": "NO",
+   "lat": 60.39,
+   "lon": 5.32,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r12"
+   ]
+  },
+  {
+   "id": "i4210142913",
+   "name": "National Animal Disease Center",
+   "url": "https://www.ars.usda.gov/midwest-area/ames/nadc/",
+   "city": "Ames",
+   "country": "US",
+   "lat": 42.04,
+   "lon": -93.58,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r20"
+   ]
+  },
+  {
+   "id": "i4405294184",
+   "name": "National Biodiversity Future Center",
+   "url": "https://www.nbfc.it/",
+   "city": "Palermo",
+   "country": "IT",
+   "lat": 38.12,
+   "lon": 13.36,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r12"
+   ]
+  },
+  {
+   "id": "i1321305853",
+   "name": "National Bureau of Economic Research",
+   "url": "https://www.nber.org/",
+   "city": "Cambridge",
+   "country": "US",
+   "lat": 42.38,
+   "lon": -71.11,
+   "units": [
+    15
+   ],
+   "readings": [
+    "u15-r6"
+   ]
+  },
+  {
+   "id": "i31528381",
+   "name": "National Institute of Chemical Physics and Biophysics",
+   "url": "https://kbfi.ee",
+   "city": "Tallinn",
+   "country": "EE",
+   "lat": 59.44,
+   "lon": 24.75,
+   "units": [
+    12
+   ],
+   "readings": [
+    "u12-r12"
+   ]
+  },
+  {
+   "id": "i197940685",
+   "name": "National Oceanography Centre",
+   "url": "https://noc.ac.uk",
+   "city": "Southampton",
+   "country": "GB",
+   "lat": 50.9,
+   "lon": -1.4,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r12"
+   ]
+  },
+  {
+   "id": "i4210155236",
+   "name": "National Research Council",
+   "url": "https://www.cnr.it",
+   "city": "Rome",
+   "country": "IT",
+   "lat": 41.89,
+   "lon": 12.51,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r12"
+   ]
+  },
+  {
+   "id": "i4210088762",
+   "name": "National Solar Observatory",
+   "url": "http://www.nso.edu/",
+   "city": "Boulder",
+   "country": "US",
+   "lat": 40.01,
+   "lon": -105.27,
+   "units": [
+    7
+   ],
+   "readings": [
+    "u7-r9"
+   ]
+  },
+  {
+   "id": "i922237871",
+   "name": "Netherlands Institute for Radio Astronomy",
+   "url": "https://www.astron.nl",
+   "city": "Dwingeloo",
+   "country": "NL",
+   "lat": 52.83,
+   "lon": 6.37,
+   "units": [
+    2
+   ],
+   "readings": [
+    "u2-r3"
+   ]
+  },
+  {
+   "id": "i68260882",
+   "name": "Nevada System of Higher Education",
+   "url": "https://nshe.nevada.edu",
+   "city": "Reno",
+   "country": "US",
+   "lat": 39.53,
+   "lon": -119.81,
+   "units": [
+    9
+   ],
+   "readings": [
+    "u9-r3"
+   ]
+  },
+  {
+   "id": "i4210151139",
+   "name": "New York State College of Veterinary Medicine",
+   "url": "https://www.vet.cornell.edu/",
+   "city": "Ithaca",
+   "country": "US",
+   "lat": 42.44,
+   "lon": -76.5,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r20"
+   ]
+  },
+  {
+   "id": "i32394136",
+   "name": "Northumbria University",
+   "url": "https://www.northumbria.ac.uk/",
+   "city": "Newcastle upon Tyne",
+   "country": "GB",
+   "lat": 54.97,
+   "lon": -1.61,
+   "units": [
+    6
+   ],
+   "readings": [
+    "u6-r15"
+   ]
+  },
+  {
+   "id": "i111979921",
+   "name": "Northwestern University",
+   "url": "https://www.northwestern.edu/",
+   "city": "Evanston",
+   "country": "US",
+   "lat": 42.04,
+   "lon": -87.69,
+   "units": [
+    13
+   ],
+   "readings": [
+    "u13-r4"
+   ]
+  },
+  {
+   "id": "i4210161460",
+   "name": "OpenAI",
+   "url": "https://openai.com/",
+   "city": "San Francisco",
+   "country": "US",
+   "lat": 37.77,
+   "lon": -122.42,
+   "units": [
+    11
+   ],
+   "readings": [
+    "u11-r9"
+   ]
+  },
+  {
+   "id": "i177477856",
+   "name": "Politecnico di Torino",
+   "url": "https://www.polito.it",
+   "city": "Turin",
+   "country": "IT",
+   "lat": 45.07,
+   "lon": 7.69,
+   "units": [
+    6
+   ],
+   "readings": [
+    "u6-r8"
+   ]
+  },
+  {
+   "id": "i130474213",
+   "name": "Pontificia Universidad Católica de Valparaíso",
+   "url": "https://pucv.cl/",
+   "city": "Valparaíso",
+   "country": "CL",
+   "lat": -33.04,
+   "lon": -71.63,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r12"
+   ]
+  },
+  {
+   "id": "i4921948",
+   "name": "Pusan National University",
+   "url": "https://www.pusan.ac.kr",
+   "city": "Busan",
+   "country": "KR",
+   "lat": 35.1,
+   "lon": 129.03,
+   "units": [
+    1
+   ],
+   "readings": [
+    "u1-r14"
+   ]
+  },
+  {
+   "id": "i126231945",
+   "name": "Queen's University Belfast",
+   "url": "https://www.qub.ac.uk",
+   "city": "Belfast",
+   "country": "GB",
+   "lat": 54.6,
+   "lon": -5.93,
+   "units": [
+    9
+   ],
+   "readings": [
+    "u9-r3"
+   ]
+  },
+  {
+   "id": "i160993911",
+   "name": "Queensland University of Technology",
+   "url": "https://www.qut.edu.au/",
+   "city": "Brisbane",
+   "country": "AU",
+   "lat": -27.47,
+   "lon": 153.03,
+   "units": [
+    6
+   ],
+   "readings": [
+    "u6-r3"
+   ]
+  },
+  {
+   "id": "i156914199",
+   "name": "RAND School of Public Policy",
+   "url": "https://www.rand.edu",
+   "city": "Santa Monica",
+   "country": "US",
+   "lat": 34.02,
+   "lon": -118.49,
+   "units": [
+    7
+   ],
+   "readings": [
+    "u7-r3"
+   ]
+  },
+  {
+   "id": "i887968799",
+   "name": "RWTH Aachen University",
+   "url": "https://www.rwth-aachen.de/",
+   "city": "Aachen",
+   "country": "DE",
+   "lat": 50.78,
+   "lon": 6.08,
+   "units": [
+    3
+   ],
+   "readings": [
+    "u3-r4"
+   ]
+  },
+  {
+   "id": "i4210160261",
+   "name": "Research Institute for Humanity and Nature",
+   "url": "https://www.chikyu.ac.jp",
+   "city": "Kyoto",
+   "country": "JP",
+   "lat": 35.02,
+   "lon": 135.75,
+   "units": [
+    9
+   ],
+   "readings": [
+    "u9-r20"
+   ]
+  },
+  {
+   "id": "i4210089875",
+   "name": "Risk Management Solutions",
+   "url": "https://www.rms.com/",
+   "city": "London",
+   "country": "GB",
+   "lat": 51.51,
+   "lon": -0.09,
+   "units": [
+    12
+   ],
+   "readings": [
+    "u12-r20"
+   ]
+  },
+  {
+   "id": "i118636833",
+   "name": "Rockefeller Foundation",
+   "url": "https://www.rockefellerfoundation.org/",
+   "city": "New York",
+   "country": "US",
+   "lat": 40.71,
+   "lon": -74.01,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r21"
+   ]
+  },
+  {
+   "id": "i58077936",
+   "name": "Romanian Academy",
+   "url": "https://academiaromana.ro/",
+   "city": "Bucharest",
+   "country": "RO",
+   "lat": 44.43,
+   "lon": 26.11,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r14"
+   ]
+  },
+  {
+   "id": "i108839631",
+   "name": "Royal Meteorological Institute of Belgium",
+   "url": "https://www.meteo.be",
+   "city": "Brussels",
+   "country": "BE",
+   "lat": 50.85,
+   "lon": 4.35,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r12"
+   ]
+  },
+  {
+   "id": "i65595360",
+   "name": "Royal Roads University",
+   "url": "https://www.royalroads.ca",
+   "city": "Victoria",
+   "country": "CA",
+   "lat": 48.44,
+   "lon": -123.35,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r1"
+   ]
+  },
+  {
+   "id": "i1313323035",
+   "name": "Russian Academy of Sciences",
+   "url": "http://www.ras.ru/",
+   "city": "Moscow",
+   "country": "RU",
+   "lat": 55.75,
+   "lon": 37.62,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r12"
+   ]
+  },
+  {
+   "id": "i1286704778",
+   "name": "Rutherford Appleton Laboratory",
+   "url": "https://www.ukri.org/who-we-are/stfc/facilities/rutherford-appleton-laboratory/",
+   "city": "Didcot",
+   "country": "GB",
+   "lat": 51.61,
+   "lon": -1.24,
+   "units": [
+    7
+   ],
+   "readings": [
+    "u7-r4"
+   ]
+  },
+  {
+   "id": "i4405290975",
+   "name": "Schwartz Reisman Institute for Technology and Society",
+   "url": "https://srinstitute.utoronto.ca",
+   "city": "Toronto",
+   "country": "CA",
+   "lat": 43.71,
+   "lon": -79.4,
+   "units": [
+    11
+   ],
+   "readings": [
+    "u11-r1"
+   ]
+  },
+  {
+   "id": "i260719752",
+   "name": "Scotland's Rural College",
+   "url": "https://www.sruc.ac.uk",
+   "city": "Edinburgh",
+   "country": "GB",
+   "lat": 55.95,
+   "lon": -3.2,
+   "units": [
+    6
+   ],
+   "readings": [
+    "u6-r6"
+   ]
+  },
+  {
+   "id": "i4210127387",
+   "name": "Siberian Branch of the Russian Academy of Sciences",
+   "url": "http://www.sbras.ru/en",
+   "city": "Novosibirsk",
+   "country": "RU",
+   "lat": 55.02,
+   "lon": 82.93,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r20"
+   ]
+  },
+  {
+   "id": "i4853710",
+   "name": "Siberian Federal University",
+   "url": "http://www.sfu-kras.ru/en",
+   "city": "Krasnoyarsk",
+   "country": "RU",
+   "lat": 56.04,
+   "lon": 92.93,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r20"
+   ]
+  },
+  {
+   "id": "i152815399",
+   "name": "Singapore University of Technology and Design",
+   "url": "https://www.sutd.edu.sg",
+   "city": "Singapore",
+   "country": "SG",
+   "lat": 1.29,
+   "lon": 103.85,
+   "units": [
+    11
+   ],
+   "readings": [
+    "u11-r17"
+   ]
+  },
+  {
+   "id": "i136804859",
+   "name": "South African National Space Agency",
+   "url": "http://www.sansa.org.za/",
+   "city": "Pretoria",
+   "country": "ZA",
+   "lat": -25.74,
+   "lon": 28.19,
+   "units": [
+    7
+   ],
+   "readings": [
+    "u7-r4"
+   ]
+  },
+  {
+   "id": "i187400657",
+   "name": "South China Normal University",
+   "url": "https://scnu.edu.cn",
+   "city": "Guangzhou",
+   "country": "CN",
+   "lat": 23.12,
+   "lon": 113.25,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r18"
+   ]
+  },
+  {
+   "id": "i4405256501",
+   "name": "Space Sciences Laboratory",
+   "url": "https://www.ssl.berkeley.edu",
+   "city": "Berkeley",
+   "country": "US",
+   "lat": 37.87,
+   "lon": -122.27,
+   "units": [
+    9
+   ],
+   "readings": [
+    "u9-r3"
+   ]
+  },
+  {
+   "id": "i4210154877",
+   "name": "Stockholm Environment Institute",
+   "url": "https://www.sei.org",
+   "city": "Stockholm",
+   "country": "SE",
+   "lat": 59.33,
+   "lon": 18.07,
+   "units": [
+    6
+   ],
+   "readings": [
+    "u6-r4"
+   ]
+  },
+  {
+   "id": "i48296137",
+   "name": "Sukachev Institute of Forest",
+   "url": "http://forest.akadem.ru/",
+   "city": "Krasnoyarsk",
+   "country": "RU",
+   "lat": 55.99,
+   "lon": 92.76,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r20"
+   ]
+  },
+  {
+   "id": "i185977053",
+   "name": "Swedish Collegium for Advanced Study",
+   "url": "https://www.swedishcollegium.se/",
+   "city": "Uppsala",
+   "country": "SE",
+   "lat": 59.86,
+   "lon": 17.64,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r20"
+   ]
+  },
+  {
+   "id": "i63664421",
+   "name": "Swiss Federal Institute of Aquatic Science and Technology",
+   "url": "https://www.eawag.ch",
+   "city": "Dübendorf",
+   "country": "CH",
+   "lat": 47.4,
+   "lon": 8.62,
+   "units": [
+    9
+   ],
+   "readings": [
+    "u9-r9"
+   ]
+  },
+  {
+   "id": "i62916508",
+   "name": "Technical University of Munich",
+   "url": "https://www.tum.de",
+   "city": "Munich",
+   "country": "DE",
+   "lat": 48.14,
+   "lon": 11.58,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r12"
+   ]
+  },
+  {
+   "id": "i31512782",
+   "name": "Technische Universität Darmstadt",
+   "url": "https://www.tu-darmstadt.de",
+   "city": "Darmstadt",
+   "country": "DE",
+   "lat": 49.87,
+   "lon": 8.65,
+   "units": [
+    7
+   ],
+   "readings": [
+    "u7-r7"
+   ]
+  },
+  {
+   "id": "i874055015",
+   "name": "Teesside University",
+   "url": "https://tees.ac.uk",
+   "city": "Middlesbrough",
+   "country": "GB",
+   "lat": 54.58,
+   "lon": -1.23,
+   "units": [
+    11
+   ],
+   "readings": [
+    "u11-r17"
+   ]
+  },
+  {
+   "id": "i91045830",
+   "name": "Texas A&M University",
+   "url": "https://www.tamu.edu/",
+   "city": "College Station",
+   "country": "US",
+   "lat": 30.63,
+   "lon": -96.33,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r20"
+   ]
+  },
+  {
+   "id": "i4210128584",
+   "name": "The Alan Turing Institute",
+   "url": "https://www.turing.ac.uk",
+   "city": "London",
+   "country": "GB",
+   "lat": 51.51,
+   "lon": -0.13,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r4"
+   ]
+  },
+  {
+   "id": "i4210089923",
+   "name": "The Evolution Institute",
+   "url": "https://evolution-institute.org/",
+   "city": "San Antonio",
+   "country": "US",
+   "lat": 28.31,
+   "lon": -82.34,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r4"
+   ]
+  },
+  {
+   "id": "i204136569",
+   "name": "The Open University",
+   "url": "https://www.open.ac.uk",
+   "city": "Milton Keynes",
+   "country": "GB",
+   "lat": 52.04,
+   "lon": -0.76,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r12"
+   ]
+  },
+  {
+   "id": "i165779595",
+   "name": "The University of Melbourne",
+   "url": "https://www.unimelb.edu.au",
+   "city": "Melbourne",
+   "country": "AU",
+   "lat": -37.81,
+   "lon": 144.96,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r14"
+   ]
+  },
+  {
+   "id": "i165143802",
+   "name": "The University of Queensland",
+   "url": "https://www.uq.edu.au",
+   "city": "Brisbane",
+   "country": "AU",
+   "lat": -27.47,
+   "lon": 153.03,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r1"
+   ]
+  },
+  {
+   "id": "i200437953",
+   "name": "Touro College",
+   "url": "https://www.touro.edu/",
+   "city": "New York",
+   "country": "US",
+   "lat": 40.71,
+   "lon": -74.01,
+   "units": [
+    14
+   ],
+   "readings": [
+    "u14-r10"
+   ]
+  },
+  {
+   "id": "i4210141533",
+   "name": "U.S. National Poultry Research Center",
+   "url": "https://www.ars.usda.gov/southeast-area/athens-ga/us-national-poultry-research-center/",
+   "city": "Athens",
+   "country": "US",
+   "lat": 33.93,
+   "lon": -83.36,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r20"
+   ]
+  },
+  {
+   "id": "i95674353",
+   "name": "UCLouvain",
+   "url": "https://uclouvain.be",
+   "city": "Louvain-la-Neuve",
+   "country": "BE",
+   "lat": 50.67,
+   "lon": 4.61,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r12"
+   ]
+  },
+  {
+   "id": "i4387153084",
+   "name": "UK Health Security Agency",
+   "url": "https://www.gov.uk/government/organisations/uk-health-security-agency",
+   "city": "London",
+   "country": "GB",
+   "lat": 51.51,
+   "lon": -0.13,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r1"
+   ]
+  },
+  {
+   "id": "i31746571",
+   "name": "UNSW Sydney",
+   "url": "https://www.unsw.edu.au/",
+   "city": "Sydney",
+   "country": "AU",
+   "lat": -33.87,
+   "lon": 151.21,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r14"
+   ]
+  },
+  {
+   "id": "i4210112325",
+   "name": "United Nations University-International Institute for Global Health",
+   "url": "http://iigh.unu.edu/",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lat": 3.1,
+   "lon": 101.73,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r21"
+   ]
+  },
+  {
+   "id": "i430641",
+   "name": "United States Air Force Academy",
+   "url": "http://www.usafa.af.mil/",
+   "city": "Colorado Springs",
+   "country": "US",
+   "lat": 39.0,
+   "lon": -104.86,
+   "units": [
+    12
+   ],
+   "readings": [
+    "u12-r12"
+   ]
+  },
+  {
+   "id": "i17974374",
+   "name": "Universidade de São Paulo",
+   "url": "https://www5.usp.br",
+   "city": "São Paulo",
+   "country": "BR",
+   "lat": -23.55,
+   "lon": -46.64,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r12"
+   ]
+  },
+  {
+   "id": "i123044942",
+   "name": "Universitat Autònoma de Barcelona",
+   "url": "https://www.uab.cat",
+   "city": "Cerdanyola del Vallès",
+   "country": "ES",
+   "lat": 41.49,
+   "lon": 2.14,
+   "units": [
+    6
+   ],
+   "readings": [
+    "u6-r3"
+   ]
+  },
+  {
+   "id": "i154425047",
+   "name": "University of Alberta",
+   "url": "https://www.ualberta.ca",
+   "city": "Edmonton",
+   "country": "CA",
+   "lat": 53.55,
+   "lon": -113.47,
+   "units": [
+    7
+   ],
+   "readings": [
+    "u7-r8"
+   ]
+  },
+  {
+   "id": "i887064364",
+   "name": "University of Amsterdam",
+   "url": "https://www.uva.nl",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lat": 52.37,
+   "lon": 4.89,
+   "units": [
+    12
+   ],
+   "readings": [
+    "u12-r17"
+   ]
+  },
+  {
+   "id": "i4432739",
+   "name": "University of Bergen",
+   "url": "https://www4.uib.no/",
+   "city": "Bergen",
+   "country": "NO",
+   "lat": 60.39,
+   "lon": 5.32,
+   "units": [
+    6
+   ],
+   "readings": [
+    "u6-r3"
+   ]
+  },
+  {
+   "id": "i135140700",
+   "name": "University of Bonn",
+   "url": "https://www.uni-bonn.de",
+   "city": "Bonn",
+   "country": "DE",
+   "lat": 50.73,
+   "lon": 7.1,
+   "units": [
+    11
+   ],
+   "readings": [
+    "u11-r17"
+   ]
+  },
+  {
+   "id": "i180437899",
+   "name": "University of Bremen",
+   "url": "https://www.uni-bremen.de/",
+   "city": "Bremen",
+   "country": "DE",
+   "lat": 53.08,
+   "lon": 8.81,
+   "units": [
+    9
+   ],
+   "readings": [
+    "u9-r18"
+   ]
+  },
+  {
+   "id": "i204250578",
+   "name": "University of California, Irvine",
+   "url": "https://uci.edu/",
+   "city": "Irvine",
+   "country": "US",
+   "lat": 33.67,
+   "lon": -117.82,
+   "units": [
+    13
+   ],
+   "readings": [
+    "u13-r4"
+   ]
+  },
+  {
+   "id": "i161318765",
+   "name": "University of California, Los Angeles",
+   "url": "https://www.ucla.edu",
+   "city": "Los Angeles",
+   "country": "US",
+   "lat": 34.05,
+   "lon": -118.24,
+   "units": [
+    9
+   ],
+   "readings": [
+    "u9-r4"
+   ]
+  },
+  {
+   "id": "i180923762",
+   "name": "University of Cologne",
+   "url": "https://uni-koeln.de/",
+   "city": "Cologne",
+   "country": "DE",
+   "lat": 50.93,
+   "lon": 6.95,
+   "units": [
+    7
+   ],
+   "readings": [
+    "u7-r2"
+   ]
+  },
+  {
+   "id": "i2802236040",
+   "name": "University of Colorado System",
+   "url": "https://www.cu.edu/",
+   "city": "Boulder",
+   "country": "US",
+   "lat": 40.01,
+   "lon": -105.27,
+   "units": [
+    6
+   ],
+   "readings": [
+    "u6-r3"
+   ]
+  },
+  {
+   "id": "i140172145",
+   "name": "University of Connecticut",
+   "url": "https://uconn.edu",
+   "city": "Storrs",
+   "country": "US",
+   "lat": 41.81,
+   "lon": -72.25,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r12"
+   ]
+  },
+  {
+   "id": "i98677209",
+   "name": "University of Edinburgh",
+   "url": "https://www.ed.ac.uk",
+   "city": "Edinburgh",
+   "country": "GB",
+   "lat": 55.95,
+   "lon": -3.2,
+   "units": [
+    6
+   ],
+   "readings": [
+    "u6-r6"
+   ]
+  },
+  {
+   "id": "i45084792",
+   "name": "University of Florence",
+   "url": "https://www.unifi.it",
+   "city": "Florence",
+   "country": "IT",
+   "lat": 43.78,
+   "lon": 11.25,
+   "units": [
+    1
+   ],
+   "readings": [
+    "u1-r14"
+   ]
+  },
+  {
+   "id": "i33213144",
+   "name": "University of Florida",
+   "url": "https://www.ufl.edu",
+   "city": "Gainesville",
+   "country": "US",
+   "lat": 29.65,
+   "lon": -82.32,
+   "units": [
+    9
+   ],
+   "readings": [
+    "u9-r9"
+   ]
+  },
+  {
+   "id": "i161046081",
+   "name": "University of Freiburg",
+   "url": "https://www.uni-freiburg.de",
+   "city": "Freiburg im Breisgau",
+   "country": "DE",
+   "lat": 48.0,
+   "lon": 7.85,
+   "units": [
+    11
+   ],
+   "readings": [
+    "u11-r1"
+   ]
+  },
+  {
+   "id": "i165733156",
+   "name": "University of Georgia",
+   "url": "https://www.uga.edu",
+   "city": "Athens",
+   "country": "US",
+   "lat": 33.96,
+   "lon": -83.38,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r15"
+   ]
+  },
+  {
+   "id": "i7882870",
+   "name": "University of Glasgow",
+   "url": "https://www.gla.ac.uk/",
+   "city": "Glasgow",
+   "country": "GB",
+   "lat": 55.87,
+   "lon": -4.26,
+   "units": [
+    7
+   ],
+   "readings": [
+    "u7-r9"
+   ]
+  },
+  {
+   "id": "i881427289",
+   "name": "University of Gothenburg",
+   "url": "https://www.gu.se",
+   "city": "Gothenburg",
+   "country": "SE",
+   "lat": 57.71,
+   "lon": 11.97,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r20"
+   ]
+  },
+  {
+   "id": "i91203450",
+   "name": "University of Haifa",
+   "url": "https://www.haifa.ac.il",
+   "city": "Haifa",
+   "country": "IL",
+   "lat": 32.81,
+   "lon": 35.0,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r5"
+   ]
+  },
+  {
+   "id": "i155765044",
+   "name": "University of Hildesheim",
+   "url": "https://www.uni-hildesheim.de",
+   "city": "Hildesheim",
+   "country": "DE",
+   "lat": 52.15,
+   "lon": 9.95,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r10"
+   ]
+  },
+  {
+   "id": "i889458895",
+   "name": "University of Hong Kong",
+   "url": "https://www.hku.hk",
+   "city": "Pok Fu Lam",
+   "country": "HK",
+   "lat": 22.27,
+   "lon": 114.13,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r18"
+   ]
+  },
+  {
+   "id": "i157725225",
+   "name": "University of Illinois Urbana-Champaign",
+   "url": "https://illinois.edu",
+   "city": "Urbana",
+   "country": "US",
+   "lat": 40.11,
+   "lon": -88.21,
+   "units": [
+    12
+   ],
+   "readings": [
+    "u12-r12"
+   ]
+  },
+  {
+   "id": "i29617571",
+   "name": "University of Indonesia",
+   "url": "https://www.ui.ac.id/",
+   "city": "Depok",
+   "country": "ID",
+   "lat": -6.4,
+   "lon": 106.82,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r1"
+   ]
+  },
+  {
+   "id": "i146416000",
+   "name": "University of Kansas",
+   "url": "https://ku.edu",
+   "city": "Lawrence",
+   "country": "US",
+   "lat": 38.97,
+   "lon": -95.24,
+   "units": [
+    12
+   ],
+   "readings": [
+    "u12-r12"
+   ]
+  },
+  {
+   "id": "i34942010",
+   "name": "University of Kinshasa",
+   "url": "https://www.unikin.ac.cd",
+   "city": "Kinshasa",
+   "country": "CD",
+   "lat": -4.33,
+   "lon": 15.31,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r1"
+   ]
+  },
+  {
+   "id": "i84724731",
+   "name": "University of La Salle",
+   "url": "https://lasalle.edu.co/",
+   "city": "Bogotá",
+   "country": "CO",
+   "lat": 4.61,
+   "lon": -74.08,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r1"
+   ]
+  },
+  {
+   "id": "i230495080",
+   "name": "University of Limerick",
+   "url": "https://www.ul.ie",
+   "city": "Limerick",
+   "country": "IE",
+   "lat": 52.66,
+   "lon": -8.62,
+   "units": [
+    7
+   ],
+   "readings": [
+    "u7-r7"
+   ]
+  },
+  {
+   "id": "i27837315",
+   "name": "University of Michigan",
+   "url": "https://www.umich.edu",
+   "city": "Ann Arbor",
+   "country": "US",
+   "lat": 42.28,
+   "lon": -83.74,
+   "units": [
+    11
+   ],
+   "readings": [
+    "u11-r17"
+   ]
+  },
+  {
+   "id": "i12859529",
+   "name": "University of Nairobi",
+   "url": "http://www.uonbi.ac.ke/",
+   "city": "Nairobi",
+   "country": "KE",
+   "lat": -1.28,
+   "lon": 36.82,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r1"
+   ]
+  },
+  {
+   "id": "i71267560",
+   "name": "University of Naples Federico II",
+   "url": "https://www.unina.it",
+   "city": "Naples",
+   "country": "IT",
+   "lat": 40.85,
+   "lon": 14.27,
+   "units": [
+    1
+   ],
+   "readings": [
+    "u1-r14"
+   ]
+  },
+  {
+   "id": "i142263535",
+   "name": "University of Nottingham",
+   "url": "https://www.nottingham.ac.uk/",
+   "city": "Nottingham",
+   "country": "GB",
+   "lat": 52.95,
+   "lon": -1.15,
+   "units": [
+    9
+   ],
+   "readings": [
+    "u9-r3"
+   ]
+  },
+  {
+   "id": "i80281795",
+   "name": "University of Otago",
+   "url": "http://www.otago.ac.nz/",
+   "city": "Dunedin",
+   "country": "NZ",
+   "lat": -45.87,
+   "lon": 170.5,
+   "units": [
+    9
+   ],
+   "readings": [
+    "u9-r7"
+   ]
+  },
+  {
+   "id": "i98381234",
+   "name": "University of Oulu",
+   "url": "https://www.oulu.fi",
+   "city": "Oulu",
+   "country": "FI",
+   "lat": 65.01,
+   "lon": 25.47,
+   "units": [
+    7
+   ],
+   "readings": [
+    "u7-r9"
+   ]
+  },
+  {
+   "id": "i897542642",
+   "name": "University of Plymouth",
+   "url": "https://www.plymouth.ac.uk/",
+   "city": "Plymouth",
+   "country": "GB",
+   "lat": 50.37,
+   "lon": -4.14,
+   "units": [
+    7
+   ],
+   "readings": [
+    "u7-r12"
+   ]
+  },
+  {
+   "id": "i69552723",
+   "name": "University of Pretoria",
+   "url": "https://www.up.ac.za",
+   "city": "Pretoria",
+   "country": "ZA",
+   "lat": -25.74,
+   "lon": 28.19,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r1"
+   ]
+  },
+  {
+   "id": "i71052956",
+   "name": "University of Reading",
+   "url": "https://www.reading.ac.uk",
+   "city": "Reading",
+   "country": "GB",
+   "lat": 51.46,
+   "lon": -0.97,
+   "units": [
+    12
+   ],
+   "readings": [
+    "u12-r17"
+   ]
+  },
+  {
+   "id": "i5388228",
+   "name": "University of Rochester",
+   "url": "https://www.rochester.edu",
+   "city": "Rochester",
+   "country": "US",
+   "lat": 43.15,
+   "lon": -77.62,
+   "units": [
+    12
+   ],
+   "readings": [
+    "u12-r13"
+   ]
+  },
+  {
+   "id": "i32625721",
+   "name": "University of Saskatchewan",
+   "url": "https://www.usask.ca/",
+   "city": "Saskatoon",
+   "country": "CA",
+   "lat": 52.13,
+   "lon": -106.67,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r11"
+   ]
+  },
+  {
+   "id": "i91136226",
+   "name": "University of Sheffield",
+   "url": "https://www.sheffield.ac.uk",
+   "city": "Sheffield",
+   "country": "GB",
+   "lat": 53.38,
+   "lon": -1.47,
+   "units": [
+    12
+   ],
+   "readings": [
+    "u12-r17"
+   ]
+  },
+  {
+   "id": "i205158640",
+   "name": "University of Skövde",
+   "url": "https://www.his.se",
+   "city": "Skövde",
+   "country": "SE",
+   "lat": 58.39,
+   "lon": 13.85,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r3"
+   ]
+  },
+  {
+   "id": "i16835326",
+   "name": "University of St Andrews",
+   "url": "https://www.st-andrews.ac.uk/",
+   "city": "St Andrews",
+   "country": "GB",
+   "lat": 56.34,
+   "lon": -2.8,
+   "units": [
+    11
+   ],
+   "readings": [
+    "u11-r17"
+   ]
+  },
+  {
+   "id": "i12093191",
+   "name": "University of Stirling",
+   "url": "https://www.stir.ac.uk",
+   "city": "Stirling",
+   "country": "GB",
+   "lat": 56.12,
+   "lon": -3.94,
+   "units": [
+    11
+   ],
+   "readings": [
+    "u11-r17"
+   ]
+  },
+  {
+   "id": "i129801699",
+   "name": "University of Tasmania",
+   "url": "https://www.utas.edu.au",
+   "city": "Hobart",
+   "country": "AU",
+   "lat": -42.88,
+   "lon": 147.33,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r14"
+   ]
+  },
+  {
+   "id": "i155660961",
+   "name": "University of Turku",
+   "url": "https://www.utu.fi",
+   "city": "Turku",
+   "country": "FI",
+   "lat": 60.45,
+   "lon": 22.27,
+   "units": [
+    13
+   ],
+   "readings": [
+    "u13-r4"
+   ]
+  },
+  {
+   "id": "i212119943",
+   "name": "University of Victoria",
+   "url": "https://www.uvic.ca",
+   "city": "Victoria",
+   "country": "CA",
+   "lat": 48.44,
+   "lon": -123.35,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r11"
+   ]
+  },
+  {
+   "id": "i51556381",
+   "name": "University of Virginia",
+   "url": "https://virginia.edu",
+   "city": "Charlottesville",
+   "country": "US",
+   "lat": 38.03,
+   "lon": -78.48,
+   "units": [
+    6
+   ],
+   "readings": [
+    "u6-r8"
+   ]
+  },
+  {
+   "id": "i52099693",
+   "name": "University of York",
+   "url": "https://www.york.ac.uk",
+   "city": "York",
+   "country": "GB",
+   "lat": 53.96,
+   "lon": -1.08,
+   "units": [
+    6
+   ],
+   "readings": [
+    "u6-r6"
+   ]
+  },
+  {
+   "id": "i87074743",
+   "name": "University of the Philippines Diliman",
+   "url": "https://upd.edu.ph/",
+   "city": "Quezon City",
+   "country": "PH",
+   "lat": 14.65,
+   "lon": 121.05,
+   "units": [
+    6
+   ],
+   "readings": [
+    "u6-r14"
+   ]
+  },
+  {
+   "id": "i190249584",
+   "name": "Universität Innsbruck",
+   "url": "https://www.uibk.ac.at",
+   "city": "Innsbruck",
+   "country": "AT",
+   "lat": 47.26,
+   "lon": 11.39,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r20"
+   ]
+  },
+  {
+   "id": "i15057530",
+   "name": "Université de Bordeaux",
+   "url": "https://www.u-bordeaux.fr",
+   "city": "Bordeaux",
+   "country": "FR",
+   "lat": 44.84,
+   "lon": -0.58,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r12"
+   ]
+  },
+  {
+   "id": "i19894307",
+   "name": "Université de Montpellier",
+   "url": "https://umontpellier.fr",
+   "city": "Montpellier",
+   "country": "FR",
+   "lat": 43.61,
+   "lon": 3.88,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r1"
+   ]
+  },
+  {
+   "id": "i195731000",
+   "name": "Université de Versailles Saint-Quentin-en-Yvelines",
+   "url": "https://www.uvsq.fr",
+   "city": "Versailles",
+   "country": "FR",
+   "lat": 48.8,
+   "lon": 2.13,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r12"
+   ]
+  },
+  {
+   "id": "i49663120",
+   "name": "Université du Québec",
+   "url": "https://reseau.uquebec.ca/",
+   "city": "Quebec City",
+   "country": "CA",
+   "lat": 46.81,
+   "lon": -71.21,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r20"
+   ]
+  },
+  {
+   "id": "i190270569",
+   "name": "Université du Québec en Abitibi-Témiscamingue",
+   "url": "https://www.uqat.ca",
+   "city": "Rouyn-Noranda",
+   "country": "CA",
+   "lat": 48.24,
+   "lon": -79.02,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r20"
+   ]
+  },
+  {
+   "id": "i182451676",
+   "name": "Université du Québec à Rimouski",
+   "url": "https://www.uqar.ca",
+   "city": "Rimouski",
+   "country": "CA",
+   "lat": 48.45,
+   "lon": -68.52,
+   "units": [
+    8
+   ],
+   "readings": [
+    "u8-r20"
+   ]
+  },
+  {
+   "id": "i193662353",
+   "name": "Utrecht University",
+   "url": "https://www.uu.nl",
+   "city": "Utrecht",
+   "country": "NL",
+   "lat": 52.09,
+   "lon": 5.12,
+   "units": [
+    5
+   ],
+   "readings": [
+    "u5-r12"
+   ]
+  },
+  {
+   "id": "i4210127509",
+   "name": "Vector Institute",
+   "url": "https://vectorinstitute.ai",
+   "city": "Toronto",
+   "country": "CA",
+   "lat": 43.71,
+   "lon": -79.4,
+   "units": [
+    11
+   ],
+   "readings": [
+    "u11-r1"
+   ]
+  },
+  {
+   "id": "i4210110884",
+   "name": "Vitality Institute",
+   "url": "http://thevitalityinstitute.org/",
+   "city": "New York",
+   "country": "US",
+   "lat": 40.77,
+   "lon": -73.98,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r21"
+   ]
+  },
+  {
+   "id": "i127339705",
+   "name": "Washburn University",
+   "url": "https://www.washburn.edu",
+   "city": "Topeka",
+   "country": "US",
+   "lat": 39.05,
+   "lon": -95.68,
+   "units": [
+    12
+   ],
+   "readings": [
+    "u12-r12"
+   ]
+  },
+  {
+   "id": "i125749732",
+   "name": "Western University",
+   "url": "https://uwo.ca",
+   "city": "London",
+   "country": "CA",
+   "lat": 42.98,
+   "lon": -81.23,
+   "units": [
+    6
+   ],
+   "readings": [
+    "u6-r5"
+   ]
+  },
+  {
+   "id": "i1332460256",
+   "name": "Wildlife Conservation Society",
+   "url": "https://www.wcs.org/",
+   "city": "New York",
+   "country": "US",
+   "lat": 40.71,
+   "lon": -74.01,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r21"
+   ]
+  },
+  {
+   "id": "i1313003366",
+   "name": "Woodwell Climate Research Center",
+   "url": "https://www.woodwellclimate.org/",
+   "city": "Falmouth",
+   "country": "US",
+   "lat": 41.55,
+   "lon": -70.61,
+   "units": [
+    9
+   ],
+   "readings": [
+    "u9-r17"
+   ]
+  },
+  {
+   "id": "i1334329717",
+   "name": "World Bank",
+   "url": "http://www.worldbank.org/",
+   "city": "Washington, DC",
+   "country": "US",
+   "lat": 38.9,
+   "lon": -77.04,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r21"
+   ]
+  },
+  {
+   "id": "i4210105654",
+   "name": "World Health Organization",
+   "url": "http://www.who.int/",
+   "city": "Geneva",
+   "country": "CH",
+   "lat": 46.2,
+   "lon": 6.15,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r1"
+   ]
+  },
+  {
+   "id": "i13005920",
+   "name": "World Vegetable Center",
+   "url": "http://avrdc.org/",
+   "city": "Shanhua",
+   "country": "TW",
+   "lat": 23.13,
+   "lon": 120.29,
+   "units": [
+    6
+   ],
+   "readings": [
+    "u6-r3"
+   ]
+  },
+  {
+   "id": "i1321067030",
+   "name": "Zoological Society of London",
+   "url": "http://www.zsl.org/",
+   "city": "London",
+   "country": "GB",
+   "lat": 51.51,
+   "lon": -0.13,
+   "units": [
+    10
+   ],
+   "readings": [
+    "u10-r1"
+   ]
+  },
+  {
+   "id": "i5124864",
+   "name": "École Polytechnique Fédérale de Lausanne",
+   "url": "https://www.epfl.ch/",
+   "city": "Lausanne",
+   "country": "CH",
+   "lat": 46.52,
+   "lon": 6.63,
+   "units": [
+    11
+   ],
+   "readings": [
+    "u11-r17"
+   ]
+  },
+  {
+   "id": "i9736820",
+   "name": "École de Technologie Supérieure",
+   "url": "https://www.etsmtl.ca",
+   "city": "Montreal",
+   "country": "CA",
+   "lat": 45.51,
+   "lon": -73.59,
+   "units": [
+    7
+   ],
+   "readings": [
+    "u7-r7"
+   ]
+  }
+ ]
+}

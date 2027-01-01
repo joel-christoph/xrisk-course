@@ -1,0 +1,10 @@
+{
+  "name": "xrisk-course-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Server version of the course website",
+  "scripts": { "start": "node app/main.mjs", "test": "node test.mjs" },
+  "engines": { "node": ">=22.13" },
+  "dependencies": { "@simplewebauthn/server": "14.2.1", "nodemailer": "11.4.1" }
+}

@@ -1,0 +1,680 @@
+[
+  {
+    "id": "80k-jobs",
+    "kind": "jobs",
+    "title": "80,000 Hours job board",
+    "url": "https://jobs.80000hours.org/",
+    "place": "Worldwide and online",
+    "who": [
+      "graduates",
+      "researchers"
+    ],
+    "text": "Jobs on large global problems, for example the safety of AI, epidemics and nuclear risk.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "un-careers",
+    "kind": "jobs",
+    "title": "UN Careers",
+    "url": "https://careers.un.org/",
+    "place": "Worldwide",
+    "who": [
+      "students",
+      "graduates",
+      "researchers"
+    ],
+    "text": "Open positions, internships and volunteer work at the United Nations.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "jpo",
+    "kind": "jobs",
+    "title": "Junior Professional Officer Programme",
+    "url": "https://jpo.desa.un.org/",
+    "place": "Worldwide",
+    "who": [
+      "graduates"
+    ],
+    "text": "First jobs at the United Nations that the government of your country pays for.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "who-careers",
+    "kind": "jobs",
+    "title": "Careers at WHO",
+    "url": "https://www.who.int/careers",
+    "place": "Worldwide",
+    "who": [
+      "students",
+      "graduates",
+      "researchers"
+    ],
+    "text": "Positions and internships at the World Health Organization, for example in the work on epidemics and emergencies.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "au-careers",
+    "kind": "jobs",
+    "title": "African Union careers",
+    "url": "https://jobs.au.int/",
+    "place": "Africa",
+    "who": [
+      "graduates",
+      "researchers"
+    ],
+    "text": "Positions and fellowships of the African Union, also at its health agency Africa CDC.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "eu-careers",
+    "kind": "jobs",
+    "title": "EU Careers",
+    "url": "https://eu-careers.europa.eu/index_en",
+    "place": "European Union",
+    "who": [
+      "students",
+      "graduates",
+      "researchers"
+    ],
+    "text": "Jobs and traineeships at the institutions of the European Union.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "aa-io",
+    "kind": "jobs",
+    "title": "Internationale Organisationen und EU",
+    "url": "https://www.auswaertiges-amt.de/de/karriere/io",
+    "place": "In German",
+    "who": [
+      "students",
+      "graduates",
+      "researchers"
+    ],
+    "text": "The German Foreign Office helps Germans who want to work for the UN, the EU or another international organization.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "euraxess",
+    "kind": "jobs",
+    "title": "EURAXESS",
+    "url": "https://euraxess.ec.europa.eu/jobs/search",
+    "place": "Europe",
+    "who": [
+      "graduates",
+      "researchers"
+    ],
+    "text": "Research jobs and fellowships in Europe.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "reliefweb",
+    "kind": "jobs",
+    "title": "ReliefWeb Jobs",
+    "url": "https://reliefweb.int/jobs",
+    "place": "Worldwide",
+    "who": [
+      "graduates",
+      "researchers"
+    ],
+    "text": "Jobs in disaster relief and preparation for disasters.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "bluedot",
+    "kind": "training",
+    "title": "BlueDot Impact",
+    "url": "https://bluedot.org/courses",
+    "place": "Online, free",
+    "who": [
+      "students",
+      "graduates",
+      "researchers"
+    ],
+    "text": "Short courses in small groups on AI and biosecurity.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "disarmament-education",
+    "kind": "training",
+    "title": "Disarmament Education Dashboard",
+    "url": "https://www.disarmamenteducation.org/",
+    "place": "Online, free",
+    "who": [
+      "students",
+      "graduates"
+    ],
+    "text": "Courses of the United Nations on nuclear, chemical and biological weapons.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "complexity-explorer",
+    "kind": "training",
+    "title": "Complexity Explorer",
+    "url": "https://www.complexityexplorer.org/",
+    "place": "Online",
+    "who": [
+      "students",
+      "graduates",
+      "researchers"
+    ],
+    "text": "Courses of the Santa Fe Institute on complex systems.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "mphil-cambridge",
+    "kind": "training",
+    "title": "MPhil in Global Risk and Resilience",
+    "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/iethmpgrr",
+    "place": "Cambridge, 9 months full time",
+    "who": [
+      "graduates"
+    ],
+    "text": "Master’s degree of the Centre for the Study of Existential Risk.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "era",
+    "kind": "training",
+    "title": "ERA Fellowship",
+    "url": "https://erafellowship.org/fellowship",
+    "place": "Cambridge, 10 weeks, paid",
+    "who": [
+      "students",
+      "graduates",
+      "researchers"
+    ],
+    "text": "Research project on the risks of advanced AI with a mentor.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "govai",
+    "kind": "training",
+    "title": "GovAI fellowships",
+    "url": "https://www.governance.ai/opportunities",
+    "place": "London and Washington, DC, paid",
+    "who": [
+      "graduates",
+      "researchers"
+    ],
+    "text": "Three months of research on the governance of AI.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "mats",
+    "kind": "training",
+    "title": "MATS",
+    "url": "https://www.matsprogram.org/",
+    "place": "Berkeley and London, paid",
+    "who": [
+      "graduates",
+      "researchers"
+    ],
+    "text": "Research with experienced mentors on the safety and governance of AI.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "pivotal",
+    "kind": "training",
+    "title": "Pivotal Research Fellowship",
+    "url": "https://www.pivotal-research.org/fellowships/ai-safety-fellowship",
+    "place": "London, 15 weeks, paid",
+    "who": [
+      "graduates",
+      "researchers"
+    ],
+    "text": "Research on the safety of AI with a mentor.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "spar",
+    "kind": "training",
+    "title": "SPAR",
+    "url": "https://sparai.org/",
+    "place": "Online, part time",
+    "who": [
+      "students",
+      "graduates",
+      "researchers"
+    ],
+    "text": "Three months of research on AI in a small team with a mentor.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "iaps",
+    "kind": "training",
+    "title": "IAPS AI Policy Fellowship",
+    "url": "https://www.iaps.ai/fellowship",
+    "place": "Washington, DC, London or online, paid",
+    "who": [
+      "graduates",
+      "researchers"
+    ],
+    "text": "For people from different professions who want to work on AI policy.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "talos",
+    "kind": "training",
+    "title": "Talos Fellowship",
+    "url": "https://www.talosnetwork.org/",
+    "place": "Europe",
+    "who": [
+      "graduates"
+    ],
+    "text": "Prepares people for work on AI policy in Europe and finds them a place at a think tank or a public institution.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "ilina",
+    "kind": "training",
+    "title": "ILINA Program",
+    "url": "https://www.ilinaprogram.org/",
+    "place": "Nairobi and online",
+    "who": [
+      "students",
+      "graduates"
+    ],
+    "text": "Seminar and paid research fellowship on AI and global catastrophic risks, above all for people from Africa.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "allfed",
+    "kind": "training",
+    "title": "ALLFED, careers and volunteering",
+    "url": "https://allfed.info/careers/",
+    "place": "Online",
+    "who": [
+      "students",
+      "graduates",
+      "researchers"
+    ],
+    "text": "Research on food after a global catastrophe, also as a volunteer.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "stipendium-plus",
+    "kind": "funding",
+    "title": "Stipendium Plus",
+    "url": "https://stipendiumplus.de/",
+    "place": "Germany, in German",
+    "who": [
+      "students",
+      "graduates"
+    ],
+    "text": "The thirteen German foundations that support students and doctoral candidates.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "daad",
+    "kind": "funding",
+    "title": "DAAD scholarship database",
+    "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
+    "place": "Germany and worldwide",
+    "who": [
+      "students",
+      "graduates",
+      "researchers"
+    ],
+    "text": "Scholarships for study and research in Germany and abroad.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "gates-cambridge",
+    "kind": "funding",
+    "title": "Gates Cambridge",
+    "url": "https://www.gatescambridge.org/",
+    "place": "Cambridge",
+    "who": [
+      "graduates"
+    ],
+    "text": "Scholarships for a master’s or doctoral degree in Cambridge for people from all countries except the United Kingdom.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "dsf",
+    "kind": "funding",
+    "title": "German Foundation for Peace Research",
+    "url": "https://bundesstiftung-friedensforschung.de/",
+    "place": "Germany",
+    "who": [
+      "graduates",
+      "researchers"
+    ],
+    "text": "Grants for research on peace, war and arms control.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "vw",
+    "kind": "funding",
+    "title": "Volkswagen Foundation",
+    "url": "https://www.volkswagenstiftung.de/en",
+    "place": "Germany",
+    "who": [
+      "researchers"
+    ],
+    "text": "Large private foundation for research, also across disciplines.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "dfg",
+    "kind": "funding",
+    "title": "German Research Foundation (DFG)",
+    "url": "https://www.dfg.de/en/research-funding",
+    "place": "Germany",
+    "who": [
+      "researchers"
+    ],
+    "text": "Grants for research projects and networks at German universities.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "humboldt",
+    "kind": "funding",
+    "title": "Alexander von Humboldt Foundation",
+    "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes",
+    "place": "Germany and worldwide",
+    "who": [
+      "researchers"
+    ],
+    "text": "Fellowships for researchers from abroad who want to work in Germany and for researchers in Germany who want to go abroad.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "msca",
+    "kind": "funding",
+    "title": "Marie Skłodowska-Curie Actions",
+    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/",
+    "place": "European Union",
+    "who": [
+      "graduates",
+      "researchers"
+    ],
+    "text": "Doctoral networks and postdoctoral fellowships of the European Union.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "eu-portal",
+    "kind": "funding",
+    "title": "EU Funding and Tenders Portal",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/",
+    "place": "European Union",
+    "who": [
+      "researchers"
+    ],
+    "text": "All calls of Horizon Europe and other programmes of the European Union.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "coefficient",
+    "kind": "funding",
+    "title": "Coefficient Giving",
+    "url": "https://coefficientgiving.org/",
+    "place": "Worldwide",
+    "who": [
+      "graduates",
+      "researchers"
+    ],
+    "text": "Large funder in the United States, formerly Open Philanthropy. It supports work on AI, epidemics and other catastrophic risks.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "bluedot-grants",
+    "kind": "funding",
+    "title": "BlueDot Impact, grants",
+    "url": "https://bluedot.org/grants",
+    "place": "Worldwide, with exceptions",
+    "who": [
+      "students",
+      "graduates",
+      "researchers"
+    ],
+    "text": "Grants for projects, for new organizations and for people who change to a job in AI safety or biosecurity. You do not need a BlueDot course. People in some countries cannot apply, for example in China, India and Russia.",
+    "checked": "2027-01-01",
+    "approved": false
+  },
+  {
+    "id": "taif",
+    "kind": "funding",
+    "title": "Transformative AI Fund",
+    "url": "https://funds.effectivealtruism.org/funds/transformative-ai",
+    "place": "Worldwide",
+    "who": [
+      "students",
+      "graduates",
+      "researchers"
+    ],
+    "text": "Grants for persons and new organizations. It replaced the Long-Term Future Fund.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "fli-grants",
+    "kind": "funding",
+    "title": "Future of Life Institute, grants and fellowships",
+    "url": "https://futureoflife.org/our-work/grantmaking-work/",
+    "place": "Worldwide",
+    "who": [
+      "graduates",
+      "researchers"
+    ],
+    "text": "Grants for projects and fellowships for doctoral candidates and postdoctoral researchers.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "sff",
+    "kind": "funding",
+    "title": "Survival and Flourishing Fund",
+    "url": "https://survivalandflourishing.fund/",
+    "place": "Worldwide",
+    "who": [
+      "researchers"
+    ],
+    "text": "Grants for organizations that work on the long-term survival of humanity.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "ploughshares",
+    "kind": "funding",
+    "title": "Ploughshares",
+    "url": "https://ploughshares.org/",
+    "place": "Worldwide",
+    "who": [
+      "researchers"
+    ],
+    "text": "Grants for work against nuclear weapons.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "hagen",
+    "kind": "advice",
+    "title": "Student advisory service in Hagen",
+    "url": "https://www.fernuni-hagen.de/studium/studienberatung/index.shtml",
+    "place": "Hagen, in German",
+    "who": [
+      "students"
+    ],
+    "text": "Questions about your studies at FernUniversität in Hagen.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "effective-thesis",
+    "kind": "advice",
+    "title": "Effective Thesis",
+    "url": "https://www.effectivethesis.org/",
+    "place": "Online, free",
+    "who": [
+      "students",
+      "graduates"
+    ],
+    "text": "Helps students to find a thesis topic that matters.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "80k-guide",
+    "kind": "advice",
+    "title": "80,000 Hours career guide",
+    "url": "https://80000hours.org/career-guide/",
+    "place": "Online, free",
+    "who": [
+      "students",
+      "graduates",
+      "researchers"
+    ],
+    "text": "How to find work that is right for you and helps with large problems. It is a reading of the closing session.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "80k-advice",
+    "kind": "advice",
+    "title": "80,000 Hours career advice",
+    "url": "https://80000hours.org/speak-with-us/",
+    "place": "Online, free",
+    "who": [
+      "graduates",
+      "researchers"
+    ],
+    "text": "Individual conversations about work on the safety and governance of AI.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "probably-good",
+    "kind": "advice",
+    "title": "Probably Good",
+    "url": "https://probablygood.org/",
+    "place": "Online, free",
+    "who": [
+      "students",
+      "graduates",
+      "researchers"
+    ],
+    "text": "Career guides and conversations for people with different ideas of what matters.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "aisafety-com",
+    "kind": "advice",
+    "title": "AISafety.com",
+    "url": "https://aisafety.com/",
+    "place": "Online",
+    "who": [
+      "students",
+      "graduates",
+      "researchers"
+    ],
+    "text": "Lists of courses, communities, funders and events on the safety of AI.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "isyp",
+    "kind": "community",
+    "title": "International Student/Young Pugwash",
+    "url": "https://isyp.org/",
+    "place": "Worldwide",
+    "who": [
+      "students",
+      "graduates"
+    ],
+    "text": "Network of students and young professionals on science, ethics and security.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "ctbto-youth",
+    "kind": "community",
+    "title": "CTBTO Youth Group",
+    "url": "https://ctbtyoungleaders.org/",
+    "place": "Worldwide",
+    "who": [
+      "students",
+      "graduates"
+    ],
+    "text": "For young people who want to work for a world without nuclear tests.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "saige",
+    "kind": "community",
+    "title": "Safe AI Germany",
+    "url": "https://safeaigermany.org/",
+    "place": "Germany",
+    "who": [
+      "students",
+      "graduates",
+      "researchers"
+    ],
+    "text": "Events, workshops and fellowships on the risks of AI.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "ea-forum",
+    "kind": "community",
+    "title": "Effective Altruism Forum",
+    "url": "https://forum.effectivealtruism.org/",
+    "place": "Online",
+    "who": [
+      "students",
+      "graduates",
+      "researchers"
+    ],
+    "text": "Discussions, many of them about global catastrophic risks, with a list of events and positions.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "ea-global",
+    "kind": "community",
+    "title": "EA Global conferences",
+    "url": "https://www.effectivealtruism.org/ea-global",
+    "place": "Several cities",
+    "who": [
+      "graduates",
+      "researchers"
+    ],
+    "text": "Conferences where many people who work on global risks meet.",
+    "checked": "2026-12-31",
+    "approved": false
+  }
+]

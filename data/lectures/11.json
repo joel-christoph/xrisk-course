@@ -1,0 +1,86 @@
+{
+ "unit": 11,
+ "version": 1,
+ "at": "2026-12-31",
+ "seconds": 922.4,
+ "media": "media/unit-11/91a6d292/",
+ "captions": "ready",
+ "chapters": [
+  {
+   "t": 0,
+   "title": "Welcome"
+  },
+  {
+   "t": 50.5,
+   "title": "What to read for this unit"
+  },
+  {
+   "t": 83.9,
+   "title": "What's in this unit?"
+  },
+  {
+   "t": 99.1,
+   "title": "The builders’ warning"
+  },
+  {
+   "t": 149.9,
+   "title": "Four roles of AI"
+  },
+  {
+   "t": 200.4,
+   "title": "What is advanced AI?"
+  },
+  {
+   "t": 290.6,
+   "title": "Three risk pathways"
+  },
+  {
+   "t": 340.5,
+   "title": "Misalignment"
+  },
+  {
+   "t": 424.3,
+   "title": "Misuse and structural failure"
+  },
+  {
+   "t": 501,
+   "title": "The intelligence explosion"
+  },
+  {
+   "t": 557.6,
+   "title": "AI 2027"
+  },
+  {
+   "t": 626.5,
+   "title": "The institutional response"
+  },
+  {
+   "t": 687.3,
+   "title": "Two open questions"
+  },
+  {
+   "t": 740.4,
+   "title": "Back to the warning"
+  },
+  {
+   "t": 791.8,
+   "title": "Reflection questions"
+  },
+  {
+   "t": 819.2,
+   "title": "Answers and next units"
+  },
+  {
+   "t": 869.5,
+   "title": "So, what did we learn?"
+  },
+  {
+   "t": 905.5,
+   "title": "Contact"
+  },
+  {
+   "t": 917.4,
+   "title": "End"
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+  "number": 4,
+  "discipline": "Psychology",
+  "question": "How can we understand dangerous cognitive biases and human behaviour?",
+  "lecturer": "christoph",
+  "introduction": [
+    "Given the rich history of catastrophic events surveyed in Unit 8 and the statistical tools available from Unit 3, one might assume that we are conscious of the potential of future events and approach them “rationally” using so-called expected utility reasoning. This is a framework for decision-making in the face of uncertainty, according to which a rational person chooses the option with the best expected outcome, calculated by multiplying the subjective value (utility) of each possible outcome by its probability of occurring and adding those values together.",
+    "However, human cognition is poorly suited to applying such reasoning to catastrophic risk, and this unit examines why. Amos Tversky and Daniel Kahneman set out the <strong>heuristics and biases</strong> that distort judgement under uncertainty, and their <strong>prospect theory</strong> shows how people stray from expected-utility reasoning when probabilities and stakes are extreme. Paul Slovic’s work further explains <strong>psychic numbing</strong> and <strong>scope insensitivity</strong> in response to mass mortality events, where the level of human concern is incapable of scaling in proportion to the number of lives at stake.",
+    "The unit then moves from individual cognition to the social level, where group dynamics can degrade collective judgement. Irving Janis’s account of <strong>groupthink</strong> shows how, under certain conditions, cohesive groups can suppress dissent and consequently arrive at poor decisions, a pattern directly relevant to how governments and institutions handle catastrophic threats.",
+    "Cass Sunstein applies the availability heuristic, showing how the ease of recalling an example, rather than its actual likelihood, drives public concern about hazards such as climate change. The unit then surveys what these phenomena mean not only for risk assessment, but also for risk communication. Slovic’s foundational account of <strong>risk perception</strong>, together with his studies of identifiable victims and of iconic disaster imagery, shows how framing and emotion, not data alone, shape whether people treat a distant threat as real, which sets up the unit’s focus on how catastrophic risk should be presented.",
+    "Carol Cohn found the same effect produced deliberately rather than by cognition. Spending a year among nuclear strategists and analysing their vocabulary, in which a warhead is referred to as a re-entry vehicle and then as an RV, and the destroyed target becomes a footprint, she argues that euphemisms allow people to plan mass death as professional work, and that this language can articulate the position of those using the weapons but never that of the people beneath the weapons.",
+    "The unit so far treats people who misjudge a risk they did not choose. A smaller group would welcome the catastrophe. Torres sets out several types of such agent, among them apocalyptic movements and actors following idiosyncratic beliefs, and argues that the psychology of the agent deserves as much attention as the capability of the tool.",
+    "Individual and social psychology explain how humans misjudge catastrophic risk. The next unit shifts scale entirely, from how people perceive risk to how coupled physical, ecological, and economic systems generate it, often in ways that no individual decision controls."
+  ],
+  "required": [
+    {
+      "id": "u4-r1",
+      "text": "Janis, I. L. (1971). Groupthink. <em>Psychology Today</em>, 5(6), 43–46. <a href=\"https://agcommtheory.pbworks.com/f/GroupThink.pdf\">https://agcommtheory.pbworks.com/f/GroupThink.pdf</a> (Free access)",
+      "kind": "essays"
+    },
+    {
+      "id": "u4-r2",
+      "text": "Tversky, A., &amp; Kahneman, D. (1974). Judgment under Uncertainty: Heuristics and Biases. <em>Science</em>, 185(4157), 1124–1131. <a href=\"https://doi.org/10.1126/science.185.4157.1124\">https://doi.org/10.1126/science.185.4157.1124</a> (Access via university library)"
+    },
+    {
+      "id": "u4-r3",
+      "text": "Slovic, P. (2007). If I Look at the Mass I Will Never Act: Psychic Numbing and Genocide. <em>Judgment and Decision Making</em>, 2(2), 79–95. <a href=\"https://doi.org/10.1017/S1930297500000061\">https://doi.org/10.1017/S1930297500000061</a> (Open access)"
+    },
+    {
+      "id": "u4-r4",
+      "text": "Slovic, P. (1987). Perception of Risk. <em>Science</em>, 236(4799), 280–285. <a href=\"https://doi.org/10.1126/science.3563507\">https://doi.org/10.1126/science.3563507</a> (Access via university library)"
+    },
+    {
+      "id": "u4-r5",
+      "text": "Sunstein, C. R. (2006). The Availability Heuristic, Intuitive Cost-Benefit Analysis, and Climate Change. <em>Climatic Change</em>, 77(1–2), 195–210. <a href=\"https://doi.org/10.1007/s10584-006-9073-y\">https://doi.org/10.1007/s10584-006-9073-y</a> (Open access)"
+    },
+    {
+      "id": "u4-r6",
+      "text": "Cohn, C. (1987). Sex and Death in the Rational World of Defense Intellectuals. <em>Signs: Journal of Women in Culture and Society</em>, 12(4), 687–718. <a href=\"https://doi.org/10.1086/494362\">https://doi.org/10.1086/494362</a> (Access via university library)"
+    }
+  ],
+  "further": [
+    {
+      "theme": "",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u4-r7",
+          "text": "Caviola, L., Coleman, M., Lewis, J., &amp; Winter, C. (2024). Crying wolf: Warning about societal risks can be reputationally risky. <em>PsyArXiv</em>. <a href=\"https://doi.org/10.31234/osf.io/gtr53\">https://doi.org/10.31234/osf.io/gtr53</a> (Free access)"
+        },
+        {
+          "id": "u4-r8",
+          "text": "Coleman, M., Caviola, L., Lewis, J., &amp; Goodwin, G. P. (2026). Lay beliefs about the badness, likelihood, and importance of human extinction. <em>Scientific Reports</em>, 16, 10020. <a href=\"https://doi.org/10.1038/s41598-026-39070-w\">https://doi.org/10.1038/s41598-026-39070-w</a> (Open access)"
+        },
+        {
+          "id": "u4-r9",
+          "text": "Gigerenzer, G. (2002). <em>Reckoning with Risk: Learning to Live with Uncertainty</em>. Penguin. Chapters 1–3 (pp. 7–33). <a href=\"https://www.penguin.co.uk/books/26623/reckoning-with-risk-by-gerd-gigerenzer/9780140297867\">https://www.penguin.co.uk/books/26623/reckoning-with-risk-by-gerd-gigerenzer/9780140297867</a> (Access via university library)"
+        },
+        {
+          "id": "u4-r10",
+          "text": "Kahneman, D., &amp; Tversky, A. (1979). Prospect Theory: An Analysis of Decision Under Risk. <em>Econometrica</em>, 47(2), 263–291. <a href=\"https://doi.org/10.2307/1914185\">https://doi.org/10.2307/1914185</a> (Open access)"
+        },
+        {
+          "id": "u4-r11",
+          "text": "Lewis, J., Allen, C., Winter, C., &amp; Caviola, L. (2024). It only takes one: The psychology of unilateral decisions. <em>PsyArXiv</em>. <a href=\"https://doi.org/10.31234/osf.io/t8eb2\">https://doi.org/10.31234/osf.io/t8eb2</a> (Free access)"
+        },
+        {
+          "id": "u4-r12",
+          "text": "Schubert, S., Caviola, L., &amp; Faber, N. S. (2019). The Psychology of Existential Risk: Moral Judgments about Human Extinction. <em>Scientific Reports</em>, 9, 15100. https://doi.org/10.1038/s41598-019-50145-9 (Open access)"
+        },
+        {
+          "id": "u4-r13",
+          "text": "Slovic, P., Västfjäll, D., Erlandsson, A., &amp; Gregory, R. (2017). Iconic Photographs and the Ebb and Flow of Empathic Response to Humanitarian Disasters. <em>Proceedings of the National Academy of Sciences</em>, 114(4), 640–644. <a href=\"https://doi.org/10.1073/pnas.1613977114\">https://doi.org/10.1073/pnas.1613977114</a> (Open access)"
+        },
+        {
+          "id": "u4-r14",
+          "text": "Supran, G., Rahmstorf, S., &amp; Oreskes, N. (2023). Assessing ExxonMobil's global warming projections. <em>Science</em>, 379(6628), eabk0063. https://doi.org/10.1126/science.abk0063 (Open access)"
+        },
+        {
+          "id": "u4-r15",
+          "text": "Talks at Google (2021). <em>Paul Slovic: Confronting the Deadly Arithmetic of Compassion</em> (video, 50 minutes). YouTube. <a href=\"https://www.youtube.com/watch?v=VVslwDOO5kM\">https://www.youtube.com/watch?v=VVslwDOO5kM</a> (Open access)",
+          "media": "video"
+        },
+        {
+          "id": "u4-r16",
+          "text": "Torres, É. P. (2018). Who would destroy the world? Omnicidal agents and related phenomena. <em>Aggression and Violent Behavior</em>, 39, 129–138. https://doi.org/10.1016/j.avb.2018.02.002 (Access via university library)"
+        },
+        {
+          "id": "u4-r17",
+          "text": "Yudkowsky, E. (2008). Cognitive biases potentially affecting judgement of global risks. In N. Bostrom &amp; M. M. Ćirković (Eds.), <em>Global catastrophic risks</em> (pp. 91–119). Oxford University Press. <a href=\"https://doi.org/10.1093/oso/9780198570509.003.0009\">https://doi.org/10.1093/oso/9780198570509.003.0009</a> (Access via university library)"
+        }
+      ]
+    },
+    {
+      "theme": "Recommended fiction",
+      "level": 1,
+      "readings": [
+        {
+          "id": "u4-r18",
+          "text": "“Don’t Look Up” (McKay, 2021, film). Available on streaming services (e.g. Netflix). https://www.netflix.com/title/81252357 (Commercial access)",
+          "media": "video"
+        },
+        {
+          "id": "u4-r19",
+          "text": "Forster, E. M. (1909). The Machine Stops. <em>The Oxford and Cambridge Review</em>. (Public domain)"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "u4-q1",
+      "text": "Tversky and Kahneman show that even experts fall for predictable biases. Should we still trust expert probability estimates for catastrophic risk, and what would make you trust them more?"
+    },
+    {
+      "id": "u4-q2",
+      "text": "“One death is a tragedy; a million is a statistic” reflects Slovic’s work on psychic numbing. How might climate or AI communication be designed to counter scope insensitivity?"
+    },
+    {
+      "id": "u4-q3",
+      "text": "Slovic shows that a single identifiable victim can move us more than statistics about millions. How might this finding change the way the rest of this course presents catastrophic numbers to you?"
+    },
+    {
+      "id": "u4-q4",
+      "text": "Cohn argues that the vocabulary of nuclear strategy makes mass death thinkable by removing the people from it. Find one term used in AI safety or biosecurity today that does the same work."
+    }
+  ]
+}

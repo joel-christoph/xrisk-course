@@ -1,0 +1,59 @@
+name: Change a video into our own player
+# The team area pastes a Google Drive link and saves a request in data/queue/. This workflow fetches the video, converts it,
+# makes captions and encrypts everything. Until it has finished, the page shows the Google player.
+# It needs the repository secret COURSE_KEY. The page "Set-up" in the team area shows how to add it.
+on:
+  push:
+    branches: [main]
+    paths: ['data/queue/*.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: lecture
+jobs:
+  lecture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      COURSE_KEY: ${{ secrets.COURSE_KEY }}
+      WORK: /tmp/lecture
+      WHISPER: /tmp/whisper.cpp
+      MODEL: small.en
+    steps:
+      - name: Open the website files
+        uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Check the link and the key
+        run: node tools/lecture.mjs check
+      - name: Install the programs
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install --quiet gdown
+          git clone --quiet --depth 1 https://github.com/ggml-org/whisper.cpp "$WHISPER"
+          cmake -S "$WHISPER" -B "$WHISPER/build" -DCMAKE_BUILD_TYPE=Release > /dev/null
+          cmake --build "$WHISPER/build" -j --target whisper-cli > /dev/null
+          bash "$WHISPER/models/download-ggml-model.sh" "$MODEL" "$WHISPER/models"
+      - name: Fetch the video from Google Drive
+        run: node tools/lecture.mjs fetch
+      - name: Convert the video
+        run: node tools/lecture.mjs convert
+      - name: Make the captions
+        run: node tools/lecture.mjs captions
+      - name: Encrypt the lecture
+        id: save
+        run: node tools/lecture.mjs save
+      - name: Publish the page
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "Course website"
+          git config user.email "x-risk@fernuni-hagen.de"
+          git add -A data media
+          git commit -q -m "Own player for the video of Unit ${{ steps.save.outputs.unit }}"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+          gh workflow run site.yml
+          if [ "${{ steps.save.outputs.more }}" = "true" ]; then gh workflow run lecture.yml; fi

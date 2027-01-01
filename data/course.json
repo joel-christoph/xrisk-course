@@ -1,0 +1,168 @@
+{
+  "title": "Global Catastrophic and Existential Risk to Humanity",
+  "short": "Global Catastrophic and Existential Risk",
+  "module": "55319",
+  "university": "FernUniversität in Hagen",
+  "email": "x-risk@fernuni-hagen.de",
+  "officialPage": "https://www.fernuni-hagen.de/eastasianlaw/existential-risks-to-humanity.shtml",
+  "address": "https://joelchristoph.org/xrisk-course/",
+  "draftBy": "christoph",
+  "moduleDescription": "https://www.fernuni-hagen.de/ostasienrecht/docs/modulbeschreibung_x-risk_v6.0.pdf",
+  "timeZone": "Europe/Berlin",
+  "credits": 10,
+  "places": 25,
+  "currentSemester": "2027-summer",
+  "idea": "Environmental, technological and political dangers interact and make each other worse. No single discipline can explain them. Each of the 16 units looks at the problem through one discipline and also shows the limits of that discipline.",
+  "syllabus": {
+    "version": "1.6",
+    "date": "2026-12-31",
+    "before": {
+      "version": "1.5",
+      "date": "2026-10-06"
+    },
+    "changes": "language, individual statements, references and links",
+    "published": {
+      "version": "1.4",
+      "doi": "10.5281/zenodo.23165498",
+      "year": 2026,
+      "publisher": "Zenodo",
+      "title": "Global Catastrophic and Existential Risk to Humanity: Course Syllabus"
+    },
+    "authors": [
+      "Weitzdörfer, Julius",
+      "Jehn, Florian Ulrich",
+      "Christoph, Joel Naoki",
+      "Jawinski, Felix",
+      "Beard, S. J."
+    ],
+    "licence": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "topics": [
+      "The course takes a holistic and intersectional approach to existential and global catastrophic risk and the associated extreme events, based on the understanding that we are living in a world in which environmental risk drivers, technological risk drivers, and political risk drivers all interact. The course also takes an interdisciplinary approach to understanding and mitigating risk, drawing on key insights from Philosophy, History, Existential Risk Studies, Complex Systems Science, Mathematics, Psychology, Climate Science, Biology, Computer Science, Futures Studies, Food Systems Science, Engineering, Political Science, Law, Economics, Geography, Geophysics and Astrophysics, Disaster Studies, and the wider Humanities. Each unit introduces its discipline on its own terms and then examines its own limitations. Every field has its own assumptions about what counts as evidence, what can be measured, and which questions fall outside its scope. Catastrophic risk tends to sit in those gaps, which is why no single field can take sole responsibility for its governance.",
+      "In addition to acquiring theoretical knowledge, students will have the opportunity to participate in two interactive simulation exercises, <a href=\"https://www.intelligencerising.org/\">Intelligence Rising</a> and <a href=\"https://parevo.org/\">ParEvo</a>. This English-language, credited university course covers the breadth of extinction-level threats to the human species and their mitigation. To our knowledge, it is the first of its kind that is taught fully online.",
+      "The course begins by establishing the philosophical foundations of the field and explores the moral implications of human extinction. Building on this, we examine the research landscape itself: how the field has developed, what current discussions shape it, and how it has dealt with criticism. Next, we turn to the systemic drivers of global risks and assess the current state of the Earth system. We then confront the challenge of evaluating such catastrophes: their low likelihood compared to their enormous impact, and the cognitive biases that make humans poor at envisioning these scenarios. The course then explores the historical context of these ideas, tracing their intellectual origins and examining theories of societal collapse and how they apply to the world today.",
+      "With these foundations in place, we shift to specific hazards that could trigger global catastrophes or human extinction: climate change, nuclear war and winter, pandemics and engineered pathogens, advanced AI, autonomous weapons, supervolcanic eruptions, asteroid impacts, extreme solar and cosmic events, and ecological collapse. While these hazards can lead to catastrophic consequences for humanity via many pathways, two will get particular attention, as they are components in many different hazard scenarios: the inherent fragility of food systems and critical infrastructure.",
+      "To conclude, the course addresses how we build genuine resilience: what governance approaches exist, the economics of preventing global risks, and alternative and critical perspectives for understanding these dangers beyond those presented here."
+    ],
+    "goals": [
+      "<strong>Foresight through participatory tools.</strong> Students engage with risk not just analytically but practically, through scenario-planning exercises (Intelligence Rising, ParEvo) that require collaborative deliberation and reasoning in the face of uncertainty.",
+      "<strong>Holistic and intersectional analysis.</strong> Global catastrophic risks affect each other. The course highlights the connections between risks and the social structures (like inequality, democracy, governance) that amplify or buffer them.",
+      "<strong>Broadening access.</strong> The field of Global Catastrophic and Existential Risk has so far mostly been taught at a small number of research universities. This course is designed for distance learners with no prior background in the field.",
+      "The course combines three didactic modes. Asynchronous online short lectures (14 to 20 minutes) provide a thematic framework for the required readings and can be accessed at any time throughout the semester. Two participatory simulations require active involvement: Intelligence Rising, a strategic role-play in which students represent stakeholders navigating geopolitical crises and coordination failures in a landscape shaped by advances in AI; and ParEvo, an asynchronous narrative scenario-evolution exercise in which students collaboratively develop a shared future trajectory and reflect on their own contributions. Before the ParEvo exercise begins, students read the method paper by Davies et al. (2024). It is also assigned in Unit 12."
+    ],
+    "textbooks": {
+      "note": "Chapters from these four books are assigned across several units. Students do not need to buy any of them; they are either open access or extracts are provided in Moodle or through the university library.",
+      "readings": [
+        {
+          "id": "book-1",
+          "text": "Beard, S. J., Rees, M., Richards, C., &amp; Rios Rojas, C. (Eds.). (2023). <em>The era of global risk: An introduction to existential risk studies</em>. Open Book Publishers. <a href=\"https://doi.org/10.11647/obp.0336\">https://doi.org/10.11647/obp.0336</a> (Open access)"
+        },
+        {
+          "id": "book-2",
+          "text": "Beard, S. J., &amp; Hobson, T. (Eds.). (2024). <em>An anthology of global risk</em>. Open Book Publishers. <a href=\"https://doi.org/10.11647/obp.0360\">https://doi.org/10.11647/obp.0360</a> (Open access)"
+        },
+        {
+          "id": "book-3",
+          "text": "Bostrom, N., &amp; Ćirković, M. M. (Eds.). (2008). <em>Global catastrophic risks</em>. Oxford University Press. <a href=\"https://doi.org/10.1093/oso/9780198570509.001.0001\">https://doi.org/10.1093/oso/9780198570509.001.0001</a> (Access via university library)"
+        },
+        {
+          "id": "book-4",
+          "text": "Ord, T. (2020). <em>The precipice: Existential risk and the future of humanity</em>. Bloomsbury Publishing. (Access via university library)"
+        }
+      ]
+    },
+    "intro": [
+      "This introductory session provides students with orientation in the course. It explains what global catastrophic and existential risk is, why a distance-learning graduate programme treats it as a single field rather than separate hazards, and how the sixteen units fit together. It introduces the two simulations students will take part in and sets out the practical structure: the reading load per unit, the reflection questions, and how the units build from foundations through specific hazards to governance and alternative perspectives. It also explains why each unit spends time on the limitations of its own discipline rather than concentrating only on what that discipline contributes."
+    ],
+    "outro": {
+      "text": [
+        "This closing session maps the field as a place to work rather than merely as a course of study. It surveys the research centres, policy bodies and funders active in global catastrophic risk; identifies where the open questions currently sit across the sixteen disciplines; and points students towards routes into relevant careers for their future."
+      ],
+      "readings": [
+        {
+          "id": "outro-1",
+          "text": "80,000 Hours. (n.d.). <em>Career guide</em>. <a href=\"https://80000hours.org/career-guide/\">https://80000hours.org/career-guide/</a> (Free access)",
+          "kind": "careers"
+        },
+        {
+          "id": "outro-2",
+          "text": "Jehn, F. U., Engler, J.-O., Arnscheidt, C. W., Wache, M., Ilin, E., Cook, L., Sundaram, L. S., Hanusch, F., &amp; Kemp, L. (2025). The state of global catastrophic risk research: A bibliometric review. <em>Earth System Dynamics</em>, 16(4), 1053–1084. https://doi.org/10.5194/esd-16-1053-2025 (Open access)"
+        }
+      ],
+      "questions": [
+        "Which organizations exist in this research space?",
+        "What are current research questions?",
+        "How can students change their career to work on something like this?"
+      ]
+    }
+  },
+  "facultyChoices": [
+    {
+      "id": "mi",
+      "name": "Mathematics and Computer Science"
+    },
+    {
+      "id": "law",
+      "name": "Law"
+    },
+    {
+      "id": "ww",
+      "name": "Business Administration and Economics"
+    },
+    {
+      "id": "ksw",
+      "name": "Cultural and Social Sciences"
+    },
+    {
+      "id": "other",
+      "name": "Another faculty"
+    }
+  ],
+  "apply": {
+    "who": [
+      "You are enrolled in a degree programme at FernUniversität in Hagen, at graduate or undergraduate level.",
+      "You already have a degree from any university and your programme is in the table below.",
+      "If only the first point is true, write to us before you apply."
+    ],
+    "letter": {
+      "words": 300,
+      "subject": "COURSE APPLICATION, [your full name], [your faculty]",
+      "contains": [
+        "your full name",
+        "your earlier degree",
+        "your faculty, your current degree programme and your semester",
+        "why you want to take this course",
+        "that you can read and discuss demanding academic texts in English",
+        "that you can take an active part in both simulations"
+      ]
+    },
+    "selection": "The course has 25 places. Your academic progress plays a significant role. The team also looks at your reasons, your interest in the subject, your English reading skills and your availability for all fixed sessions. The team wants a group from as many faculties as possible.",
+    "binding": "Your written and oral contributions to both simulations are assessed. Once the team has confirmed your place, your participation is binding. You have one attempt.",
+    "credits": [
+      [
+        "Law",
+        "LL.M., LL.B. and First Judicial Examination",
+        "10 ECTS"
+      ],
+      [
+        "Mathematics and Computer Science",
+        "M.Sc. Mathematics",
+        "10 ECTS"
+      ],
+      [
+        "Business Administration and Economics",
+        "B.Sc. Business Administration and Economics",
+        "10 ECTS"
+      ],
+      [
+        "Cultural and Social Sciences",
+        "M.A. Philosophy, M.A. Modern German Literature in a Media-cultural Context",
+        "Certificate. The faculty may count the course as a seminar."
+      ]
+    ],
+    "price": "The course is free. The project pays for both simulations.",
+    "source": "Module description, version 6.0"
+  }
+}

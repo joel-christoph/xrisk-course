@@ -1,0 +1,50 @@
+[
+  {
+    "id": "faq-open",
+    "q": "Can I use this website without taking the course?",
+    "a": "Yes. The introductions, reading lists, exercises, the library and the map of the field are open to everyone. Only the lectures, their transcripts and the Zoom links need the course password. The page “Self-study” has a plan for it.",
+    "units": []
+  },
+  {
+    "units": [],
+    "id": "faq-certificate",
+    "q": "Do I get a certificate for self-study?",
+    "a": "No. Only students with a place in the course can get ECTS credits or a certificate. Some of the open courses on the page “Self-study” give a certificate."
+  },
+  {
+    "id": "faq-before",
+    "q": "Do I need previous knowledge?",
+    "a": "No. The course is for students without a background in this field. You should be able to read and discuss demanding academic texts in English.",
+    "units": []
+  },
+  {
+    "id": "faq-units",
+    "q": "Which units do I have to complete?",
+    "a": "Some units are fixed for everyone. One more depends on your faculty. You choose the others. The page “My path” shows your units and their deadlines.",
+    "units": []
+  },
+  {
+    "id": "faq-order",
+    "q": "Can I study the units in another order?",
+    "a": "Yes, as long as you complete the fixed units before their deadlines. The numbers show the suggested order.",
+    "units": []
+  },
+  {
+    "id": "faq-attempt",
+    "q": "What happens if I am ill or miss a simulation?",
+    "a": "Both simulations are mandatory and you have one attempt. Write to the team as early as possible. The team then tells you what applies to you.",
+    "units": []
+  },
+  {
+    "id": "faq-library",
+    "q": "How do I open a text from the university library?",
+    "a": "Follow the link next to the text and sign in with your library account. Do you study somewhere else? Ask your own library or start with the texts that are free.",
+    "units": []
+  },
+  {
+    "id": "faq-teach",
+    "q": "Can I use the material in my own teaching?",
+    "a": "Yes. The syllabus has the licence CC BY 4.0. Give credit to the five authors, link to the licence and say what you changed.",
+    "units": []
+  }
+]

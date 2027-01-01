@@ -1,0 +1,166 @@
+{
+  "number": 12,
+  "discipline": "Futures Studies",
+  "question": "How can we imagine and forecast highly speculative scenarios?",
+  "lecturer": "jehn",
+  "introduction": [
+    "Unit 3 introduced the distinction between a) <strong>known low-probability scenarios</strong> for which mathematics, history, economics, and other disciplines offer a range of well-established analytical tools; b) scenarios that can be classified as <strong>“known unknowns”</strong>, which can be approached through informed speculation; and c) <strong>“unknown unknowns”</strong>, for which there is little or no basis for anticipating the nature or probability of the event.",
+    "This unit introduces some of these more speculative scenarios, which are real enough to take seriously but have not received the same institutional and conceptual attention as threats such as nuclear war, pandemics, or climate change. The <strong>simulation hypothesis, extraterrestrial life, supernovae, mirror organisms, full demographic collapse, and fungal pandemics</strong> are among the speculative scenarios considered here, alongside future technologies gone rogue or gone wrong, such as a “grey goo” world resulting from the <strong>uncontrolled replication of nanomachines</strong>. There is no hard line between these speculative scenarios and pure science fiction; Unit 16 considers how insights from other disciplines can contribute to thinking about uncertain futures.",
+    "Forecasting estimates what is likely to happen, while foresight examines several possible futures without treating one as a prediction. Horizon scanning searches for emerging threats or changes. Downward counterfactuals ask how a past event could have turned out worse. ParEvo develops alternative futures through structured collaborative narratives.",
+    "More importantly, anticipating unprecedented events requires new methods that are designed to explore and sample uncertain futures. These include <strong>downward counterfactuals</strong> as employed by Gordon Woo, <strong>narrative exploration</strong> as established by Rick Davies et al., <strong>horizon scanning</strong> by Bonnie Wintle, Bill Sutherland and others, and <strong>prediction markets</strong> or <strong>superforecasting</strong>, here exemplified by Ezra Karger, Philip Tetlock and others. All of these methods combine the judgements of several people. They work even without a reliable base rate and aim to minimize groupthink and bias. However, they still struggle with long time horizons. For example, <strong>the Existential Risk Persuasion Tournament</strong> found that domain experts and superforecasters disagreed sharply and barely updated their predictions in response to each other’s reasoning.",
+    "Since very-low-probability events, unprecedented events, and – to an even greater extent – the “unknown unknowns” presented in this unit are inherently difficult, if not impossible, to predict, a key takeaway is the need to prepare for what cannot be predicted: to embrace <strong>interdisciplinary expertise</strong>; to foster <strong>creative scientific mavericks,</strong> as suggested by Adrian Currie; to adopt a highly <strong>precautionary approach</strong> in areas where evidence is lacking; and to design (or redesign) institutions for <strong>general resilience</strong>. This is addressed in the following units on the role of political, legal and economic systems."
+  ],
+  "required": [
+    {
+      "id": "u12-r1",
+      "text": "Bostrom, N. (2002). Existential risks: Analyzing human extinction scenarios and related hazards. <em>Journal of Evolution and Technology</em>, 9(1), Article 1. <a href=\"https://nickbostrom.com/papers/existential-risks/\">https://nickbostrom.com/papers/existential-risks/</a> (Open access)"
+    },
+    {
+      "id": "u12-r2",
+      "text": "Currie, A. (2019). Existential risk, creativity &amp; well-adapted science. <em>Studies in History and Philosophy of Science Part A</em>, 76, 39–48. <a href=\"https://doi.org/10.1016/j.shpsa.2018.09.008\">https://doi.org/10.1016/j.shpsa.2018.09.008</a> (Access via university library)"
+    },
+    {
+      "id": "u12-r3",
+      "text": "Wintle, B. C., Kennicutt, M. N. C., &amp; Sutherland, W. J. (2024). Scanning Horizons in Research, Policy and Practice. In S. J. Beard &amp; T. Hobson (Eds.), <em>An Anthology of Global Risk</em> (pp. 259–284). Open Book Publishers. <a href=\"https://www.openbookpublishers.com/books/10.11647/obp.0360/chapters/10.11647/obp.0360.07\">https://www.openbookpublishers.com/books/10.11647/obp.0360/chapters/10.11647/obp.0360.07</a> (Open access)"
+    },
+    {
+      "id": "u12-r4",
+      "text": "Davies, R., Hobson, T., Mani, L., &amp; Beard, S. (2024). ParEvo: A methodology for the exploration and evaluation of alternative futures. <em>Evaluation</em>, 30(1), 27–49. <a href=\"https://doi.org/10.1177/13563890231188743\">https://doi.org/10.1177/13563890231188743</a> (Access via university library)"
+    },
+    {
+      "id": "u12-r5",
+      "text": "Karger, E., Rosenberg, J., Jacobs, Z., Hickman, M., Hadshar, R., Gamin, K., Smith, T., Williams, B., McCaslin, T., &amp; Tetlock, P. E. (2023). <em>Forecasting Existential Risks</em>. <a href=\"https://forecastingresearch.org/research/existential-risk-persuasion-tournament\">https://forecastingresearch.org/research/existential-risk-persuasion-tournament</a> (Open access)",
+      "kind": "documents"
+    }
+  ],
+  "further": [
+    {
+      "theme": "Biology",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u12-r6",
+          "text": "Adamala, K. P., Agashe, D., Belkaid, Y., Bittencourt, D. M. de C., Cai, Y., Chang, M. W., Chen, I. A., Church, G. M., Cooper, V. S., Davis, M. M., Devaraj, N. K., Endy, D., Esvelt, K. M., Glass, J. I., Hand, T. W., Inglesby, T. V., Isaacs, F. J., James, W. G., Jones, J. D. G., … Zuber, M. T. (2024). Confronting risks of mirror life. <em>Science</em>, 386(6728), 1351–1353. <a href=\"https://doi.org/10.1126/science.ads9158\">https://doi.org/10.1126/science.ads9158</a> (Access via university library)"
+        }
+      ]
+    },
+    {
+      "theme": "Tech and aliens",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u12-r7",
+          "text": "Avin, S. (2019). Exploring artificial intelligence futures. <em>Journal of AI Humanities</em>, 2, 171–193. <a href=\"https://doi.org/10.17863/CAM.35812\">https://doi.org/10.17863/CAM.35812</a> (Open access)"
+        },
+        {
+          "id": "u12-r7b",
+          "text": "Bostrom, N. (2003a). Are We Living in a Computer Simulation? <em>The Philosophical Quarterly</em>, 53(211), 243–255. <a href=\"https://doi.org/10.1111/1467-9213.00309\">https://doi.org/10.1111/1467-9213.00309</a> (Access via university library)"
+        },
+        {
+          "id": "u12-r8",
+          "text": "Kurzgesagt – In a Nutshell. (2021). <em>Why We Should NOT Look For Aliens—The Dark Forest</em> [Video recording]. <a href=\"https://www.youtube.com/watch?v=xAUJYP8tnRE\">https://www.youtube.com/watch?v=xAUJYP8tnRE</a> (Free access)",
+          "media": "video"
+        },
+        {
+          "id": "u12-r9",
+          "text": "Turchin, A. (2018). The Global Catastrophic Risks Connected with Possibility of Finding Alien AI During SETI. <em>Journal of the British Interplanetary Society</em>, 71(2), 71–79. https://philarchive.org/rec/TURTRC (Open access)"
+        },
+        {
+          "id": "u12-r10",
+          "text": "Umbrello, S., &amp; Baum, S. D. (2018). Evaluating future nanotechnology: The net societal impacts of atomically precise manufacturing. <em>Futures</em>, 100, 63–73. <a href=\"https://doi.org/10.1016/j.futures.2018.04.007\">https://doi.org/10.1016/j.futures.2018.04.007</a> (Access via university library)"
+        }
+      ]
+    },
+    {
+      "theme": "Space",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u12-r11",
+          "text": "Adams, F. C. (2008). Long-term astrophysical processes. In N. Bostrom &amp; M. M. Ćirković (Eds.), <em>Global Catastrophic Risks</em> (pp. 33–47). Oxford University Press. <a href=\"https://doi.org/10.1093/oso/9780198570509.003.0006\">https://doi.org/10.1093/oso/9780198570509.003.0006</a> (Access via university library)"
+        },
+        {
+          "id": "u12-r12",
+          "text": "Fields, B. D., Melott, A. L., Ellis, J., Ertel, A. F., Fry, B. J., Lieberman, B. S., Liu, Z., Miller, J. A., &amp; Thomas, B. C. (2020). Supernova triggers for end-Devonian extinctions. <em>Proceedings of the National Academy of Sciences</em>, 117(35), 21008–21010. <a href=\"https://doi.org/10.1073/pnas.2013774117\">https://doi.org/10.1073/pnas.2013774117</a> (Open access)"
+        },
+        {
+          "id": "u12-r13",
+          "text": "Savitch, E., Frank, A., Carroll-Nellenback, J., Haqq-Misra, J., Kleidon, A., &amp; Alberti, M. (2021). Triggering a Climate Change Dominated “Anthropocene”: Is It Common among Exocivilizations? <em>The Astronomical Journal</em>, 162(5), 196. <a href=\"https://doi.org/10.3847/1538-3881/ac1a71\">https://doi.org/10.3847/1538-3881/ac1a71</a> (Open access)"
+        },
+        {
+          "id": "u12-r14",
+          "text": "Napier, W. (2008). Hazards from comets and asteroids. In N. Bostrom &amp; M. M. Ćirković (Eds.), <em>Global Catastrophic Risks</em> (pp. 222–237). Oxford University Press. <a href=\"https://doi.org/10.1093/oso/9780198570509.003.0016\">https://doi.org/10.1093/oso/9780198570509.003.0016</a> (Access via university library)"
+        }
+      ]
+    },
+    {
+      "theme": "Collections of works on potential causes of global risk",
+      "level": 2,
+      "readings": [
+        {
+          "id": "u12-r15",
+          "text": "Beard, S., Cooke, N., Dryhurst, S., Cassidy, M., Gibbins, G., Gilgallon, G., Holt, B., Josefiina, I., Kemp, L., Tang, A., Weitzdörfer, J., Ingram, P., Sundaram, L., &amp; Davies, R. (2025). Exploring futures for the science of global risk. <em>Futures</em>, 168, 103569. <a href=\"https://doi.org/10.1016/j.futures.2025.103569\">https://doi.org/10.1016/j.futures.2025.103569</a> (Open access)"
+        },
+        {
+          "id": "u12-r16",
+          "text": "Jehn, F. U. (2025b, June 18). What could go wrong? <em>Existential Crunch</em>. <a href=\"https://doi.org/10.59350/k1dc2-9x428\">https://doi.org/10.59350/k1dc2-9x428</a> (Free access)"
+        },
+        {
+          "id": "u12-r17",
+          "text": "Shackelford, G. E., Kemp, L., Rhodes, C., Sundaram, L., Ó hÉigeartaigh, S. S., Beard, S., Belfield, H., Weitzdörfer, J., Avin, S., Sørebø, D., Jones, E. M., Hume, J. B., Price, D., Pyle, D., Hurt, D., Stone, T., Watkins, H., Collas, L., Cade, B. C., … Sutherland, W. J. (2020). Accumulating evidence using crowdsourcing and machine learning: A living bibliography about existential risk and global catastrophic risk. <em>Futures</em>, 116, 1–10. <a href=\"https://doi.org/10.1016/j.futures.2019.102508\">https://doi.org/10.1016/j.futures.2019.102508</a> (Open access)"
+        },
+        {
+          "id": "u12-r18",
+          "text": "Turchin, A., Egorova, A., Batin, M., Deigin, J., Suslov, A., &amp; Arendt, A. (n.d.). <em>X-risks net: All world’s knowledge about existential risks prevention in roadmaps</em>. <a href=\"http://existential-risks.com/\">http://existential-risks.com/</a> (Free access)",
+          "kind": "tools"
+        },
+        {
+          "id": "u12-r19",
+          "text": "Wilczek, F. (2008). Big troubles, imagined and real. In N. Bostrom &amp; M. M. Ćirković (Eds.), <em>Global Catastrophic Risks</em> (pp. 346–362). Oxford University Press. <a href=\"https://doi.org/10.1093/oso/9780198570509.003.0022\">https://doi.org/10.1093/oso/9780198570509.003.0022</a> (Access via university library)"
+        },
+        {
+          "id": "u12-r20",
+          "text": "Woo, G. (2019). Downward Counterfactual Search for Extreme Events. <em>Frontiers in Earth Science</em>, 7. <a href=\"https://doi.org/10.3389/feart.2019.00340\">https://doi.org/10.3389/feart.2019.00340</a> (Open access)"
+        }
+      ]
+    },
+    {
+      "theme": "In-depth reading",
+      "level": 1,
+      "readings": [
+        {
+          "id": "u12-r21",
+          "text": "Frank, A. (2018). <em>Light of the stars: alien worlds and the fate of the Earth</em>. (Access via university library)"
+        }
+      ]
+    },
+    {
+      "theme": "Recommended fiction",
+      "level": 1,
+      "readings": [
+        {
+          "id": "u12-r22",
+          "text": "Bear, G. (1985). <em>Blood Music</em>. (Commercial access)"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "u12-q1",
+      "text": "The Existential Risk Persuasion Tournament found that domain specialists and superforecasters disagreed sharply about the largest long-run risks and barely revised their forecasts in response to each other even after months of structured arguments and counterarguments. Is this disagreement a failure of the method, or honest evidence that the questions are genuinely unanswerable at present?"
+    },
+    {
+      "id": "u12-q2",
+      "text": "Bostrom’s simulation argument reaches a startling conclusion through entirely valid reasoning from stated premises. Does taking it seriously change anything about how we should act on other tail risks?"
+    },
+    {
+      "id": "u12-q3",
+      "text": "Horizon scanning, ParEvo and downward counterfactuals give no probabilities that can be checked against what actually happens. How, then, could we tell whether they work?"
+    },
+    {
+      "id": "u12-q4",
+      "text": "Each method favours certain kinds of futures: stories favour vivid events, forecasting favours questions with clear answers. Pick one scenario from this unit. Which method would catch it, and which would miss it?"
+    }
+  ]
+}

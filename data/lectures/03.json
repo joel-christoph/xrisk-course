@@ -1,0 +1,106 @@
+{
+ "unit": 3,
+ "version": 1,
+ "at": "2026-12-31",
+ "seconds": 1140.8,
+ "media": "media/unit-03/2bda73a0/",
+ "captions": "ready",
+ "chapters": [
+  {
+   "t": 0,
+   "title": "Welcome"
+  },
+  {
+   "t": 35.4,
+   "title": "What to read for this unit"
+  },
+  {
+   "t": 67.1,
+   "title": "What's in this unit?"
+  },
+  {
+   "t": 89.7,
+   "title": "One in six?"
+  },
+  {
+   "t": 118.3,
+   "title": "Risk as three questions"
+  },
+  {
+   "t": 169,
+   "title": "The risk curve"
+  },
+  {
+   "t": 215.2,
+   "title": "Two kinds of probability"
+  },
+  {
+   "t": 273.8,
+   "title": "Thin and fat tails"
+  },
+  {
+   "t": 331.8,
+   "title": "Black swans"
+  },
+  {
+   "t": 385.7,
+   "title": "Pandemics have fat tails"
+  },
+  {
+   "t": 440.1,
+   "title": "What follows?"
+  },
+  {
+   "t": 499.7,
+   "title": "Flawed arguments"
+  },
+  {
+   "t": 559.2,
+   "title": "Probing the improbable"
+  },
+  {
+   "t": 612.3,
+   "title": "Calibration"
+  },
+  {
+   "t": 674.9,
+   "title": "Superforecasters"
+  },
+  {
+   "t": 739.4,
+   "title": "Reasoning without data"
+  },
+  {
+   "t": 791.5,
+   "title": "Dissolving the Fermi paradox"
+  },
+  {
+   "t": 859,
+   "title": "How the field estimates"
+  },
+  {
+   "t": 926.9,
+   "title": "Back to one in six"
+  },
+  {
+   "t": 982.3,
+   "title": "Reflection questions"
+  },
+  {
+   "t": 1022.1,
+   "title": "Back to the course"
+  },
+  {
+   "t": 1063,
+   "title": "So, what did we learn?"
+  },
+  {
+   "t": 1122.4,
+   "title": "Contact"
+  },
+  {
+   "t": 1133.6,
+   "title": "End"
+  }
+ ]
+}

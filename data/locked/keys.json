@@ -1,0 +1,14 @@
+{
+ "course": {
+  "rounds": 1000000,
+  "salt": "GqVXhJI3zQEFQEiIcdyTfQ==",
+  "iv": "GfHxVFFFEq4vro6y",
+  "data": "TuCezMzyOZ0JzlVvj93NXpH0cTnlJuCVmm0n0UDZgDyLZ7+L4dGRVb51pLowV2fHD4bCX7/U9borH17ib3Ji+YSYwU29EA=="
+ },
+ "team": {
+  "rounds": 1000000,
+  "salt": "wPUZG+4GsMV00Tt/oEp+ng==",
+  "iv": "BNq1JH/c1av8oWxN",
+  "data": "jxAkynUN5nyBWUQw+fFbmzpAv0lg+0CYTnoA5cNg5nPFaXTtz5G4barKDglEwUdL/egZSQIqckAAkbwKG2IF5cEpKTEXtRWsf3k5gX+A3UQeDoitZUsrgY65qFeuiGs8Wc+FSAYC7I/kNCg9bX0JFtx51PKa8FMdV8dm86UhdrF1"
+ }
+}

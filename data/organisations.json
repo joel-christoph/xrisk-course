@@ -1,0 +1,2855 @@
+[
+  {
+    "id": "adapt",
+    "name": "Adapt Research",
+    "url": "https://adaptresearchwriting.com/",
+    "kind": "institute",
+    "units": [
+      2,
+      6,
+      13
+    ],
+    "text": "Studies how island states such as New Zealand could survive a global catastrophe and help others.",
+    "region": "asia-pacific",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "africacdc",
+    "name": "Africa Centres for Disease Control and Prevention",
+    "url": "https://africacdc.org/",
+    "kind": "un",
+    "units": [
+      10
+    ],
+    "text": "Health agency of the African Union. It helps member states to detect and stop outbreaks.",
+    "city": "Addis Ababa",
+    "country": "ET",
+    "lat": 9.02,
+    "lon": 38.75,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "acts",
+    "name": "African Centre for Technology Studies",
+    "url": "https://acts-net.org/",
+    "kind": "institute",
+    "units": [
+      6,
+      9,
+      11
+    ],
+    "text": "Research on climate, farming and technology policy in Africa.",
+    "city": "Nairobi",
+    "country": "KE",
+    "lat": -1.28,
+    "lon": 36.82,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "aisafetyasia",
+    "name": "AI Safety Asia",
+    "url": "https://www.aisafety.asia/",
+    "kind": "network",
+    "units": [
+      11,
+      13
+    ],
+    "text": "Connects experts and officials in Asia who work on rules for safe AI.",
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.29,
+    "lon": 103.85,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "aisza",
+    "name": "AI Safety South Africa",
+    "url": "https://www.aisafetysa.com/",
+    "kind": "network",
+    "units": [
+      11
+    ],
+    "text": "Courses and research on the safety of AI. It is changing its name to Cape Institute for Safe AI.",
+    "city": "Cape Town",
+    "country": "ZA",
+    "lat": -33.93,
+    "lon": 18.42,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "aisi",
+    "name": "AI Security Institute",
+    "url": "https://www.aisi.gov.uk/",
+    "kind": "un",
+    "units": [
+      11
+    ],
+    "text": "Institute of the British government that tests advanced AI systems and pays for research on their safety.",
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lon": -0.13,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "awi",
+    "name": "Alfred Wegener Institute",
+    "url": "https://www.awi.de/en/",
+    "kind": "institute",
+    "units": [
+      9
+    ],
+    "text": "Research on ice, oceans and climate in the polar regions.",
+    "city": "Bremerhaven",
+    "country": "DE",
+    "lat": 53.54,
+    "lon": 8.59,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "allfed",
+    "name": "Alliance to Feed the Earth in Disasters (ALLFED)",
+    "url": "https://allfed.info/",
+    "kind": "institute",
+    "units": [
+      6,
+      7,
+      9
+    ],
+    "text": "Prepares ways to feed everyone after a sudden loss of sunlight, harvests or electricity.",
+    "city": "Lafayette",
+    "country": "US",
+    "lat": 39.99,
+    "lon": -105.09,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "iceds",
+    "name": "ANU Institute for Climate, Energy and Disaster Solutions",
+    "url": "https://iceds.anu.edu.au/",
+    "kind": "university",
+    "units": [
+      9,
+      14
+    ],
+    "text": "Connects research on climate, energy and disasters. Part of the Australian National University.",
+    "city": "Canberra",
+    "country": "AU",
+    "lat": -35.28,
+    "lon": 149.13,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "apollo",
+    "name": "Apollo Research",
+    "url": "https://www.apolloresearch.ai/",
+    "kind": "institute",
+    "units": [
+      11
+    ],
+    "text": "Studies how AI systems could deceive people and tests the most advanced ones.",
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lon": -0.13,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "aca",
+    "name": "Arms Control Association",
+    "url": "https://www.armscontrol.org/",
+    "kind": "institute",
+    "units": [
+      13,
+      14
+    ],
+    "text": "Explains treaties and news on arms control. It publishes the magazine Arms Control Today.",
+    "city": "Washington, DC",
+    "country": "US",
+    "lat": 38.9,
+    "lon": -77.04,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "apln",
+    "name": "Asia-Pacific Leadership Network",
+    "url": "https://www.apln.network/",
+    "kind": "network",
+    "units": [
+      13
+    ],
+    "text": "Network of former ministers, diplomats and experts who work on nuclear risk in Asia and the Pacific.",
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lon": 126.98,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "asser",
+    "name": "Asser Institute",
+    "url": "https://www.asser.nl/",
+    "kind": "institute",
+    "units": [
+      14
+    ],
+    "text": "Institute for international law, with work on weapons, terrorism and military AI.",
+    "city": "The Hague",
+    "country": "NL",
+    "lat": 52.08,
+    "lon": 4.3,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "garrick",
+    "name": "B. John Garrick Institute for the Risk Sciences",
+    "url": "https://www.risksciences.ucla.edu/",
+    "kind": "university",
+    "units": [
+      3,
+      7
+    ],
+    "text": "Develops methods to calculate the risk of rare accidents and disasters. Part of the University of California, Los Angeles.",
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lon": -118.24,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "beijer",
+    "name": "Beijer Institute of Ecological Economics",
+    "url": "https://beijer.kva.se/",
+    "kind": "institute",
+    "units": [
+      9,
+      15
+    ],
+    "text": "Studies the economy as a part of nature. Part of the Royal Swedish Academy of Sciences.",
+    "city": "Stockholm",
+    "country": "SE",
+    "lat": 59.33,
+    "lon": 18.07,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "berggruen",
+    "name": "Berggruen Institute",
+    "url": "https://berggruen.org/",
+    "kind": "institute",
+    "units": [
+      1,
+      12,
+      13
+    ],
+    "text": "Works on philosophy, new forms of government and the future of the human being.",
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lon": -118.24,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "blueprint",
+    "name": "Blueprint Biosecurity",
+    "url": "https://blueprintbiosecurity.org/",
+    "kind": "institute",
+    "units": [
+      7,
+      10
+    ],
+    "text": "Develops technical protection against pandemics, such as better masks and cleaner air in buildings.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "pandemic",
+    "name": "Brown University Pandemic Center",
+    "url": "https://pandemics.sph.brown.edu/",
+    "kind": "university",
+    "units": [
+      10,
+      13
+    ],
+    "text": "Research on preparation for epidemics and on policies against biological threats.",
+    "city": "Providence",
+    "country": "US",
+    "lat": 41.82,
+    "lon": -71.41,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "baish",
+    "name": "Buenos Aires AI Safety Hub",
+    "url": "https://www.baish.com.ar/en",
+    "kind": "network",
+    "units": [
+      11
+    ],
+    "text": "Student group and courses on the safety of AI in Argentina.",
+    "city": "Buenos Aires",
+    "country": "AR",
+    "lat": -34.61,
+    "lon": -58.38,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "bulletin",
+    "name": "Bulletin of the Atomic Scientists",
+    "url": "https://thebulletin.org/",
+    "kind": "institute",
+    "units": [
+      1,
+      9,
+      13
+    ],
+    "text": "Magazine founded by scientists who worked on the first atomic bomb. It sets the Doomsday Clock.",
+    "city": "Chicago",
+    "country": "US",
+    "lat": 41.85,
+    "lon": -87.65,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "cdema",
+    "name": "Caribbean Disaster Emergency Management Agency",
+    "url": "https://www.cdema.org/",
+    "kind": "un",
+    "units": [
+      7,
+      14
+    ],
+    "text": "Coordinates aid and preparation for disasters among the states of the Caribbean.",
+    "city": "Bridgetown",
+    "country": "BB",
+    "lat": 13.11,
+    "lon": -59.62,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "carnegie",
+    "name": "Carnegie Endowment for International Peace",
+    "url": "https://carnegieendowment.org/",
+    "kind": "institute",
+    "units": [
+      11,
+      13
+    ],
+    "text": "Think tank for international politics with programmes on nuclear policy and on technology.",
+    "city": "Washington, DC",
+    "country": "US",
+    "lat": 38.9,
+    "lon": -77.04,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "cascade",
+    "name": "Cascade Institute",
+    "url": "https://cascadeinstitute.org/",
+    "kind": "institute",
+    "units": [
+      2,
+      5
+    ],
+    "text": "Studies how global crises strengthen each other and where a small step can have a large effect.",
+    "city": "Colwood",
+    "country": "CA",
+    "lat": 48.43,
+    "lon": -123.49,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "cais",
+    "name": "Center for AI Safety",
+    "url": "https://safe.ai/",
+    "kind": "institute",
+    "units": [
+      11
+    ],
+    "text": "Research and courses on the safety of AI. It published the statement on AI risk of 2023.",
+    "city": "San Francisco",
+    "country": "US",
+    "lat": 37.77,
+    "lon": -122.42,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "cr2",
+    "name": "Center for Climate and Resilience Research (CR2)",
+    "url": "https://www.cr2.cl/eng/",
+    "kind": "university",
+    "units": [
+      9,
+      14
+    ],
+    "text": "Chilean research centre for climate, drought, fire and resilience. Led by the University of Chile.",
+    "city": "Santiago",
+    "country": "CL",
+    "lat": -33.46,
+    "lon": -70.65,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "chai",
+    "name": "Center for Human-Compatible AI",
+    "url": "https://humancompatible.ai/",
+    "kind": "university",
+    "units": [
+      11
+    ],
+    "text": "Research on AI systems that follow human goals. Part of the University of California, Berkeley.",
+    "city": "Berkeley",
+    "country": "US",
+    "lat": 37.87,
+    "lon": -122.27,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "ciel",
+    "name": "Center for International Environmental Law",
+    "url": "https://www.ciel.org/",
+    "kind": "institute",
+    "units": [
+      9,
+      14
+    ],
+    "text": "Lawyers who work for the climate, the environment and human rights.",
+    "city": "Washington, DC",
+    "country": "US",
+    "lat": 38.9,
+    "lon": -77.04,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "cset",
+    "name": "Center for Security and Emerging Technology",
+    "url": "https://cset.georgetown.edu/",
+    "kind": "university",
+    "units": [
+      11,
+      13
+    ],
+    "text": "Analyses AI and biotechnology for politicians. Part of Georgetown University.",
+    "city": "Washington, DC",
+    "country": "US",
+    "lat": 38.9,
+    "lon": -77.04,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "clr",
+    "name": "Center on Long-Term Risk",
+    "url": "https://longtermrisk.org/",
+    "kind": "institute",
+    "units": [
+      1,
+      11
+    ],
+    "text": "Research on conflicts between AI systems and on ways to avoid suffering on a very large scale.",
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lon": -0.13,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "capas",
+    "name": "Centre for Apocalyptic and Post-Apocalyptic Studies (CAPAS)",
+    "url": "https://www.capas.uni-heidelberg.de/en",
+    "kind": "university",
+    "units": [
+      1,
+      8,
+      16
+    ],
+    "text": "Studies how people in different cultures and centuries imagined the end of the world and the time after it. Part of Heidelberg University.",
+    "city": "Heidelberg",
+    "country": "DE",
+    "lat": 49.41,
+    "lon": 8.69,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "cigi",
+    "name": "Centre for International Governance Innovation",
+    "url": "https://www.cigionline.org/",
+    "kind": "institute",
+    "units": [
+      11,
+      13
+    ],
+    "text": "Canadian think tank for the rules of the digital world.",
+    "city": "Waterloo",
+    "country": "CA",
+    "lat": 43.47,
+    "lon": -80.52,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "cltr",
+    "name": "Centre for Long-Term Resilience",
+    "url": "https://www.longtermresilience.org/",
+    "kind": "institute",
+    "units": [
+      10,
+      11,
+      13
+    ],
+    "text": "Advises the British government on extreme risks from AI and biology.",
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lon": -0.13,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "csf",
+    "name": "Centre for Strategic Futures",
+    "url": "https://www.csf.gov.sg/",
+    "kind": "un",
+    "units": [
+      12,
+      13
+    ],
+    "text": "Foresight office of the government of Singapore.",
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.29,
+    "lon": 103.85,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "govai",
+    "name": "Centre for the Governance of AI",
+    "url": "https://www.governance.ai/",
+    "kind": "institute",
+    "units": [
+      11,
+      13,
+      14
+    ],
+    "text": "Research on how governments and companies can manage the risks of advanced AI. It offers paid fellowships.",
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lon": -0.13,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "cser",
+    "name": "Centre for the Study of Existential Risk",
+    "url": "https://www.cser.ac.uk/",
+    "kind": "university",
+    "units": [
+      2,
+      5,
+      8,
+      12
+    ],
+    "text": "Studies dangers that could lead to human extinction or to the collapse of civilization as well as ways to reduce them. Part of the University of Cambridge.",
+    "city": "Cambridge",
+    "country": "GB",
+    "lat": 52.2,
+    "lon": 0.12,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "cesia",
+    "name": "CeSIA, French Center for AI Safety",
+    "url": "https://cesia.org/en/",
+    "kind": "institute",
+    "units": [
+      11
+    ],
+    "text": "Research, teaching and policy work on the safety of AI in France.",
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.85,
+    "lon": 2.35,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "cgiar",
+    "name": "CGIAR",
+    "url": "https://www.cgiar.org/",
+    "kind": "network",
+    "units": [
+      6
+    ],
+    "text": "Network of research centres for farming. Their gene banks protect seeds of the most important crops.",
+    "city": "Montpellier",
+    "country": "FR",
+    "lat": 43.61,
+    "lon": 3.88,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "chatham",
+    "name": "Chatham House",
+    "url": "https://www.chathamhouse.org/",
+    "kind": "institute",
+    "units": [
+      6,
+      13
+    ],
+    "text": "Institute for international politics. It showed how few ports and straits the world trade in food depends on.",
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lon": -0.13,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "cchri",
+    "name": "Climate Change and History Research Initiative",
+    "url": "https://cchri.princeton.edu/",
+    "kind": "university",
+    "units": [
+      8,
+      9
+    ],
+    "text": "Historians and climate scientists study together how past societies reacted to changes of the climate. Part of Princeton University.",
+    "city": "Princeton",
+    "country": "US",
+    "lat": 40.35,
+    "lon": -74.66,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "cepi",
+    "name": "Coalition for Epidemic Preparedness Innovations (CEPI)",
+    "url": "https://cepi.net/",
+    "kind": "network",
+    "units": [
+      10
+    ],
+    "text": "Pays for the development of vaccines, so that a new one can be ready 100 days after an outbreak begins.",
+    "city": "Oslo",
+    "country": "NO",
+    "lat": 59.91,
+    "lon": 10.75,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "codesria",
+    "name": "CODESRIA",
+    "url": "https://codesria.org/",
+    "kind": "network",
+    "units": [
+      16
+    ],
+    "text": "Council for the development of social science research in Africa.",
+    "city": "Dakar",
+    "country": "SN",
+    "lat": 14.69,
+    "lon": -17.44,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "csh",
+    "name": "Complexity Science Hub",
+    "url": "https://csh.ac.at/",
+    "kind": "institute",
+    "units": [
+      5,
+      8
+    ],
+    "text": "Uses mathematics and large data sets to understand complex systems, among them crises in history.",
+    "city": "Vienna",
+    "country": "AT",
+    "lat": 48.21,
+    "lon": 16.37,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "concordia",
+    "name": "Concordia AI",
+    "url": "https://concordia-ai.com/",
+    "kind": "institute",
+    "units": [
+      11
+    ],
+    "text": "Works on the safety and governance of AI in China and on exchange with other countries.",
+    "city": "Beijing",
+    "country": "CN",
+    "lat": 39.91,
+    "lon": 116.4,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "cope",
+    "name": "Copenhagen Center for Disaster Research",
+    "url": "https://cope.ku.dk/",
+    "kind": "university",
+    "units": [
+      8,
+      14
+    ],
+    "text": "Studies disasters with lawyers, historians and social scientists. Part of the University of Copenhagen.",
+    "city": "Copenhagen",
+    "country": "DK",
+    "lat": 55.68,
+    "lon": 12.57,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "cifs",
+    "name": "Copenhagen Institute for Futures Studies",
+    "url": "https://www.cifs.dk/",
+    "kind": "institute",
+    "units": [
+      12
+    ],
+    "text": "Independent institute that develops scenarios with governments and companies.",
+    "city": "Copenhagen",
+    "country": "DK",
+    "lat": 55.68,
+    "lon": 12.57,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "ceew",
+    "name": "Council on Energy, Environment and Water",
+    "url": "https://www.ceew.in/",
+    "kind": "institute",
+    "units": [
+      6,
+      7,
+      9
+    ],
+    "text": "Indian institute for research on climate risk, energy and water.",
+    "city": "New Delhi",
+    "country": "IN",
+    "lat": 28.62,
+    "lon": 77.21,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "croptrust",
+    "name": "Crop Trust",
+    "url": "https://www.croptrust.org/",
+    "kind": "institute",
+    "units": [
+      6,
+      7
+    ],
+    "text": "Pays for the protection of seeds in gene banks, among them the Svalbard Global Seed Vault.",
+    "city": "Bonn",
+    "country": "DE",
+    "lat": 50.73,
+    "lon": 7.1,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "dair",
+    "name": "DAIR Institute",
+    "url": "https://dair-institute.org/",
+    "kind": "institute",
+    "units": [
+      11,
+      16
+    ],
+    "text": "Independent research on the damage that AI does today, together with the people that it affects.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "dlr",
+    "name": "DLR Institute for AI Safety and Security",
+    "url": "https://www.dlr.de/de/ki/",
+    "kind": "institute",
+    "units": [
+      7,
+      11
+    ],
+    "text": "Institute of the German Aerospace Center for AI in systems where a fault can cost lives.",
+    "city": "Sankt Augustin",
+    "country": "DE",
+    "lat": 50.78,
+    "lon": 7.2,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "deal",
+    "name": "Doughnut Economics Action Lab",
+    "url": "https://doughnuteconomics.org/",
+    "kind": "network",
+    "units": [
+      5,
+      15,
+      16
+    ],
+    "text": "Works with cities, schools and companies on an economy that respects the planetary boundaries and the needs of all people.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "epoch",
+    "name": "Epoch AI",
+    "url": "https://epoch.ai/",
+    "kind": "institute",
+    "units": [
+      3,
+      11,
+      15
+    ],
+    "text": "Collects data on the development of AI and studies its effects on the economy.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "equiano",
+    "name": "Equiano Institute",
+    "url": "https://www.equiano.institute/",
+    "kind": "institute",
+    "units": [
+      11,
+      13
+    ],
+    "text": "Research on the governance and safety of AI with a focus on Africa.",
+    "region": "africa",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "neocc",
+    "name": "ESA Near-Earth Object Coordination Centre",
+    "url": "https://neo.ssa.esa.int/",
+    "kind": "un",
+    "units": [
+      2,
+      7
+    ],
+    "text": "Watches asteroids and comets that could hit the Earth. It publishes a list of the risks.",
+    "city": "Frascati",
+    "country": "IT",
+    "lat": 41.81,
+    "lon": 12.68,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "etc",
+    "name": "ETC Group",
+    "url": "https://www.etcgroup.org/",
+    "kind": "institute",
+    "units": [
+      6,
+      10,
+      16
+    ],
+    "text": "Watches new technologies in farming, biology and the climate and the power of the companies behind them.",
+    "city": "Montreal",
+    "country": "CA",
+    "lat": 45.51,
+    "lon": -73.59,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "ecdc",
+    "name": "European Centre for Disease Prevention and Control",
+    "url": "https://www.ecdc.europa.eu/en",
+    "kind": "un",
+    "units": [
+      10
+    ],
+    "text": "Agency of the European Union that watches infectious diseases.",
+    "city": "Stockholm",
+    "country": "SE",
+    "lat": 59.33,
+    "lon": 18.07,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "eln",
+    "name": "European Leadership Network",
+    "url": "https://europeanleadershipnetwork.org/",
+    "kind": "network",
+    "units": [
+      13
+    ],
+    "text": "Network of former and future decision-makers from Europe who work on military and nuclear risk.",
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lon": -0.13,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "uchicago",
+    "name": "Existential Risk Laboratory, University of Chicago",
+    "url": "https://xrisk.uchicago.edu/",
+    "kind": "university",
+    "units": [
+      2,
+      13
+    ],
+    "text": "Teaching and research on existential risks, among them nuclear war, climate change and AI. Part of the University of Chicago.",
+    "city": "Chicago",
+    "country": "US",
+    "lat": 41.85,
+    "lon": -87.65,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "ero",
+    "name": "Existential Risk Observatory",
+    "url": "https://www.existentialriskobservatory.org/",
+    "kind": "institute",
+    "units": [
+      2,
+      4,
+      13
+    ],
+    "text": "Informs the public about existential risks and measures how people react to this information.",
+    "city": "Amsterdam",
+    "country": "NL",
+    "lat": 52.37,
+    "lon": 4.89,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "bbk",
+    "name": "Federal Office of Civil Protection and Disaster Assistance (BBK)",
+    "url": "https://www.bbk.bund.de/EN/About-us/about-us_node.html",
+    "kind": "un",
+    "units": [
+      7,
+      13,
+      14
+    ],
+    "text": "German authority for civil protection. It analyses risks for the whole country and warns the population.",
+    "city": "Bonn",
+    "country": "DE",
+    "lat": 50.73,
+    "lon": 7.1,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "fas",
+    "name": "Federation of American Scientists",
+    "url": "https://fas.org/",
+    "kind": "institute",
+    "units": [
+      10,
+      13
+    ],
+    "text": "Counts the nuclear weapons of all states and advises governments on science and technology.",
+    "city": "Washington, DC",
+    "country": "US",
+    "lat": 38.9,
+    "lon": -77.04,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "hagen",
+    "name": "FernUniversität in Hagen",
+    "url": "https://www.fernuni-hagen.de/eastasianlaw/existential-risks-to-humanity.shtml",
+    "kind": "university",
+    "units": [
+      2,
+      14
+    ],
+    "text": "The university of this course. The Department of East Asian Law leads the project.",
+    "city": "Hagen",
+    "country": "DE",
+    "lat": 51.36,
+    "lon": 7.47,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "ffrc",
+    "name": "Finland Futures Research Centre",
+    "url": "https://www.utu.fi/en/university/turku-school-of-economics/finland-futures-research-centre",
+    "kind": "university",
+    "units": [
+      12
+    ],
+    "text": "Research and a master’s programme in futures studies. Part of the University of Turku.",
+    "city": "Turku",
+    "country": "FI",
+    "lat": 60.45,
+    "lon": 22.27,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "focus",
+    "name": "Focus on the Global South",
+    "url": "https://focusweb.org/",
+    "kind": "institute",
+    "units": [
+      15,
+      16
+    ],
+    "text": "Research and campaigns in Asia on alternatives to the present world economy.",
+    "region": "asia-pacific",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "fao",
+    "name": "Food and Agriculture Organization",
+    "url": "https://www.fao.org/home/en",
+    "kind": "un",
+    "units": [
+      6
+    ],
+    "text": "Organization of the United Nations for food and farming. It publishes the numbers on world food supply.",
+    "city": "Rome",
+    "country": "IT",
+    "lat": 41.89,
+    "lon": 12.51,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "fri",
+    "name": "Forecasting Research Institute",
+    "url": "https://forecastingresearch.org/",
+    "kind": "institute",
+    "units": [
+      3,
+      4,
+      12
+    ],
+    "text": "Studies how people can make better forecasts. It ran the Existential Risk Persuasion Tournament.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "forethought",
+    "name": "Forethought",
+    "url": "https://www.forethought.org/",
+    "kind": "institute",
+    "units": [
+      1,
+      11,
+      15
+    ],
+    "text": "Research on how humanity can manage a rapid change through advanced AI.",
+    "city": "Oxford",
+    "country": "GB",
+    "lat": 51.75,
+    "lon": -1.26,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "bariloche",
+    "name": "Fundación Bariloche",
+    "url": "https://fundacionbariloche.org.ar/",
+    "kind": "institute",
+    "units": [
+      5,
+      9,
+      12
+    ],
+    "text": "In 1976, it answered “The Limits to Growth” with a world model from Latin America. Today, it works on energy and climate.",
+    "city": "Bariloche",
+    "country": "AR",
+    "lat": -41.15,
+    "lon": -71.31,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "wales",
+    "name": "Future Generations Commissioner for Wales",
+    "url": "https://futuregenerations.wales/",
+    "kind": "un",
+    "units": [
+      1,
+      13,
+      14
+    ],
+    "text": "Public office that checks whether the authorities in Wales protect the interests of future generations.",
+    "city": "Cardiff",
+    "country": "GB",
+    "lat": 51.48,
+    "lon": -3.18,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "fli",
+    "name": "Future of Life Institute",
+    "url": "https://futureoflife.org/",
+    "kind": "institute",
+    "units": [
+      2,
+      11,
+      13
+    ],
+    "text": "Works on policy, research grants and public information about advanced AI, nuclear weapons and other powerful technologies.",
+    "city": "Campbell",
+    "country": "US",
+    "lat": 37.29,
+    "lon": -121.95,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "gcsp",
+    "name": "Geneva Centre for Security Policy",
+    "url": "https://www.gcsp.ch/",
+    "kind": "institute",
+    "units": [
+      13
+    ],
+    "text": "Teaches diplomats and officers and brings opposing sides together.",
+    "city": "Geneva",
+    "country": "CH",
+    "lat": 46.2,
+    "lon": 6.15,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "swp",
+    "name": "German Institute for International and Security Affairs (SWP)",
+    "url": "https://www.swp-berlin.org/en/",
+    "kind": "institute",
+    "units": [
+      13
+    ],
+    "text": "Advises the German government and parliament on foreign and security policy.",
+    "city": "Berlin",
+    "country": "DE",
+    "lat": 52.52,
+    "lon": 13.41,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "gtdf",
+    "name": "Gesturing Towards Decolonial Futures",
+    "url": "https://decolonialfutures.net/",
+    "kind": "network",
+    "units": [
+      16
+    ],
+    "text": "Collective of researchers, artists and Indigenous knowledge keepers who work on the end of the world as we know it.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "gcri",
+    "name": "Global Catastrophic Risk Institute",
+    "url": "https://gcri.org/",
+    "kind": "institute",
+    "units": [
+      2,
+      3,
+      13
+    ],
+    "text": "A small think tank that analyses the whole range of global catastrophic risks.",
+    "city": "Washington, DC",
+    "country": "US",
+    "lat": 38.9,
+    "lon": -77.04,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "gcg",
+    "name": "Global Center on AI Governance",
+    "url": "https://www.globalcenter.ai/",
+    "kind": "institute",
+    "units": [
+      11,
+      13
+    ],
+    "text": "Research on fair rules for AI from an African point of view.",
+    "region": "africa",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "gcf",
+    "name": "Global Challenges Foundation",
+    "url": "https://globalchallenges.org/",
+    "kind": "institute",
+    "units": [
+      2,
+      13
+    ],
+    "text": "Supports research and debate on how the world can govern global catastrophic risks.",
+    "city": "Stockholm",
+    "country": "SE",
+    "lat": 59.33,
+    "lon": 18.07,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "gpmb",
+    "name": "Global Preparedness Monitoring Board",
+    "url": "https://www.gpmb.org/",
+    "kind": "un",
+    "units": [
+      10,
+      13
+    ],
+    "text": "Independent group of politicians and experts that judges how well the world is prepared for epidemics.",
+    "city": "Geneva",
+    "country": "CH",
+    "lat": 46.2,
+    "lon": 6.15,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "gsi",
+    "name": "Global Systems Institute",
+    "url": "https://www.exeter.ac.uk/research/institutes/gsi/",
+    "kind": "university",
+    "units": [
+      5,
+      9
+    ],
+    "text": "Research on tipping points in climate and society. It leads the Global Tipping Points Report. Part of the University of Exeter.",
+    "city": "Exeter",
+    "country": "GB",
+    "lat": 50.72,
+    "lon": -3.53,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "gta",
+    "name": "Global Tapestry of Alternatives",
+    "url": "https://globaltapestryofalternatives.org/",
+    "kind": "network",
+    "units": [
+      16
+    ],
+    "text": "Connects local groups that live and test alternatives to the dominant economic system.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "goodancestors",
+    "name": "Good Ancestors",
+    "url": "https://www.goodancestors.org.au/",
+    "kind": "institute",
+    "units": [
+      11,
+      13
+    ],
+    "text": "Works for Australian policies that protect future generations from extreme risks.",
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lon": 144.96,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "grantham",
+    "name": "Grantham Research Institute on Climate Change and the Environment",
+    "url": "https://www.lse.ac.uk/granthaminstitute/",
+    "kind": "university",
+    "units": [
+      9,
+      15
+    ],
+    "text": "Economic research on climate change. Part of the London School of Economics.",
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lon": -0.13,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "hpi",
+    "name": "Hiroshima Peace Institute",
+    "url": "https://www.peace.hiroshima-cu.ac.jp/en/",
+    "kind": "university",
+    "units": [
+      8,
+      13
+    ],
+    "text": "Peace research with a focus on nuclear weapons and Asia. Part of Hiroshima City University.",
+    "city": "Hiroshima",
+    "country": "JP",
+    "lat": 34.4,
+    "lon": 132.45,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "icpac",
+    "name": "IGAD Climate Prediction and Applications Centre",
+    "url": "https://www.icpac.net/",
+    "kind": "un",
+    "units": [
+      6,
+      9
+    ],
+    "text": "Climate centre for eleven countries in East Africa. It gives early warnings of droughts and hunger.",
+    "city": "Nairobi",
+    "country": "KE",
+    "lat": -1.28,
+    "lon": 36.82,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "igarape",
+    "name": "Igarapé Institute",
+    "url": "https://igarape.org.br/en/",
+    "kind": "institute",
+    "units": [
+      9,
+      13
+    ],
+    "text": "Brazilian institute that works on security, climate and technology.",
+    "city": "Rio de Janeiro",
+    "country": "BR",
+    "lat": -22.91,
+    "lon": -43.18,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "ilina",
+    "name": "ILINA Program",
+    "url": "https://www.ilinaprogram.org/",
+    "kind": "institute",
+    "units": [
+      11,
+      14
+    ],
+    "text": "Research and training on the governance of AI in Africa.",
+    "region": "africa",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "ien",
+    "name": "Indigenous Environmental Network",
+    "url": "https://www.ienearth.org/",
+    "kind": "network",
+    "units": [
+      9,
+      16
+    ],
+    "text": "Alliance of Indigenous peoples and communities for environmental and climate justice.",
+    "city": "Bemidji",
+    "country": "US",
+    "lat": 47.47,
+    "lon": -94.88,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "iaiig",
+    "name": "Institute for AI International Governance, Tsinghua University",
+    "url": "https://aiig.tsinghua.edu.cn/en/",
+    "kind": "university",
+    "units": [
+      11,
+      13
+    ],
+    "text": "Chinese research institute for international rules on AI.",
+    "city": "Beijing",
+    "country": "CN",
+    "lat": 39.91,
+    "lon": 116.4,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "iffs",
+    "name": "Institute for Futures Studies",
+    "url": "https://www.iffs.se/en/",
+    "kind": "institute",
+    "units": [
+      1,
+      12,
+      13
+    ],
+    "text": "Research on questions that decide the future of society. The Mimir Center for Long Term Futures Research belongs to it.",
+    "city": "Stockholm",
+    "country": "SE",
+    "lat": 59.33,
+    "lon": 18.07,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "lawai",
+    "name": "Institute for Law & AI",
+    "url": "https://law-ai.org/",
+    "kind": "institute",
+    "units": [
+      11,
+      14
+    ],
+    "text": "Legal research on the governance of advanced AI.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "imau",
+    "name": "Institute for Marine and Atmospheric Research Utrecht",
+    "url": "https://www.uu.nl/en/research/institute-for-marine-and-atmospheric-research-imau",
+    "kind": "university",
+    "units": [
+      9
+    ],
+    "text": "Climate physics. The institute studies whether the Atlantic overturning circulation could collapse. Part of Utrecht University.",
+    "city": "Utrecht",
+    "country": "NL",
+    "lat": 52.09,
+    "lon": 5.12,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "inetox",
+    "name": "Institute for New Economic Thinking at the Oxford Martin School",
+    "url": "https://www.inet.ox.ac.uk/",
+    "kind": "university",
+    "units": [
+      5,
+      15
+    ],
+    "text": "Economic research with methods from complexity science. Part of the University of Oxford.",
+    "city": "Oxford",
+    "country": "GB",
+    "lat": 51.75,
+    "lon": -1.26,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "ifsh",
+    "name": "Institute for Peace Research and Security Policy, Hamburg (IFSH)",
+    "url": "https://www.ifsh.de/en/",
+    "kind": "institute",
+    "units": [
+      13,
+      14
+    ],
+    "text": "German institute for research on arms control, new technologies and European security.",
+    "city": "Hamburg",
+    "country": "DE",
+    "lat": 53.55,
+    "lon": 9.99,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "iss",
+    "name": "Institute for Security Studies",
+    "url": "https://issafrica.org/",
+    "kind": "institute",
+    "units": [
+      12,
+      13
+    ],
+    "text": "African research institute for security. Its programme African Futures makes long-term forecasts for the continent.",
+    "city": "Pretoria",
+    "country": "ZA",
+    "lat": -25.74,
+    "lon": 28.19,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "iftf",
+    "name": "Institute for the Future",
+    "url": "https://www.iftf.org/",
+    "kind": "institute",
+    "units": [
+      12
+    ],
+    "text": "Teaches methods of foresight and publishes forecasts for the next ten years.",
+    "city": "Palo Alto",
+    "country": "US",
+    "lat": 37.44,
+    "lon": -122.14,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "ipur",
+    "name": "Institute for the Public Understanding of Risk",
+    "url": "https://ipur.nus.edu.sg/",
+    "kind": "university",
+    "units": [
+      4
+    ],
+    "text": "Studies how people in Asia understand risks and how to explain them. Part of the National University of Singapore.",
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.29,
+    "lon": 103.85,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "interface",
+    "name": "interface",
+    "url": "https://www.interface-eu.org/",
+    "kind": "institute",
+    "units": [
+      11,
+      13
+    ],
+    "text": "European think tank for technology policy, including AI, chips and cyber security.",
+    "city": "Berlin",
+    "country": "DE",
+    "lat": 52.52,
+    "lon": 13.41,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "ipcc",
+    "name": "Intergovernmental Panel on Climate Change",
+    "url": "https://www.ipcc.ch/",
+    "kind": "un",
+    "units": [
+      9
+    ],
+    "text": "Collects and judges the state of climate research for all governments.",
+    "city": "Geneva",
+    "country": "CH",
+    "lat": 46.2,
+    "lon": 6.15,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "iaea",
+    "name": "International Atomic Energy Agency",
+    "url": "https://www.iaea.org/",
+    "kind": "un",
+    "units": [
+      7,
+      14
+    ],
+    "text": "Checks that states use nuclear material only for peaceful purposes and works on the safety of nuclear plants.",
+    "city": "Vienna",
+    "country": "AT",
+    "lat": 48.21,
+    "lon": 16.37,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "ibbis",
+    "name": "International Biosecurity and Biosafety Initiative for Science (IBBIS)",
+    "url": "https://ibbis.bio/",
+    "kind": "institute",
+    "units": [
+      10
+    ],
+    "text": "Develops tools that check orders of synthetic DNA, so that dangerous sequences do not reach the wrong people.",
+    "city": "Geneva",
+    "country": "CH",
+    "lat": 46.2,
+    "lon": 6.15,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "ican",
+    "name": "International Campaign to Abolish Nuclear Weapons",
+    "url": "https://www.icanw.org/",
+    "kind": "network",
+    "units": [
+      13,
+      14
+    ],
+    "text": "Campaign of several hundred organizations for the treaty that prohibits nuclear weapons.",
+    "city": "Geneva",
+    "country": "CH",
+    "lat": 46.2,
+    "lon": 6.15,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "icccad",
+    "name": "International Centre for Climate Change and Development",
+    "url": "https://icccad.net/",
+    "kind": "institute",
+    "units": [
+      9,
+      16
+    ],
+    "text": "Research and teaching on how people in countries with low incomes can adapt to climate change.",
+    "city": "Dhaka",
+    "country": "BD",
+    "lat": 23.71,
+    "lon": 90.41,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "ifpri",
+    "name": "International Food Policy Research Institute",
+    "url": "https://www.ifpri.org/",
+    "kind": "institute",
+    "units": [
+      6,
+      15
+    ],
+    "text": "Research on policies against hunger, including the effects of wars and price shocks on food.",
+    "city": "Washington, DC",
+    "country": "US",
+    "lat": 38.9,
+    "lon": -77.04,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "iiasa",
+    "name": "International Institute for Applied Systems Analysis",
+    "url": "https://iiasa.ac.at/",
+    "kind": "institute",
+    "units": [
+      5,
+      9,
+      15
+    ],
+    "text": "Studies problems that no state can solve alone, such as climate, energy and population.",
+    "city": "Laxenburg",
+    "country": "AT",
+    "lat": 48.07,
+    "lon": 16.36,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "ippnw",
+    "name": "International Physicians for the Prevention of Nuclear War",
+    "url": "https://www.ippnw.org/",
+    "kind": "network",
+    "units": [
+      9,
+      13
+    ],
+    "text": "Doctors who study and explain the effects of nuclear war on health, climate and food.",
+    "city": "Malden",
+    "country": "US",
+    "lat": 42.43,
+    "lon": -71.07,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "irides",
+    "name": "International Research Institute of Disaster Science",
+    "url": "https://irides.tohoku.ac.jp/eng/index.html",
+    "kind": "university",
+    "units": [
+      7,
+      8,
+      14
+    ],
+    "text": "Studies earthquakes, tsunamis and reconstruction after 2011. Part of Tohoku University.",
+    "city": "Sendai",
+    "country": "JP",
+    "lat": 38.27,
+    "lon": 140.87,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "isc",
+    "name": "International Science Council",
+    "url": "https://council.science/",
+    "kind": "network",
+    "units": [
+      2,
+      5,
+      9
+    ],
+    "text": "Connects the scientific academies and unions of the world. With the UN, it published a briefing note on systemic risk.",
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.85,
+    "lon": 2.35,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "ipbes",
+    "name": "IPBES",
+    "url": "https://www.ipbes.net/",
+    "kind": "un",
+    "units": [
+      10,
+      16
+    ],
+    "text": "Does the same work as the IPCC for nature and biodiversity.",
+    "city": "Bonn",
+    "country": "DE",
+    "lat": 50.73,
+    "lon": 7.1,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "cns",
+    "name": "James Martin Center for Nonproliferation Studies",
+    "url": "https://nonproliferation.org/",
+    "kind": "university",
+    "units": [
+      13,
+      14
+    ],
+    "text": "Trains specialists on the control of nuclear, chemical and biological weapons. Part of the Middlebury Institute.",
+    "city": "Monterey",
+    "country": "US",
+    "lat": 36.6,
+    "lon": -121.89,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "aisijapan",
+    "name": "Japan AI Safety Institute",
+    "url": "https://aisi.go.jp/",
+    "kind": "un",
+    "units": [
+      11
+    ],
+    "text": "Institute of the Japanese government for methods to evaluate the safety of AI.",
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.69,
+    "lon": 139.69,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "jhchs",
+    "name": "Johns Hopkins Center for Health Security",
+    "url": "https://centerforhealthsecurity.org/",
+    "kind": "university",
+    "units": [
+      10
+    ],
+    "text": "Research on epidemics, biological weapons and the preparation of health systems.",
+    "city": "Baltimore",
+    "country": "US",
+    "lat": 39.29,
+    "lon": -76.61,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "jrc",
+    "name": "Joint Research Centre of the European Commission",
+    "url": "https://joint-research-centre.ec.europa.eu/index_en",
+    "kind": "un",
+    "units": [
+      7,
+      9,
+      12
+    ],
+    "text": "Science service of the European Commission. It publishes data on disasters and works on foresight.",
+    "city": "Ispra",
+    "country": "IT",
+    "lat": 45.81,
+    "lon": 8.61,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "kira",
+    "name": "KIRA Center",
+    "url": "https://kira.eu/",
+    "kind": "institute",
+    "units": [
+      11
+    ],
+    "text": "German think tank for the risks and effects of advanced AI.",
+    "city": "Berlin",
+    "country": "DE",
+    "lat": 52.52,
+    "lon": 13.41,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "clacso",
+    "name": "Latin American Council of Social Sciences (CLACSO)",
+    "url": "https://www.clacso.org/",
+    "kind": "network",
+    "units": [
+      16
+    ],
+    "text": "Network of research centres in Latin America and the Caribbean, with a large open library.",
+    "city": "Buenos Aires",
+    "country": "AR",
+    "lat": -34.61,
+    "lon": -58.38,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "lawzero",
+    "name": "LawZero",
+    "url": "https://lawzero.org/en",
+    "kind": "institute",
+    "units": [
+      11
+    ],
+    "text": "Research organization of Yoshua Bengio for AI systems that are safe by design.",
+    "city": "Montreal",
+    "country": "CA",
+    "lat": 45.51,
+    "lon": -73.59,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "lcfi",
+    "name": "Leverhulme Centre for the Future of Intelligence",
+    "url": "https://www.lcfi.ac.uk/",
+    "kind": "university",
+    "units": [
+      1,
+      11,
+      16
+    ],
+    "text": "Brings philosophers, historians and computer scientists together to study what AI means for people. Based at the University of Cambridge.",
+    "city": "Cambridge",
+    "country": "GB",
+    "lat": 52.2,
+    "lon": 0.12,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "lrf",
+    "name": "Lloyd’s Register Foundation, World Risk Poll",
+    "url": "https://wrp.lrfoundation.org.uk/",
+    "kind": "institute",
+    "units": [
+      4,
+      7
+    ],
+    "text": "Asks people in more than 140 countries which risks they fear and which ones they have experienced.",
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lon": -0.13,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "longnow",
+    "name": "Long Now Foundation",
+    "url": "https://longnow.org/",
+    "kind": "institute",
+    "units": [
+      1,
+      12
+    ],
+    "text": "Encourages people to think in periods of ten thousand years. It is building a clock for this time.",
+    "city": "San Francisco",
+    "country": "US",
+    "lat": 37.77,
+    "lon": -122.42,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "miri",
+    "name": "Machine Intelligence Research Institute",
+    "url": "https://intelligence.org/",
+    "kind": "institute",
+    "units": [
+      11
+    ],
+    "text": "One of the first organizations for the safety of AI. It warns of systems that people cannot control.",
+    "city": "Berkeley",
+    "country": "US",
+    "lat": 37.87,
+    "lon": -122.27,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "geoanth",
+    "name": "Max Planck Institute of Geoanthropology",
+    "url": "https://www.gea.mpg.de/",
+    "kind": "institute",
+    "units": [
+      8,
+      9
+    ],
+    "text": "Studies how human societies and the Earth system have changed each other over long periods.",
+    "city": "Jena",
+    "country": "DE",
+    "lat": 50.93,
+    "lon": 11.59,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "metoffice",
+    "name": "Met Office Hadley Centre",
+    "url": "https://weather.metoffice.gov.uk/climate/met-office-hadley-centre",
+    "kind": "un",
+    "units": [
+      9
+    ],
+    "text": "Climate research centre of the British weather service.",
+    "city": "Exeter",
+    "country": "GB",
+    "lat": 50.72,
+    "lon": -3.53,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "metr",
+    "name": "METR",
+    "url": "https://metr.org/",
+    "kind": "institute",
+    "units": [
+      11
+    ],
+    "text": "Measures which tasks AI systems can do on their own and how long these tasks may be.",
+    "city": "Berkeley",
+    "country": "US",
+    "lat": 37.87,
+    "lon": -122.27,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "mila",
+    "name": "Mila, Quebec Artificial Intelligence Institute",
+    "url": "https://mila.quebec/en",
+    "kind": "institute",
+    "units": [
+      11
+    ],
+    "text": "Large research institute for machine learning, founded by Yoshua Bengio. Safety is one of its themes.",
+    "city": "Montreal",
+    "country": "CA",
+    "lat": 45.51,
+    "lon": -73.59,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "mirror",
+    "name": "Mirror Biology Dialogues Fund",
+    "url": "https://www.mbdialogues.org/",
+    "kind": "institute",
+    "units": [
+      10,
+      12
+    ],
+    "text": "Organizes the international debate about the risks of mirror life, the subject of a reading in Unit 12.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "cemaden",
+    "name": "National Center for Monitoring and Early Warnings of Natural Disasters (Cemaden)",
+    "url": "https://www.gov.br/cemaden/pt-br",
+    "kind": "un",
+    "units": [
+      7,
+      9,
+      14
+    ],
+    "text": "Brazilian centre that watches rain, rivers and slopes and warns of disasters.",
+    "city": "São José dos Campos",
+    "country": "BR",
+    "lat": -23.18,
+    "lon": -45.89,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "swpc",
+    "name": "NOAA Space Weather Prediction Center",
+    "url": "https://www.spaceweather.gov/",
+    "kind": "un",
+    "units": [
+      7
+    ],
+    "text": "Warns of solar storms that can damage power grids and satellites.",
+    "city": "Boulder",
+    "country": "US",
+    "lat": 40.01,
+    "lon": -105.27,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "nti",
+    "name": "Nuclear Threat Initiative",
+    "url": "https://www.nti.org/",
+    "kind": "institute",
+    "units": [
+      10,
+      13
+    ],
+    "text": "Works against nuclear and biological threats and publishes two indexes on the security of states.",
+    "city": "Washington, DC",
+    "country": "US",
+    "lat": 38.9,
+    "lon": -77.04,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "orcg",
+    "name": "Observatorio de Riesgos Catastróficos Globales",
+    "url": "https://www.orcg.info/",
+    "kind": "institute",
+    "units": [
+      2,
+      6,
+      10,
+      13
+    ],
+    "text": "Writes policy proposals on global catastrophic risks for Spanish-speaking countries.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "orf",
+    "name": "Observer Research Foundation",
+    "url": "https://www.orfonline.org/",
+    "kind": "institute",
+    "units": [
+      11,
+      13
+    ],
+    "text": "Indian think tank for foreign policy, security and technology.",
+    "city": "New Delhi",
+    "country": "IN",
+    "lat": 28.62,
+    "lon": 77.21,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "tab",
+    "name": "Office of Technology Assessment at the German Bundestag (TAB)",
+    "url": "https://www.tab-beim-bundestag.de/",
+    "kind": "un",
+    "units": [
+      7,
+      12,
+      13
+    ],
+    "text": "Advises the German parliament on the effects of technology. One of its studies describes a long power cut.",
+    "city": "Berlin",
+    "country": "DE",
+    "lat": 52.52,
+    "lon": 13.41,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "opanal",
+    "name": "OPANAL",
+    "url": "https://www.opanal.org/",
+    "kind": "un",
+    "units": [
+      14
+    ],
+    "text": "Agency of the 33 states of Latin America and the Caribbean that agreed on a zone without nuclear weapons.",
+    "city": "Mexico City",
+    "country": "MX",
+    "lat": 19.43,
+    "lon": -99.13,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "opcw",
+    "name": "Organisation for the Prohibition of Chemical Weapons",
+    "url": "https://www.opcw.org/",
+    "kind": "un",
+    "units": [
+      14
+    ],
+    "text": "Inspects factories and the destruction of stocks under the Chemical Weapons Convention.",
+    "city": "The Hague",
+    "country": "NL",
+    "lat": 52.08,
+    "lon": 4.3,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "prif",
+    "name": "Peace Research Institute Frankfurt",
+    "url": "https://www.prif.org/en/",
+    "kind": "institute",
+    "units": [
+      13,
+      14
+    ],
+    "text": "German institute for research on the causes of violence and on arms control.",
+    "city": "Frankfurt am Main",
+    "country": "DE",
+    "lat": 50.12,
+    "lon": 8.68,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "horizons",
+    "name": "Policy Horizons Canada",
+    "url": "https://horizons.service.canada.ca/en/home/index.shtml",
+    "kind": "un",
+    "units": [
+      12,
+      13
+    ],
+    "text": "Foresight office of the Canadian government. Its report “Disruptions on the Horizon” compares 35 possible crises.",
+    "region": "north-america",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "pik",
+    "name": "Potsdam Institute for Climate Impact Research",
+    "url": "https://www.pik-potsdam.de/en",
+    "kind": "institute",
+    "units": [
+      5,
+      6,
+      9
+    ],
+    "text": "Climate research, known for its work on tipping elements and planetary boundaries.",
+    "city": "Potsdam",
+    "country": "DE",
+    "lat": 52.4,
+    "lon": 13.07,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "ctbto",
+    "name": "Preparatory Commission for the Comprehensive Nuclear-Test-Ban Treaty Organization (CTBTO)",
+    "url": "https://www.ctbto.org/",
+    "kind": "un",
+    "units": [
+      7,
+      14
+    ],
+    "text": "Operates a worldwide network of stations that detects nuclear tests.",
+    "city": "Vienna",
+    "country": "AT",
+    "lat": 48.21,
+    "lon": 16.37,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "pugwash",
+    "name": "Pugwash Conferences on Science and World Affairs",
+    "url": "https://pugwash.org/",
+    "kind": "network",
+    "units": [
+      1,
+      13
+    ],
+    "text": "Brings scientists and politicians of opposing states together in confidential talks about nuclear weapons, since 1957.",
+    "city": "Geneva",
+    "country": "CH",
+    "lat": 46.2,
+    "lon": 6.15,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "rcc",
+    "name": "Rachel Carson Center for Environment and Society",
+    "url": "https://www.sprachlit.lmu.de/carsoncenter/en/",
+    "kind": "university",
+    "units": [
+      8,
+      16
+    ],
+    "text": "Research on environmental history and the environmental humanities. Part of LMU Munich.",
+    "city": "Munich",
+    "country": "DE",
+    "lat": 48.14,
+    "lon": 11.58,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "rand",
+    "name": "RAND",
+    "url": "https://www.rand.org/",
+    "kind": "institute",
+    "units": [
+      7,
+      10,
+      11,
+      13
+    ],
+    "text": "Large research organization for public policy. In 2024, it published an assessment of six global catastrophic risks.",
+    "city": "Santa Monica",
+    "country": "US",
+    "lat": 34.02,
+    "lon": -118.49,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "recna",
+    "name": "Research Center for Nuclear Weapons Abolition",
+    "url": "https://www.recna.nagasaki-u.ac.jp/recna/en-top",
+    "kind": "university",
+    "units": [
+      13,
+      14
+    ],
+    "text": "Research and education for a world without nuclear weapons. Part of Nagasaki University.",
+    "city": "Nagasaki",
+    "country": "JP",
+    "lat": 32.75,
+    "lon": 129.88,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "rifs",
+    "name": "Research Institute for Sustainability (RIFS)",
+    "url": "https://www.rifs-potsdam.de/",
+    "kind": "institute",
+    "units": [
+      5,
+      9,
+      13
+    ],
+    "text": "Research with politicians and citizens on sustainability, among other subjects on systemic risks. Part of the GFZ in Potsdam.",
+    "city": "Potsdam",
+    "country": "DE",
+    "lat": 52.4,
+    "lon": 13.07,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "rethink",
+    "name": "Rethink Priorities",
+    "url": "https://rethinkpriorities.org/",
+    "kind": "institute",
+    "units": [
+      1,
+      11
+    ],
+    "text": "Compares how much different problems matter, including existential risks and the wellbeing of animals.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "rki",
+    "name": "Robert Koch Institute",
+    "url": "https://www.rki.de/EN/Home/home_node.html",
+    "kind": "un",
+    "units": [
+      10
+    ],
+    "text": "Public health institute of the German government.",
+    "city": "Berlin",
+    "country": "DE",
+    "lat": 52.52,
+    "lon": 13.41,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "sfi",
+    "name": "Santa Fe Institute",
+    "url": "https://www.santafe.edu/",
+    "kind": "institute",
+    "units": [
+      3,
+      5
+    ],
+    "text": "Basic research on complex systems in nature and society.",
+    "city": "Santa Fe",
+    "country": "US",
+    "lat": 35.69,
+    "lon": -105.94,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "soif",
+    "name": "School of International Futures",
+    "url": "https://soif.global/",
+    "kind": "institute",
+    "units": [
+      12,
+      13
+    ],
+    "text": "Teaches governments and organizations how to use foresight and works for fairness between generations.",
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lon": -0.13,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "sprep",
+    "name": "Secretariat of the Pacific Regional Environment Programme",
+    "url": "https://www.sprep.org/",
+    "kind": "un",
+    "units": [
+      9,
+      14
+    ],
+    "text": "Organization of the Pacific island states for climate and environment.",
+    "city": "Apia",
+    "country": "WS",
+    "lat": -13.83,
+    "lon": -171.77,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "securebio",
+    "name": "SecureBio",
+    "url": "https://securebio.org/",
+    "kind": "institute",
+    "units": [
+      10,
+      11
+    ],
+    "text": "Works on early detection of new pathogens and on biological risks from AI.",
+    "city": "Cambridge",
+    "country": "US",
+    "lat": 42.38,
+    "lon": -71.11,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "simon",
+    "name": "Simon Institute for Longterm Governance",
+    "url": "https://simoninstitute.ch/",
+    "kind": "institute",
+    "units": [
+      11,
+      13
+    ],
+    "text": "Helps the United Nations and its member states to govern new technologies and long-term risks.",
+    "city": "Geneva",
+    "country": "CH",
+    "lat": 46.2,
+    "lon": 6.15,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "sash",
+    "name": "Singapore AI Safety Hub",
+    "url": "https://www.aisafety.sg/",
+    "kind": "network",
+    "units": [
+      11
+    ],
+    "text": "Office and meeting place for people in Singapore who work on the safety of AI.",
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.29,
+    "lon": 103.85,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "sra",
+    "name": "Society for Risk Analysis",
+    "url": "https://www.sra.org/",
+    "kind": "network",
+    "units": [
+      3,
+      4,
+      7
+    ],
+    "text": "Scientific society for the analysis of risks. It publishes the journal Risk Analysis.",
+    "city": "McLean",
+    "country": "US",
+    "lat": 38.93,
+    "lon": -77.18,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "seri",
+    "name": "Stanford Existential Risks Initiative",
+    "url": "https://seri.stanford.edu/",
+    "kind": "university",
+    "units": [
+      2,
+      13
+    ],
+    "text": "Courses, research projects and a yearly conference on existential risk for students. Part of Stanford University.",
+    "city": "Stanford",
+    "country": "US",
+    "lat": 37.42,
+    "lon": -122.17,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "sipri",
+    "name": "Stockholm International Peace Research Institute",
+    "url": "https://www.sipri.org/",
+    "kind": "institute",
+    "units": [
+      13,
+      14
+    ],
+    "text": "Publishes data on nuclear weapons, military spending and arms trade.",
+    "city": "Solna",
+    "country": "SE",
+    "lat": 59.36,
+    "lon": 18.0,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "src",
+    "name": "Stockholm Resilience Centre",
+    "url": "https://www.stockholmresilience.org/",
+    "kind": "university",
+    "units": [
+      5,
+      6,
+      9
+    ],
+    "text": "Studies how people and nature can cope with change. The planetary boundaries come from its network. Part of Stockholm University.",
+    "city": "Stockholm",
+    "country": "SE",
+    "lat": 59.33,
+    "lon": 18.07,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "tsr",
+    "name": "Technology Strategy Roleplay",
+    "url": "https://www.intelligencerising.org/",
+    "kind": "institute",
+    "units": [
+      11,
+      12
+    ],
+    "text": "Develops and runs Intelligence Rising, the second simulation of this course.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "clubofrome",
+    "name": "The Club of Rome",
+    "url": "https://www.clubofrome.org/",
+    "kind": "network",
+    "units": [
+      5,
+      12,
+      15
+    ],
+    "text": "Published “The Limits to Growth” in 1972 and works on ways out of the ecological crisis.",
+    "city": "Winterthur",
+    "country": "CH",
+    "lat": 47.51,
+    "lon": 8.72,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "degrees",
+    "name": "The Degrees Initiative",
+    "url": "https://www.degrees.ngo/",
+    "kind": "network",
+    "units": [
+      9,
+      16
+    ],
+    "text": "Supports researchers in the Global South who study the effects of reflecting sunlight to limit warming.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "tfs",
+    "name": "The Future Society",
+    "url": "https://thefuturesociety.org/",
+    "kind": "institute",
+    "units": [
+      11,
+      13
+    ],
+    "text": "Works on the governance of AI in Europe, the United States and at the United Nations.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "millennium",
+    "name": "The Millennium Project",
+    "url": "https://www.millennium-project.org/",
+    "kind": "network",
+    "units": [
+      12,
+      13
+    ],
+    "text": "Network of futures researchers in many countries. It publishes the “State of the Future” report.",
+    "city": "Washington, DC",
+    "country": "US",
+    "lat": 38.9,
+    "lon": -77.04,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "twn",
+    "name": "Third World Network",
+    "url": "https://www.twn.my/",
+    "kind": "network",
+    "units": [
+      9,
+      10,
+      16
+    ],
+    "text": "International network for research and policy from the point of view of the Global South.",
+    "city": "George Town",
+    "country": "MY",
+    "lat": 5.41,
+    "lon": 100.34,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "toda",
+    "name": "Toda Peace Institute",
+    "url": "https://toda.org/",
+    "kind": "institute",
+    "units": [
+      13
+    ],
+    "text": "Japanese institute for peace research with programmes on nuclear weapons, climate and conflict.",
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.69,
+    "lon": 139.69,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "ucs",
+    "name": "Union of Concerned Scientists",
+    "url": "https://www.ucs.org/",
+    "kind": "network",
+    "units": [
+      9,
+      13
+    ],
+    "text": "Scientists who work for climate protection and against nuclear weapons.",
+    "city": "Cambridge",
+    "country": "US",
+    "lat": 42.38,
+    "lon": -71.11,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "unidir",
+    "name": "United Nations Institute for Disarmament Research",
+    "url": "https://unidir.org/",
+    "kind": "un",
+    "units": [
+      11,
+      14
+    ],
+    "text": "Research of the United Nations on weapons, including nuclear risk and military AI.",
+    "city": "Geneva",
+    "country": "CH",
+    "lat": 46.2,
+    "lon": 6.15,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "unoda",
+    "name": "United Nations Office for Disarmament Affairs",
+    "url": "https://disarmament.unoda.org/en",
+    "kind": "un",
+    "units": [
+      13,
+      14
+    ],
+    "text": "Supports the treaties on weapons of mass destruction and the work of the UN on disarmament.",
+    "city": "New York",
+    "country": "US",
+    "lat": 40.71,
+    "lon": -74.01,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "undrr",
+    "name": "United Nations Office for Disaster Risk Reduction",
+    "url": "https://www.undrr.org/",
+    "kind": "un",
+    "units": [
+      2,
+      14
+    ],
+    "text": "Supports states in the use of the Sendai Framework, the international agreement on disasters.",
+    "city": "Geneva",
+    "country": "CH",
+    "lat": 46.2,
+    "lon": 6.15,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "unoosa",
+    "name": "United Nations Office for Outer Space Affairs",
+    "url": "https://www.unoosa.org/unoosa/index.html",
+    "kind": "un",
+    "units": [
+      7,
+      14
+    ],
+    "text": "Supports the treaties on outer space and the international groups that prepare for the impact of an asteroid.",
+    "city": "Vienna",
+    "country": "AT",
+    "lat": 48.21,
+    "lon": 16.37,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "ehs",
+    "name": "United Nations University, Institute for Environment and Human Security",
+    "url": "https://unu.edu/ehs",
+    "kind": "un",
+    "units": [
+      5,
+      9,
+      14
+    ],
+    "text": "Its report “Interconnected Disaster Risks” shows how disasters in different places are linked.",
+    "city": "Bonn",
+    "country": "DE",
+    "lat": 50.73,
+    "lon": 7.1,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "vcdnp",
+    "name": "Vienna Center for Disarmament and Non-Proliferation",
+    "url": "https://vcdnp.org/",
+    "kind": "institute",
+    "units": [
+      13,
+      14
+    ],
+    "text": "Research and courses on the treaties against nuclear weapons, close to the international organizations in Vienna.",
+    "city": "Vienna",
+    "country": "AT",
+    "lat": 48.21,
+    "lon": 16.37,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "weall",
+    "name": "Wellbeing Economy Alliance",
+    "url": "https://weall.org/",
+    "kind": "network",
+    "units": [
+      15,
+      16
+    ],
+    "text": "Connects organizations and governments that want an economy for the wellbeing of people and nature.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "wiser",
+    "name": "Wits Institute for Social and Economic Research (WiSER)",
+    "url": "https://wiser.wits.ac.za/",
+    "kind": "university",
+    "units": [
+      16
+    ],
+    "text": "Humanities and social sciences from an African point of view. Part of the University of the Witwatersrand.",
+    "city": "Johannesburg",
+    "country": "ZA",
+    "lat": -26.2,
+    "lon": 28.04,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "wef",
+    "name": "World Economic Forum, Global Risks Report",
+    "url": "https://www.weforum.org/publications/series/global-risks-report/",
+    "kind": "network",
+    "units": [
+      2,
+      5,
+      15
+    ],
+    "text": "Publishes a report on global risks each January, based on a survey of experts from business, politics and science.",
+    "city": "Geneva",
+    "country": "CH",
+    "lat": 46.2,
+    "lon": 6.15,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "wfp",
+    "name": "World Food Programme",
+    "url": "https://www.wfp.org/",
+    "kind": "un",
+    "units": [
+      6
+    ],
+    "text": "Brings food to people in crises and publishes a live map of hunger.",
+    "city": "Rome",
+    "country": "IT",
+    "lat": 41.89,
+    "lon": 12.51,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "wfsf",
+    "name": "World Futures Studies Federation",
+    "url": "https://wfsf.org/",
+    "kind": "network",
+    "units": [
+      12
+    ],
+    "text": "Worldwide association of futures researchers, founded in Paris in 1973.",
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "who",
+    "name": "World Health Organization",
+    "url": "https://www.who.int/",
+    "kind": "un",
+    "units": [
+      10,
+      14
+    ],
+    "text": "Leads the international reaction to epidemics. The International Health Regulations are its rules.",
+    "city": "Geneva",
+    "country": "CH",
+    "lat": 46.2,
+    "lon": 6.15,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "wmo",
+    "name": "World Meteorological Organization",
+    "url": "https://wmo.int/",
+    "kind": "un",
+    "units": [
+      9
+    ],
+    "text": "Observes weather, climate and water for all states and publishes a yearly report on the state of the climate.",
+    "city": "Geneva",
+    "country": "CH",
+    "lat": 46.2,
+    "lon": 6.15,
+    "checked": "2026-12-31",
+    "approved": false
+  },
+  {
+    "id": "ypccc",
+    "name": "Yale Program on Climate Change Communication",
+    "url": "https://climatecommunication.yale.edu/",
+    "kind": "university",
+    "units": [
+      4,
+      9
+    ],
+    "text": "Measures what people know and think about climate change. Part of Yale University.",
+    "city": "New Haven",
+    "country": "US",
+    "lat": 41.31,
+    "lon": -72.93,
+    "checked": "2026-12-31",
+    "approved": false
+  }
+]

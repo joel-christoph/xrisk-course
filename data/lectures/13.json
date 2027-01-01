@@ -1,0 +1,86 @@
+{
+ "unit": 13,
+ "version": 1,
+ "at": "2026-12-31",
+ "seconds": 879.5,
+ "media": "media/unit-13/9226275a/",
+ "captions": "ready",
+ "chapters": [
+  {
+   "t": 0,
+   "title": "Welcome"
+  },
+  {
+   "t": 39.5,
+   "title": "What to read for this unit"
+  },
+  {
+   "t": 72.2,
+   "title": "What's in this unit?"
+  },
+  {
+   "t": 86.6,
+   "title": "Von Neumann's warning"
+  },
+  {
+   "t": 121.7,
+   "title": "Political obstacles"
+  },
+  {
+   "t": 199.4,
+   "title": "Borders and secrecy"
+  },
+  {
+   "t": 273.1,
+   "title": "A map of global governance"
+  },
+  {
+   "t": 332.6,
+   "title": "Institutions for the future"
+  },
+  {
+   "t": 393.1,
+   "title": "Can deliberation work?"
+  },
+  {
+   "t": 461.4,
+   "title": "Many centres of action"
+  },
+  {
+   "t": 523.5,
+   "title": "The AI race"
+  },
+  {
+   "t": 573.7,
+   "title": "Deterrence for AI"
+  },
+  {
+   "t": 629.5,
+   "title": "A democratic dilemma"
+  },
+  {
+   "t": 677.4,
+   "title": "Back to von Neumann"
+  },
+  {
+   "t": 711.1,
+   "title": "Reflection questions"
+  },
+  {
+   "t": 743,
+   "title": "Answers and next units"
+  },
+  {
+   "t": 789.8,
+   "title": "So, what did we learn?"
+  },
+  {
+   "t": 863.3,
+   "title": "Contact"
+  },
+  {
+   "t": 874.5,
+   "title": "End"
+  }
+ ]
+}

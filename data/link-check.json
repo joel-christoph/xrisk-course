@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-31",
+  "checked": 575,
+  "dead": {
+    "http://existential-risks.com/": {
+      "why": "the server does not reply",
+      "code": "UND_ERR_CONNECT_TIMEOUT",
+      "since": "2026-12-31"
+    }
+  },
+  "seen": {
+    "https://doi.org/10.7208/chicago/9780226012896.001.0001": 1,
+    "https://www.uni-leipzig.de/personenprofil/mitarbeiter/felix-jawinski": 1,
+    "http://existential-risks.com/": 2,
+    "https://www.rki.de/EN/Home/home_node.html": 1,
+    "https://www.rifs-potsdam.de/": 1
+  }
+}
