@@ -1421,6 +1421,8 @@
 "Prepare": "Підготуватися",
 "Dates to be announced: {a}.": "Дати буде оголошено: {a}.",
 "Next deadline": "Найближчий термін",
+"Deadlines of the units": "Терміни для розділів",
+"Start of the course": "Початок курсу",
 "before the welcome session": "перед вітальною зустріччю",
 "<a>Unit #</a>: #% done": "<a>Розділ #</a>: виконано # %",
 "before the ParEvo briefing": "перед вступною зустріччю ParEvo",

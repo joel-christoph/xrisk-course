@@ -345,6 +345,8 @@ main:has(.ppl [data-who]:hover) .arcs path{opacity:.25}main:has([data-who=weitzd
 @media(max-width:400px){.count{gap:1rem}.w-tl>li{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+/* Today: the next session stands below a date that comes before it */
+.then{margin-top:1.4rem;padding-top:1.1rem;border-top:1px solid var(--line)}
 /* From page to page: a short change. The header stays, the drawing of a unit grows (see theme.js). */
 @media screen{.dir.cut>.rest{display:none}}
 /* A button that opens a file shows the focus of the hidden field */

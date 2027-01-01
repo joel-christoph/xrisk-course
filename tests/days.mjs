@@ -24,6 +24,8 @@ for (let day = from; day <= to; day = T.addDays(day, 1)) for (const [name, state
     const part = id => h.split(`id="${id}"`)[1]?.split('</section>')[0] || '', first = s => s.match(/datetime="([^"]+)"/)?.[1], late = d => d && (d.length > 10 ? new Date(d) : T.toDate(`${d}T23:59`));
     /* The first date of a part may only be over if the session is running now */
     const next = first(part('t-next')), due = first(part('t-due')); if (next && late(next) < now && !/running now|takes place today/.test(part('t-next'))) fault('today: the next session is over', where); if (due && late(due) < now) fault('today: the next deadline is over', where);
+    /* As long as students can apply, the last day for it comes before a later session */
+    const app = sem.sessions.find(x => x.type === 'deadline' && x.start && S.ends(x) > now); if (app && !S.over(sem, now) && (!next || app.start < next)) fault('today: the large card does not show the application deadline', where);
     const w = t.match(/week (\d+) of (\d+)/); if (w && +w[1] > +w[2]) fault('today: wrong week', where); if (/-\d+ (day|hour|minute)/.test(t)) fault('today: a negative time', where);
     if ((process.env.PRINT ?? '#') === name && at === '12:00' && tz === 'Europe/Berlin') { const k = t.split('Your progress stays')[0].replace(/^.*?\| Today \|[^|]*\|/, '').replace(/(\d+ ?(days?|hours?|minutes?)( \| )?)+/g, 'N days '); if (k !== last) { console.log(`${day}: ${k}\n`); last = k; } }
   }
