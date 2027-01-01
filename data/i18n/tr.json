@@ -871,6 +871,7 @@
 "No entry has all these words.": "Hiçbir kayıtta bu sözcüklerin tümü yok.",
 "Here are the closest ones.": "En yakın olanlar bunlar.",
 "Show all #": "# kaydın tümünü göster",
+"Show # more": "# sonuç daha göster",
 "{a}, week # of #": "{a}, hafta # / #",
 "# earlier date": "# geçmiş tarih",
 "Units {a} {b}": "Ünite {a}: {b}",

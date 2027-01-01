@@ -1097,6 +1097,7 @@
 "No entry has all these words.": "Ни одна запись не содержит всех этих слов.",
 "Here are the closest ones.": "Вот самые близкие.",
 "Show all #": "Показать все (#)",
+"Show # more": "Показать ещё #",
 "{a}, week # of #": "{a}, неделя # из #",
 "# earlier date": "Прошедшие даты: #",
 "Units {a} {b}": "Разделы {a} {b}",

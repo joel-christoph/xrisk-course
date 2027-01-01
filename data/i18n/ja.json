@@ -1095,6 +1095,7 @@
 "No entry has all these words.": "これらの語をすべて含む項目はありません。",
 "Here are the closest ones.": "最も近い項目を示します。",
 "Show all #": "#件すべてを表示",
+"Show # more": "さらに#件を表示",
 "{a}, week # of #": "{a}、第#週（全#週）",
 "# earlier date": "過去の日程#件",
 "Units {a} {b}": "ユニット{a} {b}",

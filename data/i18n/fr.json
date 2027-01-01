@@ -879,6 +879,7 @@
 "No entry has all these words.": "Aucune entrée ne contient tous ces mots.",
 "Here are the closest ones.": "Voici les plus proches.",
 "Show all #": "Tout afficher (#)",
+"Show # more": "Afficher # de plus",
 "{a}, week # of #": "{a}, semaine # sur #",
 "# earlier date": "# date passée",
 "Units {a} {b}": "Unités {a} {b}",

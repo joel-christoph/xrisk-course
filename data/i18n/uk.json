@@ -1097,6 +1097,7 @@
 "No entry has all these words.": "Жоден запис не містить усіх цих слів.",
 "Here are the closest ones.": "Ось найближчі.",
 "Show all #": "Показати всі (#)",
+"Show # more": "Показати ще #",
 "{a}, week # of #": "{a}, тиждень # з #",
 "# earlier date": "Попередні дати: #",
 "Units {a} {b}": "Розділи {a} {b}",

@@ -1095,6 +1095,7 @@
 "No entry has all these words.": "이 단어를 모두 포함한 항목이 없습니다.",
 "Here are the closest ones.": "가장 가까운 항목입니다.",
 "Show all #": "#개 모두 보기",
+"Show # more": "#개 더 보기",
 "{a}, week # of #": "{a}, #2주 중 #1주차",
 "# earlier date": "지난 날짜 #개",
 "Units {a} {b}": "단원 {a} {b}",

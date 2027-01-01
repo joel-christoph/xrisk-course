@@ -1094,6 +1094,7 @@
 "No entry has all these words.": "কোনো ভুক্তিতে এই সব শব্দ একসঙ্গে নেই।",
 "Here are the closest ones.": "সবচেয়ে কাছের ভুক্তিগুলো দেওয়া হলো।",
 "Show all #": "সব #টি দেখান",
+"Show # more": "আরও #টি দেখান",
 "{a}, week # of #": "{a}, সপ্তাহ # (মোট #)",
 "# earlier date": "#টি অতীত তারিখ",
 "Units {a} {b}": "ইউনিট {a} {b}",

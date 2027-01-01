@@ -1095,6 +1095,7 @@
 "No entry has all these words.": "没有条目包含所有这些词。",
 "Here are the closest ones.": "以下是最接近的条目。",
 "Show all #": "显示全部#条",
+"Show # more": "再显示#条",
 "{a}, week # of #": "{a}，第#周，共#周",
 "# earlier date": "#个已过日期",
 "Units {a} {b}": "单元{a} {b}",
