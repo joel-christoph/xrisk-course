@@ -140,6 +140,7 @@
     },
     "selection": "The course has 25 places. Your academic progress plays a significant role. The team also looks at your reasons, your interest in the subject, your English reading skills and your availability for all fixed sessions. The team wants a group from as many faculties as possible.",
     "binding": "Your written and oral contributions to both simulations are assessed. Once the team has confirmed your place, your participation is binding. You have one attempt.",
+    "recordingAndTexts": "In <a href=\"{root}simulations/intelligence-rising/\">Intelligence Rising</a>, the course team records the audio of the discussion after the game for its research. The provider of <a href=\"{root}simulations/parevo/\">ParEvo</a> may later use your texts in anonymous form for research on the method.",
     "credits": [
       [
         "Law",
