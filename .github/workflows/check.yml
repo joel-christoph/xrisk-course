@@ -1,8 +1,14 @@
 name: Test in three browsers
 # Opens every page in Chromium, Firefox and WebKit, then looks at the public address. Start it under Actions with "Run workflow".
-# The page of the run shows the report.
+# The page of the run shows the report. "Only the public address" takes a few minutes: it compares every public file with the files here.
 on:
   workflow_dispatch:
+    inputs:
+      part:
+        description: What to test
+        type: choice
+        options: [Everything, Only the public address]
+        default: Everything
 permissions:
   contents: read
 jobs:
@@ -15,13 +21,24 @@ jobs:
         with:
           node-version: 22
       - run: node build.mjs && node tools/pdf.mjs
-      - run: mkdir report && (node tests/links.mjs > report/links.txt || true) && (node tests/days.mjs > report/days.txt || true)
-      - run: mkdir /tmp/t && cd /tmp/t && npm init -y > /dev/null && npm install --no-audit --no-fund playwright axe-core > /dev/null && npx playwright install --with-deps chromium firefox webkit > /dev/null
-      - run: MODULES=/tmp/t node tests/browsers.mjs chromium,firefox,webkit report || true
-      - name: The public address
+      - run: mkdir report
+      - if: inputs.part != 'Only the public address'
+        run: (node tests/links.mjs > report/links.txt || true) && (node tests/days.mjs > report/days.txt || true)
+      - if: inputs.part != 'Only the public address'
+        run: mkdir /tmp/t && cd /tmp/t && npm init -y > /dev/null && npm install --no-audit --no-fund playwright axe-core > /dev/null && npx playwright install --with-deps chromium firefox webkit > /dev/null
+      - if: inputs.part != 'Only the public address'
+        run: MODULES=/tmp/t node tests/browsers.mjs chromium,firefox,webkit report || true
+      - name: The public address, its certificate, the old addresses and all files
+        run: |
+          SITE=$(node -p "require('./data/course.json').address"); HOST=$(node -p "new URL('$SITE').host")
+          { for h in $HOST www.$HOST; do echo "$h: $(dig +short A $h | xargs) $(dig +short AAAA $h | xargs)"; done
+            for u in https://$HOST/ http://$HOST/units/3/ https://www.$HOST/units/3/ https://joelchristoph.org/xrisk-course/units/3/ https://joelchristoph.org/xrisk-course/calendar/course.ics; do curl -sL --max-time 30 -o /dev/null -w "$u leads to %{url_effective}: %{http_code}, %{num_redirects} steps\n" $u || echo "$u: no answer, curl says $?"; done
+            echo | openssl s_client -connect $HOST:443 -servername $HOST 2>/dev/null | openssl x509 -noout -subject -issuer -dates; } > report/address.txt 2>&1 || true
+          (node tests/public.mjs $SITE 12 > report/public.txt 2>&1 || true)
+      - name: The public address in three browsers, and its speed
+        if: inputs.part != 'Only the public address'
         run: |
           SITE=$(node -p "require('./data/course.json').address")
-          (node tests/public.mjs $SITE 12 > report/public.txt 2>&1 || true)
           (SITE=$SITE SHOT=no JOBS=3 MODULES=/tmp/t node tests/browsers.mjs chromium,firefox,webkit /tmp/public > /dev/null 2>&1 || true); cp /tmp/public/report.txt report/public-browsers.txt || true
           for p in "" "" "" today/ units/ units/3/ units/14/ calendar/ path/; do for how in mobile desktop; do
             npx --yes lighthouse@13 "$SITE$p" --quiet --output=json --output-path=/tmp/lh.json $([ $how = desktop ] && echo --preset=desktop) --chrome-flags="--headless=new --no-sandbox" > /dev/null 2>&1 || true
