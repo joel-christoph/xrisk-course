@@ -685,5 +685,458 @@
     ],
     "checked": "2027-01-01",
     "approved": false
+  },
+  {
+    "id": "l-dr-strangelove",
+    "kind": "films",
+    "title": "Dr. Strangelove",
+    "by": "Kubrick (1964)",
+    "url": "https://en.wikipedia.org/wiki/Dr._Strangelove",
+    "access": "buy",
+    "text": "A comedy about a general who starts a nuclear war on his own.",
+    "units": [
+      13
+    ],
+    "checked": "2027-01-02",
+    "approved": false
+  },
+  {
+    "id": "l-wargames",
+    "kind": "films",
+    "title": "WarGames",
+    "by": "Badham (1983)",
+    "url": "https://en.wikipedia.org/wiki/WarGames",
+    "access": "buy",
+    "text": "A boy nearly starts a nuclear war because a computer cannot tell a game from reality.",
+    "units": [
+      11,
+      13
+    ],
+    "checked": "2027-01-02",
+    "approved": false
+  },
+  {
+    "id": "l-threads",
+    "kind": "films",
+    "title": "Threads",
+    "by": "Jackson (1984)",
+    "url": "https://en.wikipedia.org/wiki/Threads_(1984_film)",
+    "access": "buy",
+    "text": "Two families in Sheffield before, during and after a nuclear war.",
+    "units": [
+      6,
+      7,
+      13
+    ],
+    "checked": "2027-01-02",
+    "approved": false
+  },
+  {
+    "id": "l-man-who-saved-the-world",
+    "kind": "films",
+    "title": "The Man Who Saved the World",
+    "by": "Anthony (2013)",
+    "url": "https://en.wikipedia.org/wiki/The_Man_Who_Saved_the_World",
+    "access": "buy",
+    "text": "In 1983, a Soviet officer rightly takes the missiles on his screen for a false alarm.",
+    "units": [
+      4,
+      13
+    ],
+    "checked": "2027-01-02",
+    "approved": false
+  },
+  {
+    "id": "l-chernobyl",
+    "kind": "films",
+    "title": "Chernobyl",
+    "by": "Mazin (2019)",
+    "url": "https://en.wikipedia.org/wiki/Chernobyl_(miniseries)",
+    "access": "buy",
+    "text": "A series about the reactor accident of 1986 and the people who kept silent about it.",
+    "units": [
+      7
+    ],
+    "checked": "2027-01-02",
+    "approved": false
+  },
+  {
+    "id": "l-house-of-dynamite",
+    "kind": "films",
+    "title": "A House of Dynamite",
+    "by": "Bigelow (2025)",
+    "url": "https://en.wikipedia.org/wiki/A_House_of_Dynamite",
+    "access": "buy",
+    "text": "A missile flies towards Chicago and the government has only minutes to decide.",
+    "units": [
+      4,
+      13
+    ],
+    "checked": "2027-01-02",
+    "approved": false
+  },
+  {
+    "id": "l-children-of-men",
+    "kind": "films",
+    "title": "Children of Men",
+    "by": "Cuarón (2006)",
+    "url": "https://en.wikipedia.org/wiki/Children_of_Men",
+    "access": "buy",
+    "text": "In 2027, no child has been born for about twenty years.",
+    "units": [
+      1
+    ],
+    "checked": "2027-01-02",
+    "approved": false
+  },
+  {
+    "id": "l-pumzi",
+    "kind": "films",
+    "title": "Pumzi",
+    "by": "Kahiu (2009)",
+    "url": "https://en.wikipedia.org/wiki/Pumzi",
+    "access": "buy",
+    "text": "A short film from Kenya about a woman who looks for living soil after a war over water.",
+    "units": [
+      9,
+      16
+    ],
+    "checked": "2027-01-02",
+    "approved": false
+  },
+  {
+    "id": "l-oppenheimer",
+    "kind": "films",
+    "title": "Oppenheimer",
+    "by": "Nolan (2023)",
+    "url": "https://en.wikipedia.org/wiki/Oppenheimer_(film)",
+    "access": "buy",
+    "text": "Before the first nuclear test, physicists ask whether the explosion could set the atmosphere on fire.",
+    "units": [
+      1,
+      3
+    ],
+    "checked": "2027-01-02",
+    "approved": false
+  },
+  {
+    "id": "l-rur",
+    "kind": "fiction",
+    "title": "R.U.R. (Rossum’s Universal Robots)",
+    "by": "Čapek (1920)",
+    "url": "https://www.gutenberg.org/ebooks/59112",
+    "access": "public",
+    "text": "This play about robots that turn against humanity gave the world the word “robot”.",
+    "units": [
+      11
+    ],
+    "checked": "2027-01-02",
+    "approved": false
+  },
+  {
+    "id": "l-last-man",
+    "kind": "fiction",
+    "title": "The Last Man",
+    "by": "Shelley (1826)",
+    "url": "https://www.gutenberg.org/ebooks/18247",
+    "access": "public",
+    "text": "A plague spreads around the world until one man is left.",
+    "units": [
+      1,
+      10
+    ],
+    "checked": "2027-01-02",
+    "approved": false
+  },
+  {
+    "id": "l-the-star",
+    "kind": "fiction",
+    "title": "The Star",
+    "by": "Wells (1897)",
+    "url": "https://www.gutenberg.org/ebooks/27365",
+    "access": "public",
+    "text": "A star comes close to the Earth and brings floods, earthquakes and heat.",
+    "units": [
+      2
+    ],
+    "checked": "2027-01-02",
+    "approved": false
+  },
+  {
+    "id": "l-the-plague",
+    "kind": "fiction",
+    "title": "The Plague",
+    "by": "Camus (1947)",
+    "url": "https://en.wikipedia.org/wiki/The_Plague_(novel)",
+    "access": "buy",
+    "text": "An epidemic cuts off a city in Algeria from the rest of the world.",
+    "units": [
+      4,
+      10
+    ],
+    "checked": "2027-01-02",
+    "approved": false
+  },
+  {
+    "id": "l-physicists",
+    "kind": "fiction",
+    "title": "The Physicists (Die Physiker)",
+    "by": "Dürrenmatt (1961)",
+    "url": "https://en.wikipedia.org/wiki/The_Physicists",
+    "access": "buy",
+    "text": "A physicist pretends to be insane so that no one can misuse his discovery.",
+    "units": [
+      1,
+      14
+    ],
+    "checked": "2027-01-02",
+    "approved": false
+  },
+  {
+    "id": "l-parable-of-the-sower",
+    "kind": "fiction",
+    "title": "Parable of the Sower",
+    "by": "Butler (1993)",
+    "url": "https://en.wikipedia.org/wiki/Parable_of_the_Sower_(novel)",
+    "access": "buy",
+    "text": "In the California of the 2020s, a young woman founds a community in a time of drought and violence.",
+    "units": [
+      8,
+      16
+    ],
+    "checked": "2027-01-02",
+    "approved": false
+  },
+  {
+    "id": "l-oryx-and-crake",
+    "kind": "fiction",
+    "title": "Oryx and Crake",
+    "by": "Atwood (2003)",
+    "url": "https://en.wikipedia.org/wiki/Oryx_and_Crake",
+    "access": "buy",
+    "text": "A scientist creates a virus that kills almost all people.",
+    "units": [
+      10
+    ],
+    "checked": "2027-01-02",
+    "approved": false
+  },
+  {
+    "id": "l-moon-of-the-crusted-snow",
+    "kind": "fiction",
+    "title": "Moon of the Crusted Snow",
+    "by": "Rice (2018)",
+    "url": "https://en.wikipedia.org/wiki/Moon_of_the_Crusted_Snow",
+    "access": "buy",
+    "text": "Power and telephones fail, so an Anishinaabe community in northern Canada has to rely on itself.",
+    "units": [
+      7,
+      16
+    ],
+    "checked": "2027-01-02",
+    "approved": false
+  },
+  {
+    "id": "l-barefoot-gen",
+    "kind": "fiction",
+    "title": "Barefoot Gen",
+    "by": "Nakazawa (1973)",
+    "url": "https://en.wikipedia.org/wiki/Barefoot_Gen",
+    "access": "buy",
+    "text": "A comic by an author who was a child in Hiroshima when the bomb fell.",
+    "units": [
+      13
+    ],
+    "checked": "2027-01-02",
+    "approved": false
+  },
+  {
+    "id": "l-ozymandias",
+    "kind": "music",
+    "title": "Ozymandias",
+    "by": "Shelley (1818)",
+    "url": "https://www.poetryfoundation.org/poems/46565/ozymandias",
+    "access": "public",
+    "text": "A broken statue in the desert is all that is left of a great king.",
+    "units": [
+      8
+    ],
+    "checked": "2027-01-02",
+    "approved": false
+  },
+  {
+    "id": "l-soft-rains",
+    "kind": "music",
+    "title": "There Will Come Soft Rains",
+    "by": "Teasdale (1918)",
+    "url": "https://poets.org/poem/there-will-come-soft-rains",
+    "access": "public",
+    "text": "Birds and trees would not notice if humanity were gone.",
+    "units": [
+      1,
+      13
+    ],
+    "checked": "2027-01-02",
+    "approved": false
+  },
+  {
+    "id": "l-fire-and-ice",
+    "kind": "music",
+    "title": "Fire and Ice",
+    "by": "Frost (1920)",
+    "url": "https://www.poetryfoundation.org/poems/44263/fire-and-ice",
+    "access": "public",
+    "text": "Nine lines about two ways in which the world could end.",
+    "units": [
+      1,
+      2
+    ],
+    "checked": "2027-01-02",
+    "approved": false
+  },
+  {
+    "id": "l-weltende",
+    "kind": "music",
+    "title": "Weltende (End of the World)",
+    "by": "van Hoddis (1911)",
+    "url": "https://de.wikipedia.org/wiki/Weltende_(Jakob_van_Hoddis)",
+    "access": "public",
+    "text": "Eight lines in German about the end of the world.",
+    "units": [
+      4
+    ],
+    "checked": "2027-01-02",
+    "approved": false
+  },
+  {
+    "id": "l-song-end-world",
+    "kind": "music",
+    "title": "A Song on the End of the World",
+    "by": "Miłosz (1944)",
+    "url": "https://poets.org/poem/song-end-world",
+    "access": "free",
+    "text": "The world ends on an ordinary day and only an old man notices.",
+    "units": [
+      4
+    ],
+    "checked": "2027-01-02",
+    "approved": false
+  },
+  {
+    "id": "l-dear-matafele-peinam",
+    "kind": "music",
+    "title": "Dear Matafele Peinam",
+    "by": "Jetñil-Kijiner (2014)",
+    "url": "https://www.kathyjetnilkijiner.com/videos-featuring-kathy/",
+    "access": "free",
+    "text": "A poet from the Marshall Islands read this promise to her daughter at the UN climate summit.",
+    "units": [
+      9,
+      16
+    ],
+    "checked": "2027-01-02",
+    "approved": false
+  },
+  {
+    "id": "l-umashimenkana",
+    "kind": "music",
+    "title": "Umashimenkana (Bringing Forth New Life)",
+    "by": "Kurihara (1946)",
+    "url": "https://en.wikipedia.org/wiki/Sadako_Kurihara",
+    "access": "buy",
+    "text": "In a dark shelter in Hiroshima, an injured midwife helps at a birth.",
+    "units": [
+      13
+    ],
+    "checked": "2027-01-02",
+    "approved": false
+  },
+  {
+    "id": "l-99-luftballons",
+    "kind": "music",
+    "title": "99 Luftballons",
+    "by": "Nena (1983)",
+    "url": "https://en.wikipedia.org/wiki/99_Luftballons",
+    "access": "buy",
+    "text": "Balloons cause a false alarm that becomes a war.",
+    "units": [
+      4,
+      13
+    ],
+    "checked": "2027-01-02",
+    "approved": false
+  },
+  {
+    "id": "l-hard-rain",
+    "kind": "music",
+    "title": "A Hard Rain’s a-Gonna Fall",
+    "by": "Dylan (1963)",
+    "url": "https://en.wikipedia.org/wiki/A_Hard_Rain%27s_a-Gonna_Fall",
+    "access": "buy",
+    "text": "Bob Dylan wrote this song in 1962, the year of the Cuban missile crisis.",
+    "units": [
+      13
+    ],
+    "checked": "2027-01-02",
+    "approved": false
+  },
+  {
+    "id": "l-evolution-of-trust",
+    "kind": "games",
+    "title": "The Evolution of Trust",
+    "by": "Case (2017)",
+    "url": "https://ncase.me/trust/",
+    "access": "free",
+    "text": "In 30 minutes, you learn when people help each other and when they cheat.",
+    "units": [
+      13,
+      14,
+      15
+    ],
+    "checked": "2027-01-02",
+    "approved": false
+  },
+  {
+    "id": "l-universal-paperclips",
+    "kind": "games",
+    "title": "Universal Paperclips",
+    "by": "Lantz (2017)",
+    "url": "https://www.decisionproblem.com/paperclips/",
+    "access": "free",
+    "text": "You are an AI with one goal: more paperclips.",
+    "units": [
+      11
+    ],
+    "checked": "2027-01-02",
+    "approved": false
+  },
+  {
+    "id": "l-survive-the-century",
+    "kind": "games",
+    "title": "Survive the Century",
+    "by": "Beckbessinger et al. (2021)",
+    "url": "https://survivethecentury.net/",
+    "access": "free",
+    "text": "You lead a news service and influence the climate until 2100.",
+    "units": [
+      9,
+      12
+    ],
+    "checked": "2027-01-02",
+    "approved": false
+  },
+  {
+    "id": "l-pandemic",
+    "kind": "games",
+    "title": "Pandemic",
+    "by": "Leacock (2008)",
+    "url": "https://en.wikipedia.org/wiki/Pandemic_(board_game)",
+    "access": "buy",
+    "text": "A board game in which the players fight four diseases together.",
+    "units": [
+      10
+    ],
+    "checked": "2027-01-02",
+    "approved": false
   }
 ]

@@ -343,7 +343,7 @@ VIEW.news = async id => {
 
 /* ---------- Changes: compare, publish, restore ---------- */
 /* One change in the words of a lecturer: title, what is different, and the page on which it is visible */
-const PAGES = { 'data/news.json': 'today/', 'data/faq.json': 'questions/', 'data/questions.json': 'questions/', 'data/glossary.json': 'glossary/', 'data/simulations.json': 'simulations/', 'data/team.json': 'people/', 'data/library.json': 'library/', 'data/organisations.json': 'field/', 'data/careers.json': 'careers/' };
+const PAGES = { 'data/news.json': 'today/', 'data/faq.json': 'questions/', 'data/questions.json': 'questions/', 'data/glossary.json': 'glossary/', 'data/simulations.json': 'simulations/', 'data/team.json': 'people/', 'data/library.json': 'library/', 'data/organisations.json': 'field/', 'data/careers.json': 'careers/', 'data/forecasts.json': 'forecasts/' };
 function change(e) {
   const [kind, id, sid] = e.key.split('/'), of = k => e.parts.find(p => p[k]), x = e.parts[0], note = l => `<ul class="qa">${l.map(([a, b]) => `<li class="plain"><div><h4>${a}</h4><p>${b}</p></div></li>`).join('')}</ul>`;
   if (e.key === 'password') return { title: 'New course password', html: '<p>All lectures and all links are encrypted again. After you publish this change, the website opens them only with the new password. If you undo this change, new links to meetings and videos are lost too, and you have to sign in again.</p>' };

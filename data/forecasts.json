@@ -1,0 +1,158 @@
+{
+  "checked": "2027-01-02",
+  "guess": [
+    {
+      "id": "storm",
+      "how": "count",
+      "unit": 7,
+      "event": "In the next ten years, a solar storm as strong as the one of 1859 hits the Earth.",
+      "short": "Solar storm",
+      "number": 10,
+      "text": "Researchers counted weaker storms and estimated from them how often a very strong one comes. With another assumption about rare events, the same data give 3 percent.",
+      "by": "Riley & Love (2017)",
+      "url": "https://doi.org/10.1002/2016SW001470"
+    },
+    {
+      "id": "pandemic",
+      "how": "count",
+      "unit": 10,
+      "event": "Within 100 years, a pandemic as deadly as COVID-19 comes.",
+      "short": "Pandemic",
+      "number": 17,
+      "text": "Researchers studied epidemics since 1600. In 2021, they published 38 percent. In 2023, they found a mistake in their program and corrected the number to 17 percent.",
+      "by": "Marani et al. (2023)",
+      "url": "https://doi.org/10.1073/pnas.2302169120"
+    },
+    {
+      "id": "eruption",
+      "how": "count",
+      "unit": 2,
+      "event": "Within 100 years, a volcano erupts as strongly as Tambora in 1815.",
+      "short": "Very large volcanic eruption",
+      "number": 17,
+      "text": "Old ice from Greenland and Antarctica contains traces of eruptions. They show how often the largest ones have happened.",
+      "by": "Cassidy & Mani (2022)",
+      "url": "https://doi.org/10.1038/d41586-022-02177-x"
+    },
+    {
+      "id": "maize",
+      "how": "calculate",
+      "unit": 6,
+      "event": "The Earth is 2 °C warmer. In one year, the four largest exporters of maize all lose more than a tenth of their harvest.",
+      "short": "Failed maize harvests",
+      "number": 7,
+      "text": "Researchers connected harvest data with climate models. Today, the chance is almost zero. At 4 °C, it is 86 percent.",
+      "by": "Tigchelaar et al. (2018)",
+      "url": "https://doi.org/10.1073/pnas.1718031115"
+    },
+    {
+      "id": "warmest",
+      "how": "calculate",
+      "unit": 9,
+      "event": "At least one year from 2026 to 2030 is warmer than the record year 2024.",
+      "short": "New heat record",
+      "number": 86,
+      "text": "Thirteen institutes calculated the next five years with climate models.",
+      "by": "World Meteorological Organization (2026)",
+      "url": "https://wmo.int/media/press-release/new-report-suggests-more-global-temperature-records-ahead"
+    },
+    {
+      "id": "nuclear",
+      "how": "ask",
+      "unit": 13,
+      "event": "By 2045, nuclear weapons kill at least ten million people.",
+      "short": "Nuclear weapons",
+      "number": 5,
+      "text": "This is the middle value of 110 experts. 41 superforecasters said 1 percent. Superforecasters are people whose earlier forecasts were very accurate.",
+      "by": "Williams et al. (2024)",
+      "url": "https://opennuclear.org/open-nuclear-network/publication/can-humanity-achieve-century-nuclear-peace"
+    },
+    {
+      "id": "ai",
+      "how": "ask",
+      "unit": 11,
+      "event": "By 2050, AI causes an event with at least 50 deaths or damage of 100 billion dollars.",
+      "short": "Harm caused by AI",
+      "number": 62,
+      "text": "This is the middle value of experts on AI. Superforecasters said 70 percent, the general public 35 percent.",
+      "by": "Forecasting Research Institute (2026)",
+      "url": "https://forecastingresearch.substack.com/p/forecasting-major-risks-from-ai"
+    }
+  ],
+  "past": [
+    {
+      "when": "1970 to 2007",
+      "unit": 9,
+      "forecast": "Researchers published 17 calculations of global warming.",
+      "result": "Mostly right",
+      "text": "Ten of them match the later measurements. With the actual emissions, it would have been 14.",
+      "by": "Hausfather et al. (2020)",
+      "url": "https://doi.org/10.1029/2019GL085378"
+    },
+    {
+      "when": "2010",
+      "unit": 8,
+      "forecast": "In 2010, Turchin expected more unrest in the following ten years.",
+      "result": "Right",
+      "text": "The number of demonstrations and riots then rose strongly.",
+      "by": "Turchin & Korotayev (2020)",
+      "url": "https://doi.org/10.1371/journal.pone.0237458"
+    },
+    {
+      "when": "2014",
+      "unit": 10,
+      "forecast": "Without more help, up to 1.4 million people in Liberia and Sierra Leone could fall ill with Ebola by January 2015.",
+      "result": "Prevented",
+      "text": "Help arrived and people changed their habits. In the whole of West Africa, there were about 28,600 cases in the end.",
+      "by": "Centers for Disease Control and Prevention (2014)",
+      "url": "https://www.cdc.gov/vhf/ebola/outbreaks/2014-west-africa/estimating-future-cases/qa-september-2014-estimates.html"
+    },
+    {
+      "when": "2022",
+      "unit": 12,
+      "forecast": "Experts gave AI a chance of 8.6 percent to reach gold level at the International Mathematical Olympiad by 2025.",
+      "result": "Too low",
+      "text": "It happened in July 2025.",
+      "by": "Forecasting Research Institute (2025)",
+      "url": "https://forecastingresearch.substack.com/p/what-did-forecasters-get-right-and"
+    },
+    {
+      "when": "2025",
+      "unit": 3,
+      "forecast": "On 18 February, the chance that the asteroid 2024 YR4 hits the Earth in 2032 was 3.1 percent.",
+      "result": "Corrected",
+      "text": "Six days later, it was 0.004 percent, because telescopes had measured the path better.",
+      "by": "NASA (2025)",
+      "url": "https://science.nasa.gov/blogs/planetary-defense/2025/02/24/latest-calculations-conclude-asteroid-2024-yr4-now-poses-no-significant-threat-to-earth-in-2032-and-beyond/"
+    }
+  ],
+  "own": [
+    {
+      "id": "f27-virus",
+      "unit": 10,
+      "event": "By 31 May 2027, the World Health Assembly adopts the rules for sharing viruses and vaccines.",
+      "text": "The first date was May 2026, but the states needed more time.",
+      "by": "World Health Organization (2026)",
+      "url": "https://www.who.int/news/item/19-05-2026-seventy-ninth-world-health-assembly---daily-update--19-may-2026",
+      "known": "2027-06-01"
+    },
+    {
+      "id": "f27-warm",
+      "unit": 9,
+      "event": "In 2027, the Earth is at least 1.7 °C warmer than from 1850 to 1900.",
+      "text": "The Met Office expects between 1.58 and 1.82 °C.",
+      "by": "Met Office (2026)",
+      "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record",
+      "known": "2028-01-17"
+    },
+    {
+      "id": "f27-test",
+      "unit": 13,
+      "event": "In 2027, a state tests a nuclear weapon with an explosion.",
+      "text": "The last confirmed test was in North Korea in September 2017.",
+      "by": "Comprehensive Nuclear-Test-Ban Treaty Organization (2026)",
+      "url": "https://www.ctbto.org/news-and-events/news/longest-nuclear-test-free-period-1945-what-it-means",
+      "known": "2028-01-03"
+    }
+  ]
+}

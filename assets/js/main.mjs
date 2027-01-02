@@ -126,6 +126,7 @@ function init(el) {
   $$('[data-nofac]', el).forEach(b => b.addEventListener('click', () => { set(s => { delete s.faculty; delete s.chosen; }); render({ keep: true }).then(() => $('[data-faculty] input')?.focus()); }));
   $$('[data-choose]', el).forEach(i => i.addEventListener('change', () => { const n = +i.dataset.choose; set(s => { s.chosen = (s.chosen || []).filter(x => x !== n); if (i.checked) s.chosen.push(n); }); render({ keep: true }); }));
   /* The map on the page My path does the same as the list below it */
+  const fc = $('[data-forecasts]', el); if (fc) import('./forecasts.mjs').then(m => { m.start(fc); m.own($('[data-own]', el)); });
   const self = $('[data-study]', el); if (self) import('./study.mjs').then(m => m.start(self, context));
   else $$('[data-pick]', el).forEach(b => b.addEventListener('click', () => { const n = +b.dataset.pick; set(s => { const on = (s.chosen ||= []).includes(n); s.chosen = on ? s.chosen.filter(x => x !== n) : [...s.chosen, n]; }); render({ keep: true }); }));
   $$('[data-print]', el).forEach(b => b.addEventListener('click', () => print()));

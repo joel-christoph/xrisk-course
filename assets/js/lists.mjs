@@ -3,7 +3,7 @@
 import * as D from './drafts.mjs';
 import { root } from './data.mjs';
 import { esc, plain, plural } from '../../lib/html.mjs';
-import { SHELVES, shelfOf, entries } from '../../lib/library.mjs';
+import { SHELVES, OPEN, shelfOf, entries } from '../../lib/library.mjs';
 import { KIND } from '../../lib/field.mjs';
 import { GROUPS, WHO } from '../../lib/careers.mjs';
 import { VIEWS, country } from '../../lib/geo.mjs';
@@ -16,8 +16,8 @@ const units = (db, on) => db.units.map(u => [u.number, u.number, `Unit ${u.numbe
 const LISTS = {
   library: {
     path: 'data/library.json', title: 'Library', page: 'library/', one: 'source', pre: 'l-', name: e => e.title, line: e => [shelfOf(e.kind)?.[1], e.by].filter(Boolean).join(', '),
-    intro: db => `The ${entries(db).filter(e => !e.own).length} readings of the syllabus are in the library by themselves. Here you add other sources, for example blogs, journals and tools.`,
-    form: (e, k, db) => `<div class="f2">${k.field('Shelf', `<select name="kind">${k.options(SHELVES.map(s => [s[0], s[1]]), e.kind || 'blogs')}</select>`)}${k.field('Access', `<select name="access">${k.options([['free', 'Free'], ['paid', 'Paid']], e.access || 'free')}</select>`)}</div>${k.field('Title', `<input type="text" name="title" value="${esc(e.title || '')}" required>`)}${k.field('Author or publisher', `<input type="text" name="by" value="${esc(e.by || '')}">`)}${k.url(e.url)}${k.text(e.text, TEXT)}<fieldset class="field"><legend>Helpful for these units</legend>${k.checks('units', units(db), e.units)}</fieldset>`,
+    intro: db => `The ${entries(db).filter(e => !e.own).length} readings of the syllabus are in the library by themselves. Here you add other sources, for example blogs, films and games.`,
+    form: (e, k, db) => `<div class="f2">${k.field('Shelf', `<select name="kind">${k.options(SHELVES.map(s => [s[0], s[1]]), e.kind || 'blogs')}</select>`)}${k.field('Access', `<select name="access">${k.options(Object.entries(OPEN).map(([v, x]) => [v, x[1]]), e.access || 'free')}</select>`)}</div>${k.field('Title', `<input type="text" name="title" value="${esc(e.title || '')}" required>`)}${k.field('Author or publisher', `<input type="text" name="by" value="${esc(e.by || '')}">`)}${k.url(e.url)}${k.text(e.text, TEXT)}<fieldset class="field"><legend>Helpful for these units</legend>${k.checks('units', units(db), e.units)}</fieldset>`,
     read: (f, k) => ({ kind: f.kind.value, title: k.v('title'), by: k.v('by'), url: k.v('url'), access: f.access.value, text: k.v('text'), units: k.on('units').map(Number) })
   },
   organisations: {

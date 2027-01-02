@@ -12,6 +12,7 @@ import * as Print from './lib/print.mjs';
 import * as L from './lib/library.mjs';
 import * as F from './lib/field.mjs';
 import { careers } from './lib/careers.mjs';
+import { forecasts } from './lib/forecasts.mjs';
 import { people } from './lib/people.mjs';
 import { study, plan } from './lib/study.mjs';
 import { words } from './lib/recall.mjs';
@@ -57,7 +58,7 @@ const put = (path, name, r, o) => write(`${path}index.html`, make(path, name, r,
 const PUBLIC = db => [['', 'home', c => P.home(db, c)], ...[['today/', 'today'], ['path/', 'path'], ['units/', 'units'], ['calendar/', 'calendar'], ['questions/', 'questions'], ['search/', 'search'], ['glossary/', 'glossary'], ['notes/', 'notes'], ['simulations/', 'simulations'], ['syllabus/', 'syllabus'], ['apply/', 'apply'], ['about/', 'about'], ['help/', 'help'], ['news/', 'news'], ['privacy/', 'privacy'], ['accessibility/', 'accessibility'], ['legal-notice/', 'legal']].map(([path, name]) => [path, name, c => P[name](db, c)]),
   ...db.units.map(u => [`units/${u.number}/`, 'unit', c => P.unit(db, c, u.number)]), ...db.simulations.map(s => [`simulations/${s.id}/`, 'simulation', c => P.simulation(db, c, s.id)]),
   ['library/', 'library', c => L.library(db, c)], ...L.SHELVES.filter(([id]) => L.onShelf(db, id).length).map(([id]) => [`library/${id}/`, 'shelf', c => L.shelf(db, c, id)]),
-  ['field/', 'field', c => F.field(db, c)], ['field/readings/', 'origins', c => F.origins(db, c)], ['careers/', 'careers', c => careers(db, c)], ['self-study/', 'study', c => study(db, c)], ['people/', 'people', c => people(db, c)]];
+  ['field/', 'field', c => F.field(db, c)], ['field/readings/', 'origins', c => F.origins(db, c)], ['careers/', 'careers', c => careers(db, c)], ['forecasts/', 'forecasts', c => forecasts(db, c)], ['self-study/', 'study', c => study(db, c)], ['people/', 'people', c => people(db, c)]];
 const all = {}, pages = PUBLIC(db); for (const [path, name, f] of pages) all[path] = { name, en: make(path, name, f(at(path))) };
 for (const name of ['sample', 'board', 'account', 'evaluation', 'emails']) put(`${name}/`, name, P[name](db, at(`${name}/`)));
 /* The state of the website moved into the team area */
@@ -104,7 +105,7 @@ const base = new URL(SITE).pathname; write('404.html', page({ root: base, name: 
 /* The words for the browser: first what the programs add to the pages, then all other sentences for the search */
 if (CODES.length > 1) {
   const own = existsSync('data/i18n/browser.json') ? JSON.parse(readFileSync('data/i18n/browser.json', 'utf8')) : {}, unitOf = {}; for (const [part, l] of Object.entries(own)) if (/^(u\d+|more)$/.test(part)) l.forEach(k => { unitOf[k] = unitOf[k.replace(/\d+(?:[.,:]\d+)*/g, '#')] = part; });
-  const far = p => /^(units\/\d|library\/.|field\/|careers\/|people\/|self-study\/)/.test(p), FORM = / \((zero|one|two|few|many|other)\)$/, place = k => { k = k.replace(FORM, ''); if (/^(city|country):/.test(k)) return 'more'; if (drawn.has(k)) return ''; const s = where[k]; if (unitOf[k] && !s) return unitOf[k]; return !s || [...s].some(p => !far(p)) || [...s].filter(p => p.startsWith('units/')).length > 1 ? '' : 'more'; };
+  const far = p => /^(units\/\d|library\/.|field\/|careers\/|forecasts\/|people\/|self-study\/)/.test(p), FORM = / \((zero|one|two|few|many|other)\)$/, place = k => { k = k.replace(FORM, ''); if (/^(city|country):/.test(k)) return 'more'; if (drawn.has(k)) return ''; const s = where[k]; if (unitOf[k] && !s) return unitOf[k]; return !s || [...s].some(p => !far(p)) || [...s].filter(p => p.startsWith('units/')).length > 1 ? '' : 'more'; };
   for (const [code, D] of Object.entries(DICT)) { const parts = { '': {}, more: {}, ...Object.fromEntries(db.units.map(u => [`u${u.number}`, {}])) }; for (const k in D) (parts[place(k)] ||= {})[k] = D[k]; for (const [part, l] of Object.entries(own)) for (const e of l) for (const x of [e, e.replace(/\d+(?:[.,:]\d+)*/g, '#')]) for (const k of [x, ...['zero', 'one', 'two', 'few', 'many', 'other'].map(f => `${x} (${f})`)]) if (D[k] != null && place(k)) parts[part][k] = D[k]; for (const p in parts) write(`i18n/${code}${p && `-${p}`}.json`, JSON.stringify(parts[p])); }
   /* One line for a reader whose browser prefers this language: [link, button] */
   const offer = Object.fromEntries(CODES.slice(1).map(c => [c, ['Read this page in English', 'Close'].map((t, i) => i ? clean(translate(t, DICT[c])) : DICT[c]['*'] || LANGS.find(l => l[0] === c)[1])]));
