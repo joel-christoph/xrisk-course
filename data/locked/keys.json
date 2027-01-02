@@ -1,14 +1,14 @@
 {
- "course": {
-  "rounds": 1000000,
-  "salt": "GqVXhJI3zQEFQEiIcdyTfQ==",
-  "iv": "GfHxVFFFEq4vro6y",
-  "data": "TuCezMzyOZ0JzlVvj93NXpH0cTnlJuCVmm0n0UDZgDyLZ7+L4dGRVb51pLowV2fHD4bCX7/U9borH17ib3Ji+YSYwU29EA=="
- },
- "team": {
-  "rounds": 1000000,
-  "salt": "wPUZG+4GsMV00Tt/oEp+ng==",
-  "iv": "BNq1JH/c1av8oWxN",
-  "data": "jxAkynUN5nyBWUQw+fFbmzpAv0lg+0CYTnoA5cNg5nPFaXTtz5G4barKDglEwUdL/egZSQIqckAAkbwKG2IF5cEpKTEXtRWsf3k5gX+A3UQeDoitZUsrgY65qFeuiGs8Wc+FSAYC7I/kNCg9bX0JFtx51PKa8FMdV8dm86UhdrF1"
- }
+  "course": {
+    "rounds": 1000000,
+    "salt": "GqVXhJI3zQEFQEiIcdyTfQ==",
+    "iv": "GfHxVFFFEq4vro6y",
+    "data": "TuCezMzyOZ0JzlVvj93NXpH0cTnlJuCVmm0n0UDZgDyLZ7+L4dGRVb51pLowV2fHD4bCX7/U9borH17ib3Ji+YSYwU29EA=="
+  },
+  "team": {
+    "rounds": 1000000,
+    "salt": "KtD29ul7qrPM/7m2RwoFkA==",
+    "iv": "ACaChc2c1AjVe0AE",
+    "data": "L43lX40qGdrrlLCXYkbPf9TSl/NnH+aTj6La3mMarXXvwTi1Bb59M+Fv4uaoHhmlOQ/tb+H/U652vwlenbQY9qzI861WKnVoBicsyR6ABAM1xlSnB9ZugSljo4e5MU1ApwPBUGJO/484p1wH+aRPdRFzWPpdNLeGx6yOEQO6liuxfPFArZGTx9IRlOkTilxJQK4mPXiJqiZA+9eOkAWuVMgx2gdzsJO6qHaCnw2c5rpbGq7RCW5+TGb6pRcMHaOcO+0rY0pNy0wrIeT9oQ/0oEBnwFDmP+t/26Gp+Q=="
+  }
 }
