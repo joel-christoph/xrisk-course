@@ -1,5 +1,7 @@
 /* Runs before the page is drawn, so that the chosen colours and the text size are there from the first moment */
 document.documentElement.dataset.js = '1';
+/* Somebody came over an old link that begins with http:. Without encryption, the browser cannot open the lectures and the team area. The same page with encryption takes its place. */
+if (location.protocol === 'http:' && !window.isSecureContext && !location.port) location.replace('https' + location.href.slice(4));
 try { const d = document.documentElement.dataset, l = localStorage.getItem('xr-look'), z = localStorage.getItem('xr-size'); if (l === 'light' || l === 'dark') d.look = l; if (/^(-1|[1-4])$/.test(z)) d.size = z; /* This browser can open the lectures, so the page keeps a place for the video */ if (localStorage.getItem('xr-key') || localStorage.getItem('xr-sample')) d.course = '1'; } catch {}
 /* From a list to a unit and back, the small drawing grows into the large one. The reader sees that both are the same. The browser needs one name for the two drawings. */
 (function () {

@@ -26,7 +26,7 @@ import { parse, serialize, translate, mini } from './lib/i18n.mjs';
 import { calendar } from './lib/calendar.mjs';
 
 const P = { ...Pages, ...Info, ...Print };
-const OUT = process.env.OUT_DIR || 'dist/', /* On our own server: the days until the accounts of students go away. Otherwise 0. */ SERVER = process.env.XR_SERVER ? Math.max(1, +process.env.DELETE_AFTER_DAYS || 90) : 0, SITE = (process.env.SITE_URL || 'https://joelchristoph.org/xrisk-course').replace(/\/?$/, '/');
+const OUT = process.env.OUT_DIR || 'dist/', /* On our own server: the days until the accounts of students go away. Otherwise 0. */ SERVER = process.env.XR_SERVER ? Math.max(1, +process.env.DELETE_AFTER_DAYS || 90) : 0, GIVEN = (process.env.SITE_URL || 'https://joelchristoph.org/xrisk-course').replace(/\/?$/, '/'), /* GitHub gives the address with http:// as long as "Enforce HTTPS" is off in the settings of the repository. The pages and the calendar always name the address with encryption. */ SITE = SERVER ? GIVEN : GIVEN.replace(/^http:/, 'https:');
 const now = process.env.BUILD_TIME ? new Date(process.env.BUILD_TIME) : new Date();
 const files = {};
 (function read(d) { for (const e of readdirSync(d, { withFileTypes: true })) e.isDirectory() ? !/^data\/(locked\/lectures|i18n)$/.test(`${d}/${e.name}`) && read(`${d}/${e.name}`) : e.name.endsWith('.json') && (files[`${d}/${e.name}`] = JSON.parse(readFileSync(`${d}/${e.name}`, 'utf8'))); })('data');
