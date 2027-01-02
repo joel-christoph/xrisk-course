@@ -43,9 +43,9 @@ export async function start() {
   box.addEventListener('click', e => { if (e.target.closest('[data-undo]')) undo(); });
   /* A link such as #e-new-required leads to one part. In a form, the first field is ready for the text. */
   const show = () => { const e = document.getElementById(location.hash.slice(1)); if (!e || !box.contains(e)) return; e.scrollIntoView(); e.querySelector('input')?.focus({ preventScroll: true }); }; show(); addEventListener('hashchange', show);
-  /* Firefox sometimes takes the cursor out of the field while the page is still loading. It comes back until the person does something, for eight seconds at most. */
-  const back = setInterval(() => { const on = document.activeElement; if (!on || on === document.body || on === document.documentElement) document.getElementById(location.hash.slice(1))?.querySelector('input')?.focus({ preventScroll: true }); }, 300), stop = () => clearInterval(back);
-  setTimeout(stop, 8000); for (const k of ['pointerdown', 'keydown', 'wheel', 'touchmove']) addEventListener(k, stop, { once: true, passive: true });
+  /* Firefox sometimes takes the cursor out of the field while the page is still loading. It comes back until the person does something, or until eight seconds after the whole page has loaded. */
+  const back = setInterval(() => { const on = document.activeElement; if (!on || on === document.body || on === document.documentElement) document.getElementById(location.hash.slice(1))?.querySelector('input')?.focus({ preventScroll: true }); }, 300), stop = () => clearInterval(back), last = () => setTimeout(stop, 8000);
+  document.readyState === 'complete' ? last() : addEventListener('load', last, { once: true }); for (const k of ['pointerdown', 'keydown', 'wheel', 'touchmove']) addEventListener(k, stop, { once: true, passive: true });
   addEventListener('beforeunload', e => { if (changed.size) { save(); e.preventDefault(); } }); document.addEventListener('selectionchange', bar);
 }
 const ed = (key, h, tag = 'p', cls = '') => { const head = /^h/.test(tag), t = head ? 'span' : tag, e = `<${t} contenteditable="true" role="textbox" aria-multiline="true" aria-label="${esc(key[1])}" data-k="${esc(key[0])}" spellcheck="true" lang="en">${h}</${t}>`; return head ? `<${tag}${cls ? ` class="${cls}"` : ''}>${e}</${tag}>` : e; };
