@@ -147,12 +147,12 @@ html:lang(ja) :is(h1,h2,h3,h4,.btn,.mast a,.upick b){word-break:auto-phrase}:is(
 /* In these languages the name of Unit 5 has two lines on the map of the home page */
 html:is(:lang(fr),:lang(pt),:lang(sw),:lang(da),:lang(et),:lang(fi),:lang(hu),:lang(lt),:lang(el),:lang(sv),:lang(bg)) .hero-m .hint{margin-top:1.3rem}html:lang(sv) .hero-m .star[data-unit="5"]{--w:6em}
 @media(min-width:1101px) and (max-width:1290px){html:is(:lang(ru),:lang(bg)) .hero-m .star[data-unit="1"]{--k:-1.3em}html:lang(fi) .hero-m .stars{--f:14.8px}html:lang(el) .hero-m .hint{margin-top:1.8rem}}
-html:is(:lang(ru),:lang(bg),:lang(et),:lang(ga)) .star[data-pick="1"]{--k:-1.3em}html:lang(ga) .hero-m .star[data-unit="1"]{--k:-1em}
+html:is(:lang(ru),:lang(bg),:lang(et),:lang(ga),:lang(fa)) .my li:nth-child(1) .star{--k:-1.3em}html:lang(ga) .hero-m .star[data-unit="1"]{--k:-1em}
 /* On the map of the page for self-study, long names have smaller letters, and the text below has more distance to names with two lines */
 @media(min-width:761px){html:is(:lang(fi),:lang(bg),:lang(sv),:lang(mt)) .my{--f:14.6px}html:is(:lang(da),:lang(et),:lang(fi),:lang(el),:lang(hu),:lang(lt)) .my+.small{margin-top:2.5rem}}
-@container mapbox (min-width:50.01rem){html:lang(fi) .my .star[data-pick="11"]{--w:9.4em}}@media(min-width:761px){html:lang(bg) .star:is([data-unit="16"],[data-pick="16"]){--w:7em}}
-/* Small phones: names at the right edge stand further to the left */
-@media(max-width:760px){html:lang(bg) .star:is([data-unit="15"],[data-pick="15"]){--pk:-.8em}html:lang(fi) .star:is([data-unit="5"],[data-pick="5"]){--pk:-.4em}}@media(max-width:345px){html:lang(fi) .star:is([data-unit="5"],[data-pick="5"]) span{font-size:.9em}}
+@container mapbox (min-width:50.01rem){html:lang(fi) .my li:nth-child(11) .star{--w:9.4em}}@media(min-width:761px){html:lang(bg) .stars li:nth-child(16) .star{--w:7em}}
+/* Small phones: names at the right edge stand further to the left, and a few names have smaller letters */
+@media(max-width:760px){html:lang(bg) .stars li:nth-child(15) .star{--pk:-.8em}html:is(:lang(fi),:lang(sw)) .stars li:nth-child(5) .star{--pk:-.4em}}@media(max-width:345px){html:is(:lang(fi),:lang(sw)) .stars li:nth-child(5) .star span,html:is(:lang(bn),:lang(ru)) .stars li:nth-child(16) .star span{font-size:.9em}}
 /* The bar at the bottom on phones: long words take the space that short ones leave */
 @media(max-width:760px){.tabs a{flex:1 1 auto;font-size:min(.875rem,3.6vw);white-space:nowrap}}@media(max-width:340px){.tabs a{white-space:normal;text-align:center}}
 /* The English word next to a key term */
