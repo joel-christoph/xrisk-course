@@ -20,7 +20,7 @@ jobs:
       - run: MODULES=/tmp/t node tests/browsers.mjs chromium,firefox,webkit report || true
       - name: The public address
         run: |
-          SITE=https://joelchristoph.org/xrisk-course/
+          SITE=$(node -p "require('./data/course.json').address")
           (node tests/public.mjs $SITE 12 > report/public.txt 2>&1 || true)
           (SITE=$SITE SHOT=no JOBS=3 MODULES=/tmp/t node tests/browsers.mjs chromium,firefox,webkit /tmp/public > /dev/null 2>&1 || true); cp /tmp/public/report.txt report/public-browsers.txt || true
           for p in "" "" "" today/ units/ units/3/ units/14/ calendar/ path/; do for how in mobile desktop; do

@@ -6,8 +6,10 @@ const OUT = 'dist', pages = [], bad = []; let n = 0;
 /* A page that only leads to its new address needs no title of its own */
 for (let i = pages.length; i--;) if (/http-equiv="refresh"/.test(readFileSync(pages[i], 'utf8'))) { const p = pages.splice(i, 1)[0], to = readFileSync(p, 'utf8').match(/url=([^"#]*)/)[1]; if (!existsSync(join(dirname(p), to, 'index.html'))) bad.push(`${p}: ${to}`); }
 const html = Object.fromEntries(pages.map(p => [p, readFileSync(p, 'utf8')])), ids = Object.fromEntries(pages.map(p => [p, new Set([...html[p].matchAll(/\sid="([^"]+)"/g)].map(m => m[1]))]));
+/* Only the page for wrong addresses has links that begin with the folder of the site */
+const base = new URL(html[join(OUT, 'index.html')].match(/rel="canonical" href="([^"]+)"/)[1]).pathname;
 for (const p of pages) for (const [, , u] of html[p].matchAll(/\s(href|src)="([^"]*)"/g)) {
-  if (/^(https?:|mailto:|data:|webcal:)/.test(u)) continue; n++; const [path, hash] = u.replace(/&amp;/g, '&').split('#'), clean = path.split('?')[0]; let f = p === join(OUT, '404.html') ? join(OUT, clean.replace(/^\/[^/]+\//, '')) : clean ? normalize(join(dirname(p), clean)) : p;
+  if (/^(https?:|mailto:|data:|webcal:)/.test(u)) continue; n++; const [path, hash] = u.replace(/&amp;/g, '&').split('#'), clean = path.split('?')[0]; let f = clean && p === join(OUT, '404.html') ? join(OUT, clean.startsWith(base) ? clean.slice(base.length) : `outside of ${base}`) : clean ? normalize(join(dirname(p), clean)) : p;
   if (existsSync(f) && statSync(f).isDirectory()) f = join(f, 'index.html'); if (!existsSync(f)) { bad.push(`${p}: ${u}`); continue; }
   if (hash && f.endsWith('.html') && !/^(t=|setup|changes|sessions|questions|news|semester|people|evaluation|emails|videos|syllabus|start)/.test(hash) && !ids[f].has(hash)) bad.push(`${p}: ${u} (no such part)`);
 }
