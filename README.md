@@ -26,7 +26,7 @@ The texts of the syllabus are by Weitzdörfer, Jehn, Christoph, Jawinski and Bea
 
 The site is an atlas of sixteen disciplines. Keep these rules when you change a page:
 
-- One strong element: the dark plate (`.night`) with the course map, the drawing of a unit or the lecture. Only the home page, the map of the units, the head of a unit and the footer are dark. Everything else is calm text on white.
+- One strong element: the first screen (`.stage`) with the course map, the drawing of a unit, a map or a picture. It has the colours that the reader has chosen: pale blue with dark lines, or dark with light lines. Dark in both: the lecture, the part “Open to everyone” on the home page and the footer (`.night`). Everything else is calm text on white.
 - `lib/plates.mjs` draws one round plate for each unit from the numbers of that unit. A caption says what it shows and which reading the numbers come from. The small version in lists has the class `disc`.
 - On the course map, the names keep clear of the lines. `NAMES` and `PNAMES` in `lib/map.mjs` say on which side of its circle each name stands, on wide screens and on phones. Where this is not possible, the line stops at the name (class `cut`).
 - One left edge for header, content and footer (`--edge`). A page starts with `.head`, its sections use `.row`: title on the left, text on the right. Text has at most 40 rem per line.
