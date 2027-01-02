@@ -186,6 +186,15 @@
       "time": "vote"
     },
     {
+      "id": "parevo-reflection",
+      "type": "reflection",
+      "title": "Reflection on ParEvo",
+      "start": "2027-01-08T23:59",
+      "end": null,
+      "simulation": "parevo",
+      "note": "At most 750 words in English, not counting the reference list. Hand in one PDF in Moodle"
+    },
+    {
       "id": "consultation-10-11",
       "type": "consultation",
       "title": "Consultation",
@@ -249,6 +258,15 @@
       "mandatory": true,
       "simulation": "intelligence-rising",
       "note": "Two parallel games"
+    },
+    {
+      "id": "ir-reflection",
+      "type": "reflection",
+      "title": "Reflection on Intelligence Rising",
+      "start": "2027-01-31T23:59",
+      "end": null,
+      "simulation": "intelligence-rising",
+      "note": "At most 750 words in English, not counting the reference list. Hand in one PDF in Moodle"
     },
     {
       "id": "consultation-14",

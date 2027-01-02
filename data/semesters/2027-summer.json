@@ -137,6 +137,14 @@
       "time": "vote"
     },
     {
+      "id": "parevo-reflection",
+      "type": "reflection",
+      "title": "Reflection on ParEvo",
+      "start": null,
+      "end": null,
+      "simulation": "parevo"
+    },
+    {
       "id": "ir-briefing",
       "type": "briefing",
       "title": "Intelligence Rising briefing",
@@ -160,6 +168,14 @@
       "mandatory": true,
       "simulation": "intelligence-rising",
       "note": "Two parallel games"
+    },
+    {
+      "id": "ir-reflection",
+      "type": "reflection",
+      "title": "Reflection on Intelligence Rising",
+      "start": null,
+      "end": null,
+      "simulation": "intelligence-rising"
     },
     {
       "id": "outro",
